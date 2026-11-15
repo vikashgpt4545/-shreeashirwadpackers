@@ -36,7 +36,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">AV</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Amit Verma</h3>
+            <div class="reviewer-name">Amit Verma</div>
             <span class="review-route">Harmu, Ranchi to Sector 4, Bokaro Steel City</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>
@@ -55,7 +55,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">SS</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Sunita Sharma</h3>
+            <div class="reviewer-name">Sunita Sharma</div>
             <span class="review-route">Kanke Road, Ranchi to Whitefield, Bangalore</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>
@@ -74,7 +74,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">RS</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Rajeshwar Prasad Singh</h3>
+            <div class="reviewer-name">Rajeshwar Prasad Singh</div>
             <span class="review-route">Local Shifting: Morabadi to Ashok Nagar, Ranchi</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>
@@ -93,7 +93,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">PK</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Dr. Priyadarshi Kumar</h3>
+            <div class="reviewer-name">Dr. Priyadarshi Kumar</div>
             <span class="review-route">Bariatu, Ranchi to AIIMS, Patna</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>
@@ -112,7 +112,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">VT</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Vikas Tiwari</h3>
+            <div class="reviewer-name">Vikas Tiwari</div>
             <span class="review-route">Bike Shifting: Lalpur, Ranchi to Adityapur, Jamshedpur</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>
@@ -131,7 +131,7 @@
         <div class="review-card-header">
           <div class="reviewer-avatar">MA</div>
           <div class="reviewer-info">
-            <h3 class="reviewer-name">Manoj Agarwal</h3>
+            <div class="reviewer-name">Manoj Agarwal</div>
             <span class="review-route">Office Relocation: Doranda to Circular Road, Ranchi</span>
           </div>
           <div class="review-stars-gold">★★★★★</div>

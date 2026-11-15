@@ -23,7 +23,10 @@
       <div class="layer-card">
         <div class="layer-number">01</div>
         <div class="layer-image">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.jpg" alt="High Density Air Bubble Wrapping - Shree Ashirwad Packers Ranchi" title="Shock Absorbent Air Bubble Wrapping for Kitchen Crockery" width="280" height="180" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.jpg" alt="High Density Air Bubble Wrapping - Shree Ashirwad Packers Ranchi" title="Shock Absorbent Air Bubble Wrapping for Kitchen Crockery" width="280" height="180" loading="lazy">
+          </picture>
         </div>
         <div class="layer-body">
           <h3 class="layer-title">Layer 1: Shock-Absorbent Air Bubble Wrap</h3>
@@ -38,7 +41,10 @@
       <div class="layer-card">
         <div class="layer-number">02</div>
         <div class="layer-image">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/packing-materials-corrugated-sheets-ranchi.jpg" alt="Corrugated Sheets and Heavy Cartons - Shree Ashirwad Packers Jharkhand" title="Heavy Duty Corrugated Boxes and Cartons for Relocation" width="280" height="180" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/packing-materials-corrugated-sheets-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/packing-materials-corrugated-sheets-ranchi.jpg" alt="Corrugated Sheets and Heavy Cartons - Shree Ashirwad Packers Jharkhand" title="Heavy Duty Corrugated Boxes and Cartons for Relocation" width="280" height="180" loading="lazy">
+          </picture>
         </div>
         <div class="layer-body">
           <h3 class="layer-title">Layer 2: Heavy-Duty 5-Ply & 7-Ply Cartons</h3>
@@ -53,7 +59,10 @@
       <div class="layer-card">
         <div class="layer-number">03</div>
         <div class="layer-image">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Furniture Foam Edge Protectors - Shree Ashirwad Packers Ranchi" title="Foam Edge Guards and Corner Caps for Wooden Furniture" width="280" height="180" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Furniture Foam Edge Protectors - Shree Ashirwad Packers Ranchi" title="Foam Edge Guards and Corner Caps for Wooden Furniture" width="280" height="180" loading="lazy">
+          </picture>
         </div>
         <div class="layer-body">
           <h3 class="layer-title">Layer 3: Foam Edge Guards & Corner Caps</h3>
@@ -68,7 +77,10 @@
       <div class="layer-card">
         <div class="layer-number">04</div>
         <div class="layer-image">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/electronics-led-tv-crating-jharkhand.jpg" alt="Waterproof Stretch Film and Custom Crating - Shree Ashirwad Packers" title="Waterproof Stretch Film and Custom Wooden Crating" width="280" height="180" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/electronics-led-tv-crating-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/electronics-led-tv-crating-jharkhand.jpg" alt="Waterproof Stretch Film and Custom Crating - Shree Ashirwad Packers" title="Waterproof Stretch Film and Custom Wooden Crating" width="280" height="180" loading="lazy">
+          </picture>
         </div>
         <div class="layer-body">
           <h3 class="layer-title">Layer 4: Waterproof Stretch Film & Strapping</h3>

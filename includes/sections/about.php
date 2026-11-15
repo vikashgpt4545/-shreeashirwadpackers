@@ -11,14 +11,20 @@
       <!-- Left Visual Image Showcase -->
       <div class="about-images-wrapper">
         <div class="about-image-main">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading Crew - Shree Ashirwad Packers and Movers Ranchi" title="Professional Packers and Movers in Ranchi Loading Household Goods" width="560" height="380" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading Crew - Shree Ashirwad Packers and Movers Ranchi" title="Professional Packers and Movers in Ranchi Loading Household Goods" width="560" height="380" loading="lazy">
+          </picture>
           <div class="about-badge-floating">
             <span class="badge-num">15+</span>
             <span class="badge-txt">Years of Shifting Excellence</span>
           </div>
         </div>
         <div class="about-image-sub">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/shree-ashirwad-verified-moving-truck-jharkhand.jpg" alt="Verified Company Owned Container Trucks - Shree Ashirwad Packers Jharkhand" title="Company Owned Container Moving Trucks - Shree Ashirwad Packers" width="280" height="190" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/shree-ashirwad-verified-moving-truck-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/shree-ashirwad-verified-moving-truck-jharkhand.jpg" alt="Verified Company Owned Container Trucks - Shree Ashirwad Packers Jharkhand" title="Company Owned Container Moving Trucks - Shree Ashirwad Packers" width="280" height="190" loading="lazy">
+          </picture>
         </div>
       </div>
 

@@ -23,7 +23,10 @@
       <!-- 1. Household Shifting Service -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Household Shifting Services in Ranchi - Shree Ashirwad Packers" title="Household Shifting Services in Ranchi - Residential Relocation" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Household Shifting Services in Ranchi - Shree Ashirwad Packers" title="Household Shifting Services in Ranchi - Residential Relocation" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Residential</span>
         </div>
         <div class="service-card-body">
@@ -45,7 +48,10 @@
       <!-- 2. Office & Corporate Shifting -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/heavy-machinery-office-shifting-jharkhand.jpg" alt="Corporate Office Shifting Services Jharkhand - Shree Ashirwad Packers" title="Commercial Office Shifting Services in Ranchi Jharkhand" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/heavy-machinery-office-shifting-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/heavy-machinery-office-shifting-jharkhand.jpg" alt="Corporate Office Shifting Services Jharkhand - Shree Ashirwad Packers" title="Commercial Office Shifting Services in Ranchi Jharkhand" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Commercial</span>
         </div>
         <div class="service-card-body">
@@ -67,7 +73,10 @@
       <!-- 3. Car Transport Carrier -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Car Transport and Carrier Service Ranchi - Shree Ashirwad Packers" title="Car Transport and Carrier Service in Ranchi" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Car Transport and Carrier Service Ranchi - Shree Ashirwad Packers" title="Car Transport and Carrier Service in Ranchi" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Vehicles</span>
         </div>
         <div class="service-card-body">
@@ -89,7 +98,10 @@
       <!-- 4. Bike & Motorcycle Transport -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg" alt="Bike Packing and Parcel Shifting Jharkhand - Shree Ashirwad Packers" title="Bike Transport and Two Wheeler Parcel Service in Ranchi" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg" alt="Bike Packing and Parcel Shifting Jharkhand - Shree Ashirwad Packers" title="Bike Transport and Two Wheeler Parcel Service in Ranchi" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Two-Wheelers</span>
         </div>
         <div class="service-card-body">
@@ -111,7 +123,10 @@
       <!-- 5. Packing & Unpacking Services -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.jpg" alt="Packing and Unpacking Services Ranchi - Shree Ashirwad Packers" title="Professional Packing and Unpacking Services in Ranchi" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/kitchen-crockery-bubble-packing-ranchi.jpg" alt="Packing and Unpacking Services Ranchi - Shree Ashirwad Packers" title="Professional Packing and Unpacking Services in Ranchi" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Packaging</span>
         </div>
         <div class="service-card-body">
@@ -133,7 +148,10 @@
       <!-- 6. Loading and Unloading Services -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.jpg" alt="Loading and Unloading Services Jharkhand - Shree Ashirwad Packers" title="Heavy Goods Loading and Unloading Services Ranchi" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.jpg" alt="Loading and Unloading Services Jharkhand - Shree Ashirwad Packers" title="Heavy Goods Loading and Unloading Services Ranchi" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Labor & Handling</span>
         </div>
         <div class="service-card-body">
@@ -155,7 +173,10 @@
       <!-- 7. Warehousing and Storage -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/commercial-goods-storage-warehouse-ranchi.jpg" alt="Warehouse and Storage Services Ranchi - Shree Ashirwad Packers" title="Safe Warehousing and Household Goods Storage in Ranchi" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/commercial-goods-storage-warehouse-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/commercial-goods-storage-warehouse-ranchi.jpg" alt="Warehouse and Storage Services Ranchi - Shree Ashirwad Packers" title="Safe Warehousing and Household Goods Storage in Ranchi" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Storage</span>
         </div>
         <div class="service-card-body">
@@ -177,7 +198,10 @@
       <!-- 8. Domestic Intercity Shifting -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.jpg" alt="Domestic Relocation Services Pan-India - Shree Ashirwad Packers" title="Domestic Shifting and Intercity Moving Pan India" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.jpg" alt="Domestic Relocation Services Pan-India - Shree Ashirwad Packers" title="Domestic Shifting and Intercity Moving Pan India" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Intercity Pan-India</span>
         </div>
         <div class="service-card-body">
@@ -199,7 +223,10 @@
       <!-- 9. Transit Insurance Coverage -->
       <article class="service-card">
         <div class="service-image-wrap">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/waterproof-container-loading-jharkhand.jpg" alt="Transit Insurance Shifting Services Ranchi - Shree Ashirwad Packers" title="Comprehensive Transit Insurance for Relocation Services" width="380" height="230" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/waterproof-container-loading-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/waterproof-container-loading-jharkhand.jpg" alt="Transit Insurance Shifting Services Ranchi - Shree Ashirwad Packers" title="Comprehensive Transit Insurance for Relocation Services" width="380" height="230" loading="lazy">
+          </picture>
           <span class="service-category-badge">Protection</span>
         </div>
         <div class="service-card-body">

@@ -77,6 +77,7 @@ $redirect_map = [
     // Ranchi Head-Term Cannibalization Consolidation to Homepage Authority
     'packers-and-movers-in-ranchi-jharkhand' => '/',
     'professional-packers-and-movers-in-ranchi' => '/',
+    'packers-and-movers-in-ranchi' => '/',
 
     // Spelling Duplicates & Regional Slugs
     'packers-and-movers-in-bahragora' => '/packers-and-movers-in-baharagora',

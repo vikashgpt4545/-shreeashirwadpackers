@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /includes/
 Disallow: /cgi-bin/
+Disallow: /*?*rwg_token=
+Disallow: /*?*source=
 
 # Explicitly Allow AI Search Engines & LLMs (Perplexity, ChatGPT, Claude, Gemini)
 User-agent: GPTBot

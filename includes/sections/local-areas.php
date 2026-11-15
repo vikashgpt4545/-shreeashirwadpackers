@@ -22,21 +22,30 @@
     <!-- Visual City Showcase Row -->
     <div class="local-cities-visual-grid">
       <div class="city-visual-card">
-        <img src="<?php echo SITE_BASE_URL; ?>/images/multistory-apartment-goods-loading-ranchi.jpg" alt="Apartment Shifting in Ranchi Localities - Shree Ashirwad Packers" title="Apartment Goods Loading and Shifting in Ranchi Localities" width="380" height="240" loading="lazy">
+        <picture>
+          <source srcset="<?php echo SITE_BASE_URL; ?>/images/multistory-apartment-goods-loading-ranchi.webp" type="image/webp">
+          <img src="<?php echo SITE_BASE_URL; ?>/images/multistory-apartment-goods-loading-ranchi.jpg" alt="Apartment Shifting in Ranchi Localities - Shree Ashirwad Packers" title="Apartment Goods Loading and Shifting in Ranchi Localities" width="380" height="240" loading="lazy">
+        </picture>
         <div class="city-card-overlay">
           <h3>Ranchi & Surrounding Suburbs</h3>
           <p>Local shifting within 2 to 4 hours</p>
         </div>
       </div>
       <div class="city-visual-card">
-        <img src="<?php echo SITE_BASE_URL; ?>/images/wooden-furniture-wrapping-bokaro.jpg" alt="Furniture Shifting in Bokaro Steel City - Shree Ashirwad Packers" title="Wooden Furniture Packing and Shifting in Bokaro Steel City" width="380" height="240" loading="lazy">
+        <picture>
+          <source srcset="<?php echo SITE_BASE_URL; ?>/images/wooden-furniture-wrapping-bokaro.webp" type="image/webp">
+          <img src="<?php echo SITE_BASE_URL; ?>/images/wooden-furniture-wrapping-bokaro.jpg" alt="Furniture Shifting in Bokaro Steel City - Shree Ashirwad Packers" title="Wooden Furniture Packing and Shifting in Bokaro Steel City" width="380" height="240" loading="lazy">
+        </picture>
         <div class="city-card-overlay">
           <h3>Bokaro Steel City & Dhanbad</h3>
           <p>Dedicated branch in Sector 12/A</p>
         </div>
       </div>
       <div class="city-visual-card">
-        <img src="<?php echo SITE_BASE_URL; ?>/images/complete-household-packing-dhanbad.jpg" alt="Household Relocation Dhanbad Jharkhand - Shree Ashirwad Packers" title="Household Relocation and Packing Services in Dhanbad" width="380" height="240" loading="lazy">
+        <picture>
+          <source srcset="<?php echo SITE_BASE_URL; ?>/images/complete-household-packing-dhanbad.webp" type="image/webp">
+          <img src="<?php echo SITE_BASE_URL; ?>/images/complete-household-packing-dhanbad.jpg" alt="Household Relocation Dhanbad Jharkhand - Shree Ashirwad Packers" title="Household Relocation and Packing Services in Dhanbad" width="380" height="240" loading="lazy">
+        </picture>
         <div class="city-card-overlay">
           <h3>Jamshedpur & Industrial Belt</h3>
           <p>Connecting Chaibasa & Adityapur daily</p>

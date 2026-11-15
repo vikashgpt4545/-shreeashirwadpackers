@@ -80,7 +80,10 @@
       <!-- Right Visual Column -->
       <div class="iba-visual-column">
         <div class="iba-image-card">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/door-to-door-delivery-truck-jharkhand.jpg" alt="IBA Approved Moving Truck Delivery - Shree Ashirwad Packers Jharkhand" title="IBA Approved Moving Truck Delivery in Jharkhand" width="500" height="340" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/door-to-door-delivery-truck-jharkhand.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/door-to-door-delivery-truck-jharkhand.jpg" alt="IBA Approved Moving Truck Delivery - Shree Ashirwad Packers Jharkhand" title="IBA Approved Moving Truck Delivery in Jharkhand" width="500" height="340" loading="lazy">
+          </picture>
           <div class="iba-trust-ribbon">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="#22c55e"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
             <div>
@@ -91,7 +94,10 @@
         </div>
 
         <div class="iba-image-card second">
-          <img src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe Transit Closed Container Truck Ranchi - Shree Ashirwad Packers" title="Safe Transit Closed Container Truck in Ranchi" width="500" height="280" loading="lazy">
+          <picture>
+            <source srcset="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.webp" type="image/webp">
+            <img src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe Transit Closed Container Truck Ranchi - Shree Ashirwad Packers" title="Safe Transit Closed Container Truck in Ranchi" width="500" height="280" loading="lazy">
+          </picture>
         </div>
       </div>
 

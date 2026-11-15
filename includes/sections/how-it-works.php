@@ -86,11 +86,17 @@
     <!-- Visual Process Proof Images -->
     <div class="process-images-grid">
       <div class="proc-img-card">
-        <img src="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.jpg" alt="Systematic Container Loading - Shree Ashirwad Packers Ranchi" title="Systematic Household Goods Container Loading in Ranchi" width="560" height="320" loading="lazy">
+        <picture>
+          <source srcset="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.webp" type="image/webp">
+          <img src="<?php echo SITE_BASE_URL; ?>/images/household-goods-truck-loading-ranchi.jpg" alt="Systematic Container Loading - Shree Ashirwad Packers Ranchi" title="Systematic Household Goods Container Loading in Ranchi" width="560" height="320" loading="lazy">
+        </picture>
         <span class="proc-caption">Trained Loading Crew Stacking Goods Securely</span>
       </div>
       <div class="proc-img-card">
-        <img src="<?php echo SITE_BASE_URL; ?>/images/unpacking-and-setup-service-ranchi.jpg" alt="Unpacking and Room Setup Service - Shree Ashirwad Packers" title="Doorstep Unpacking and Room Setup Service in Ranchi" width="560" height="320" loading="lazy">
+        <picture>
+          <source srcset="<?php echo SITE_BASE_URL; ?>/images/unpacking-and-setup-service-ranchi.webp" type="image/webp">
+          <img src="<?php echo SITE_BASE_URL; ?>/images/unpacking-and-setup-service-ranchi.jpg" alt="Unpacking and Room Setup Service - Shree Ashirwad Packers" title="Doorstep Unpacking and Room Setup Service in Ranchi" width="560" height="320" loading="lazy">
+        </picture>
         <span class="proc-caption">Room-by-Room Unpacking and Furniture Placement</span>
       </div>
     </div>

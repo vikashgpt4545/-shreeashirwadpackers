@@ -12,7 +12,7 @@
 $jharkhand_district_clusters = [
     'ranchi' => [
         'name' => 'Ranchi',
-        'url' => '/packers-and-movers-in-ranchi',
+        'url' => '/',
         'children' => [
             'angada' => [
                 'name' => 'Angada',
