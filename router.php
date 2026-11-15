@@ -14,14 +14,6 @@ $request_uri = isset($_SERVER['REQUEST_URI']) ? $_SERVER['REQUEST_URI'] : '/';
 $path = parse_url($request_uri, PHP_URL_PATH);
 $path = '/' . ltrim($path ? $path : '/', '/');
 
-// 301 Permanent Canonical Redirects for Sister Domains to Primary Domain
-$http_host = strtolower($_SERVER['HTTP_HOST'] ?? '');
-if (strpos($http_host, 'shreeashirwadpackersandmovers.com') !== false || strpos($http_host, 'shreeashirwadpackers.in') !== false) {
-    header('HTTP/1.1 301 Moved Permanently');
-    header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . $path);
-    exit;
-}
-
 // Block direct HTTP access to sensitive database, JSON, and include files
 if (preg_match('#^/(database|includes)/|\.(sqlite|json)$#i', $path)) {
     http_response_code(403);
@@ -198,6 +190,38 @@ $redirect_map = [
     'packers-and-movers-in-tupudana' => '/',
     'routes' => '/'
 ];
+
+// 301 Permanent Smart Canonical Redirects for Sister Domains to Primary Domain
+$http_host = strtolower($_SERVER['HTTP_HOST'] ?? '');
+if (strpos($http_host, 'shreeashirwadpackersandmovers.com') !== false || strpos($http_host, 'shreeashirwadpackers.in') !== false) {
+    $clean_slug = preg_replace('/\.(php|html)$/i', '', trim($path, '/'));
+
+    if (!empty($clean_slug)) {
+        // 1. If direct page exists in pages/, preserve slug and redirect to that exact page
+        if (file_exists(__DIR__ . '/pages/' . $clean_slug . '.php')) {
+            header('HTTP/1.1 301 Moved Permanently');
+            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/' . $clean_slug);
+            exit;
+        }
+        // 2. If it is a registered core service directory
+        if (in_array($clean_slug, $service_slugs)) {
+            header('HTTP/1.1 301 Moved Permanently');
+            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/' . $clean_slug . '/');
+            exit;
+        }
+        // 3. If it is a known redirect in redirect_map
+        if (isset($redirect_map[$clean_slug])) {
+            header('HTTP/1.1 301 Moved Permanently');
+            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . $redirect_map[$clean_slug]);
+            exit;
+        }
+    }
+
+    // 4. Safe fallback for sister domains: If page does NOT exist on primary domain, safely redirect to homepage (Zero 404s!)
+    header('HTTP/1.1 301 Moved Permanently');
+    header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/');
+    exit;
+}
 
 $raw_slug = preg_replace('/\.(php|html)$/i', '', trim($path, '/'));
 if (isset($redirect_map[$raw_slug])) {
@@ -709,6 +733,14 @@ if ($matched_route) {
     </body>
     </html>
     <?php
+    exit;
+}
+
+// Safeguard: If a 404 is hit from a redirected sister domain or referrer, redirect to homepage instead of showing 404
+$referer = strtolower($_SERVER['HTTP_REFERER'] ?? '');
+if (strpos($referer, 'shreeashirwadpackersandmovers.com') !== false || strpos($referer, 'shreeashirwadpackers.in') !== false) {
+    header('HTTP/1.1 301 Moved Permanently');
+    header('Location: ' . SITE_BASE_URL . '/');
     exit;
 }
 
