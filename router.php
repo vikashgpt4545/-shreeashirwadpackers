@@ -191,33 +191,9 @@ $redirect_map = [
     'routes' => '/'
 ];
 
-// 301 Permanent Smart Canonical Redirects for Sister Domains to Primary Domain
+// 301 Permanent Canonical Redirect of Sister Domains to Primary Domain Homepage
 $http_host = strtolower($_SERVER['HTTP_HOST'] ?? '');
 if (strpos($http_host, 'shreeashirwadpackersandmovers.com') !== false || strpos($http_host, 'shreeashirwadpackers.in') !== false) {
-    $clean_slug = preg_replace('/\.(php|html)$/i', '', trim($path, '/'));
-
-    if (!empty($clean_slug)) {
-        // 1. If direct page exists in pages/, preserve slug and redirect to that exact page
-        if (file_exists(__DIR__ . '/pages/' . $clean_slug . '.php')) {
-            header('HTTP/1.1 301 Moved Permanently');
-            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/' . $clean_slug);
-            exit;
-        }
-        // 2. If it is a registered core service directory
-        if (in_array($clean_slug, $service_slugs)) {
-            header('HTTP/1.1 301 Moved Permanently');
-            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/' . $clean_slug . '/');
-            exit;
-        }
-        // 3. If it is a known redirect in redirect_map
-        if (isset($redirect_map[$clean_slug])) {
-            header('HTTP/1.1 301 Moved Permanently');
-            header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . $redirect_map[$clean_slug]);
-            exit;
-        }
-    }
-
-    // 4. Safe fallback for sister domains: If page does NOT exist on primary domain, safely redirect to homepage (Zero 404s!)
     header('HTTP/1.1 301 Moved Permanently');
     header('Location: ' . PRODUCTION_CANONICAL_DOMAIN . '/');
     exit;

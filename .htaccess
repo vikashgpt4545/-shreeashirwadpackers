@@ -6,20 +6,7 @@
 Options -Indexes
 RewriteEngine On
 
-# 301 Permanent Smart Canonical Redirects for Sister Domains (shreeashirwadpackersandmovers.com & shreeashirwadpackers.in)
-# 1. If target page exists in pages/, preserve slug and redirect to that exact page
-RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackersandmovers\.com$ [NC,OR]
-RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackers\.in$ [NC]
-RewriteCond %{DOCUMENT_ROOT}/pages/$1.php -f
-RewriteRule ^(.+)$ https://www.shreeashirwadpackers.com/$1 [R=301,L]
-
-# 2. If target is a registered core service directory, redirect to canonical service URL
-RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackersandmovers\.com$ [NC,OR]
-RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackers\.in$ [NC]
-RewriteCond %{REQUEST_URI} ^/(residential-shifting|business-shifting|vehicle-shifting|packing-and-unpacking|loading-and-unloading-services|warehouse-service|international-service|domestics-service|insurance-service)/?
-RewriteRule ^(.*)$ https://www.shreeashirwadpackers.com/$1 [R=301,L]
-
-# 3. If target page does NOT exist on the primary domain -> Safely Redirect to Homepage (Zero 404s!)
+# 301 Permanent Full Canonical Redirect of Sister Domains to Homepage
 RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackersandmovers\.com$ [NC,OR]
 RewriteCond %{HTTP_HOST} ^(www\.)?shreeashirwadpackers\.in$ [NC]
 RewriteRule ^.*$ https://www.shreeashirwadpackers.com/ [R=301,L]
