@@ -187,25 +187,13 @@ function inject_universal_google_tag(string $buffer): string {
  * Universal Official GMB Phone Synchronizer
  * Ensures every page rendered across the entire website displays the single official
  * Google Business Profile phone number (9835565233) across all buttons, tel: links,
- * WhatsApp links, body copy, and JSON-LD schema, while strictly preserving existing
- * <title> and <meta name="description"> tags untouched.
+ * WhatsApp links, body copy, JSON-LD schema, and any <title> / <meta description>
+ * that contains a legacy phone number (preserving all other text verbatim).
  */
 function unify_official_gmb_phone(string $buffer): string {
     if (empty($buffer)) {
         return $buffer;
     }
-
-    // Preserve existing <title> and <meta name="description"> tags verbatim
-    $preserved = [];
-    $buffer = preg_replace_callback(
-        '/<title\b[^>]*>.*?<\/title>|<meta\b[^>]*\bname\s*=\s*["\']description["\'][^>]*>/is',
-        function($m) use (&$preserved) {
-            $token = '__KEEP_META_TAG_' . count($preserved) . '__';
-            $preserved[$token] = $m[0];
-            return $token;
-        },
-        $buffer
-    );
 
     // Replace all legacy phone formats with official GMB number 9835565233
     $replacements = [
@@ -229,11 +217,6 @@ function unify_official_gmb_phone(string $buffer): string {
         '$19835565233',
         $buffer
     );
-
-    // Restore original <title> and <meta name="description"> tags untouched
-    if (!empty($preserved)) {
-        $buffer = str_replace(array_keys($preserved), array_values($preserved), $buffer);
-    }
 
     return $buffer;
 }

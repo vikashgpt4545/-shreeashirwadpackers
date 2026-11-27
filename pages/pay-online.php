@@ -12,7 +12,7 @@ if (!defined('BASE_PATH')) {
 require_once BASE_PATH . '/includes/config.php';
 require_once BASE_PATH . '/includes/seo.php';
 
-$page_title = "Pay Online - Shree Ashirwad Packers and Movers - 8409531615";
+$page_title = "Pay Online - Shree Ashirwad Packers and Movers - 9835565233";
 $meta_description = "Pay your moving invoice online securely with Shree Ashirwad Packers & Movers. Official Axis Bank Upper Bazaar Ranchi account details: 921020039005609, IFSC: UTIB0004102.";
 $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
 ?>

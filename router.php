@@ -364,7 +364,7 @@ $routes_registry = [
     // 2-4. Core / Utility Pages (No trailing slashes in source list)
     '/about' => [
         'type' => 'utility',
-        'title' => 'About Shree Ashirwad Packers - 8409531615',
+        'title' => 'About Shree Ashirwad Packers - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/about'
     ],
     '/gallery' => [
@@ -386,47 +386,47 @@ $routes_registry = [
     // 5-13. 9 Core Services (With trailing slashes in source list)
     '/residential-shifting/' => [
         'type' => 'service',
-        'title' => 'Residential Shifting Services in Ranchi - 8409531615',
+        'title' => 'Residential Shifting Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/residential-shifting/'
     ],
     '/business-shifting/' => [
         'type' => 'service',
-        'title' => 'Business Shifting Services in Ranchi - 8409531615',
+        'title' => 'Business Shifting Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/business-shifting/'
     ],
     '/vehicle-shifting/' => [
         'type' => 'service',
-        'title' => 'Vehicle Shifting Services in Ranchi - 8409531615',
+        'title' => 'Vehicle Shifting Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/vehicle-shifting/'
     ],
     '/packing-and-unpacking/' => [
         'type' => 'service',
-        'title' => 'Packing and Unpacking Services in Ranchi - 8409531615',
+        'title' => 'Packing and Unpacking Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/packing-and-unpacking/'
     ],
     '/loading-and-unloading-services/' => [
         'type' => 'service',
-        'title' => 'Loading and Unloading Services in Ranchi - 8409531615',
+        'title' => 'Loading and Unloading Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/loading-and-unloading-services/'
     ],
     '/warehouse-service/' => [
         'type' => 'service',
-        'title' => 'Warehouse Services in Ranchi - 8409531615',
+        'title' => 'Warehouse Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/warehouse-service/'
     ],
     '/international-service/' => [
         'type' => 'service',
-        'title' => 'International Moving Services in Ranchi - 8409531615',
+        'title' => 'International Moving Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/international-service/'
     ],
     '/domestics-service/' => [
         'type' => 'service',
-        'title' => 'Domestic Moving Services in Ranchi - 8409531615',
+        'title' => 'Domestic Moving Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/domestics-service/'
     ],
     '/insurance-service/' => [
         'type' => 'service',
-        'title' => 'Insurance Services in Ranchi - 8409531615',
+        'title' => 'Insurance Services in Ranchi - 9835565233',
         'canonical' => PRODUCTION_CANONICAL_DOMAIN . '/insurance-service/'
     ],
 

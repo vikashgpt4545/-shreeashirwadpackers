@@ -11,7 +11,7 @@
 require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/seo.php';
 
-$page_title = "Moving Guides & Packing Tips Blog | Shree Ashirwad Packers Ranchi - 8409531615";
+$page_title = "Moving Guides & Packing Tips Blog | Shree Ashirwad Packers Ranchi - 9835565233";
 $meta_desc = "Explore 49 comprehensive relocation guides, DIY packing tutorials, price charts, vehicle shifting tips, and intercity moving manuals by Shree Ashirwad Packers Ranchi.";
 $canonical_url = "https://www.shreeashirwadpackers.com/blog";
 $site_url = SITE_BASE_URL;
