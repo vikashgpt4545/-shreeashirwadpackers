@@ -89,7 +89,7 @@ $meta_keywords = "bike transport in ranchi, two wheeler transport in ranchi, mot
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+918409531615",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "bike transport in ranchi, two wheeler transport in ranchi, motorcycle transport in ranchi, bike parcel service ranchi, vehicle shifting services in ranchi",
@@ -137,7 +137,7 @@ $meta_keywords = "bike transport in ranchi, two wheeler transport in ranchi, mot
       "@type": "MovingCompany",
       "@id": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/#movingcompany",
       "name": "<?php echo BUSINESS_NAME; ?>",
-      "telephone": "+918409531615",
+      "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
       "url": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/",
       "image": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/assets/images/logo.png",
       "address": {
@@ -182,8 +182,8 @@ $meta_keywords = "bike transport in ranchi, two wheeler transport in ranchi, mot
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Packers and Movers in Ranchi",
-        "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
+        "name": "Vehicle Shifting",
+        "item": "<?php echo SITE_BASE_URL; ?>/vehicle-shifting/"
       },
       {
         "@type": "ListItem",

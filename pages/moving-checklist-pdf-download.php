@@ -30,7 +30,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/moving-checklist-pdf-down
         "url": "<?php echo $canonical_url; ?>",
         "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "email": "enquiry@shreeashirwadpackers.com",
-        "priceRange": "Free Resource",
+        "priceRange": "₹₹",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
@@ -47,8 +47,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/moving-checklist-pdf-down
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
         }
     }
     </script>
@@ -68,8 +68,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/moving-checklist-pdf-down
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Packers and Movers in Ranchi",
-                "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
+                "name": "Relocation Guides",
+                "item": "<?php echo SITE_BASE_URL; ?>/blog"
             },
             {
                 "@type": "ListItem",

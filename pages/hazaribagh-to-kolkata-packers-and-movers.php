@@ -88,7 +88,7 @@ $meta_keywords = "hazaribagh to kolkata packers and movers, packers and movers h
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/door-to-door-delivery-truck-jharkhand.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+919835565233",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "hazaribagh to kolkata packers and movers, packers and movers hazaribagh to kolkata",
@@ -96,18 +96,18 @@ $meta_keywords = "hazaribagh to kolkata packers and movers, packers and movers h
     "paymentAccepted": "Cash, UPI, Net Banking, Cheque",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Matwari Main Road, Near Jhanda Chowk",
-      "addressLocality": "Hazaribagh",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
-      "postalCode": "825301",
+      "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 23.9960,
-      "longitude": 85.3680
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=23.9960,85.3680",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",

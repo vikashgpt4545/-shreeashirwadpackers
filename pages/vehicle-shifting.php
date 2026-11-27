@@ -119,7 +119,7 @@ require_once __DIR__ . '/includes/seo.php';
             <div class="credential-info">
               <span class="credential-number">4.9 / 5.0 ★</span>
               <span class="credential-title">Google Verified</span>
-              <span class="credential-sub">664+ Real Customer Reviews</span>
+              <span class="credential-sub">703+ Real Customer Reviews</span>
             </div>
           </div>
 
@@ -134,39 +134,39 @@ require_once __DIR__ . '/includes/seo.php';
           
           <div class="about-images-wrapper">
             <div class="about-image-main">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Hydraulic Car Carrier Loading and Vehicle Shifting in Ranchi - Shree Ashirwad Packers" title="Vehicle Shifting Services in Ranchi - Professional Car Carrier Loading" width="560" height="380" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Hydraulic Car Carrier Loading and Vehicle Shifting in Ranchi - Shree Ashirwad Packers" title="Vehicle Shifting Services in Ranchi - Professional Car Carrier Loading" width="560" height="380" loading="lazy">
               <div class="about-badge-floating">
                 <span class="badge-num">100%</span>
                 <span class="badge-txt">Enclosed Carriers</span>
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/two-wheeler-motorcycle-carrier-jharkhand.jpg" alt="Two Wheeler Motorcycle and Scooter Carrier in Jharkhand - Shree Ashirwad Packers" title="Two-Wheeler Motorcycle Carrier Transit" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/two-wheeler-motorcycle-carrier-jharkhand.jpg" alt="Two Wheeler Motorcycle and Scooter Carrier in Jharkhand - Shree Ashirwad Packers" title="Two-Wheeler Motorcycle Carrier Transit" width="280" height="190" loading="lazy">
             </div>
           </div>
 
           <div class="about-content">
             <div class="section-tag">Automotive Logistics Specialists</div>
             <h2 class="section-title">
-              Safe & Reliable <span class="gradient-text">Car & Bike Transport in Ranchi</span>
+              Safe &amp; Reliable <span class="gradient-text">Car &amp; Bike Transport in Ranchi</span>
             </h2>
             
             <p class="about-lead">
-              Your car or two-wheeler is one of your most valuable personal assets. Driving it across hundreds of highway kilometers when relocating exposes your vehicle to severe road hazards, tire punctures, stone chips, reckless traffic, and engine strain. At <strong>Shree Ashirwad Packers and Movers Ranchi</strong>, we provide premier <strong>car transport in ranchi</strong>, specialized <strong>bike transport in ranchi</strong>, and certified <strong>vehicle shifting packers and movers</strong> solutions that eliminate every mile of driving risk.
+              Your car or two-wheeler is a valuable investment. Driving across national highways during relocation exposes your vehicle to stone chips, mechanical wear, and traffic hazards. At <strong>Shree Ashirwad Packers and Movers</strong>, we provide dedicated <a href="<?php echo SITE_BASE_URL; ?>/car-transport-in-ranchi" style="color:#ff6a28; font-weight:700;">car transport in Ranchi</a> and scratch-free <a href="<?php echo SITE_BASE_URL; ?>/bike-transport-in-ranchi" style="color:#ff6a28; font-weight:700;">bike transport in Ranchi</a> with zero-odometer carrier delivery.
             </p>
 
             <p class="about-text">
-              We operate an expansive fleet of specialized, enclosed hydraulic <strong>car carrier service in ranchi</strong> vehicles and custom wooden-crated <strong>motorcycle transport service in ranchi</strong> setups. Whether you need fast <strong>scooty transport from ranchi</strong> or heavy <strong>two wheeler transport in ranchi jharkhand</strong>, our local teams provide doorstep pickup. From high-density residential hubs served by our <strong>packers and movers in kanke road ranchi</strong>, <strong>packers and movers in harmu ranchi</strong>, and <strong>packers and movers in morabadi ranchi</strong>, to bustling commercial corridors handled by our <strong>packers and movers in bariatu ranchi</strong>, <strong>packers and movers in lalpur ranchi</strong>, <strong>packers and movers in doranda ranchi</strong>, and <strong>packers and movers in ratu road ranchi</strong>, we guarantee zero odometer highway transit.
+              We operate enclosed hydraulic car carrier trailers and wooden-crated two-wheeler transport with doorstep pickup across Kanke Road, Harmu, Morabadi, Bariatu, Lalpur, Doranda, and Ratu Road. Estimate two-wheeler shipping costs instantly using our <a href="<?php echo SITE_BASE_URL; ?>/bike-transport-charges-calculator" style="color:#ff6a28; font-weight:700;">Bike Transport Charges Calculator</a>.
             </p>
 
             <p class="about-text">
-              Recognized as the <strong>best packers and movers in ranchi</strong> and among the most <strong>trusted packers and movers in ranchi</strong>, Shree Ashirwad Packers is proud to be the leading <strong>packers and movers in ranchi jharkhand</strong>. As accredited <strong>iba approved packers and movers in ranchi</strong> and an <strong>iso certified packers and movers in ranchi</strong> company, we seamlessly bridge Ranchi with <strong>packers and movers in jamshedpur</strong>, <strong>packers and movers in dhanbad</strong>, <strong>packers and movers in bokaro</strong>, <strong>packers and movers in deoghar</strong>, and <strong>packers and movers in hazaribagh</strong>. Every vehicle transported is backed by a 360-degree digital inspection report, full marine transit insurance underwritten by nationalized insurers, and legitimate documentation accepted by 100% of corporate and government employers for relocation claims.
+              As an IBA-approved and ISO 9001:2015 certified mover headquartered in Ranchi with a direct branch in Bokaro, we connect Jharkhand cities including Jamshedpur, Dhanbad, Deoghar, and Hazaribagh to every Indian metro. Every shipment includes a 360-degree vehicle condition report, transit insurance, and employer-accepted reimbursement bills.
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Call Vehicle Transport Desk at 8409531615">
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Vehicle Transport Desk at 9835565233">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Call Vehicle Desk: 8409531615
+                Call Vehicle Desk: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Contact Shree Ashirwad Packers Ranchi Office">Book Vehicle Survey &rarr;</a>
             </div>

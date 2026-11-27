@@ -98,11 +98,6 @@ require_once __DIR__ . '/../includes/seo.php';
       ],
       "opens": "00:00",
       "closes": "23:59"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "703"
     }
   }
   </script>
@@ -195,12 +190,6 @@ require_once __DIR__ . '/../includes/seo.php';
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Packers and Movers in Ranchi",
-        "item": "https://www.shreeashirwadpackers.com/packers-and-movers-in-ranchi"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
         "name": "Packers and Movers Charges in Ranchi",
         "item": "https://www.shreeashirwadpackers.com/packers-and-movers-charges-in-ranchi"
       }
@@ -852,12 +841,12 @@ require_once __DIR__ . '/../includes/seo.php';
     <h3 style="margin-top:0;">Explore Ranchi Relocation Guides, Service Hubs & Highway Corridors</h3>
     <p style="font-size: 0.95rem; color: #64748b;">Navigate our complete cluster of handcrafted relocation guides and regional corridors connecting Jharkhand's capital city:</p>
     <div class="cluster-grid">
-      <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" class="cluster-link-item">📍 Ranchi Main Hub & City HQ</a>
+      <a href="<?php echo SITE_BASE_URL; ?>/" class="cluster-link-item">📍 Ranchi Main Hub & City HQ</a>
       <a href="<?php echo SITE_BASE_URL; ?>/complete-guide-to-house-shifting-in-ranchi" class="cluster-link-item">📖 Complete Ranchi Shifting Guide</a>
-      <a href="<?php echo SITE_BASE_URL; ?>/household-shifting-services-in-ranchi" class="cluster-link-item">🏠 Household Shifting Ranchi</a>
+      <a href="<?php echo SITE_BASE_URL; ?>/residential-shifting/" class="cluster-link-item">🏠 Household Shifting Ranchi</a>
       <a href="<?php echo SITE_BASE_URL; ?>/bike-transport-in-ranchi" class="cluster-link-item">🏍️ Bike Transport in Ranchi</a>
       <a href="<?php echo SITE_BASE_URL; ?>/car-transport-in-ranchi" class="cluster-link-item">🚗 Car Carrier Services Ranchi</a>
-      <a href="<?php echo SITE_BASE_URL; ?>/local-shifting-services-in-ranchi" class="cluster-link-item">🚚 Local Shifting in Ranchi</a>
+      <a href="<?php echo SITE_BASE_URL; ?>/tempo-service-in-ranchi" class="cluster-link-item">🚚 Tempo & Local Shifting Ranchi</a>
       <a href="<?php echo SITE_BASE_URL; ?>/ranchi-to-patna-packers-and-movers" class="cluster-link-item">🛣️ Ranchi to Patna Movers</a>
       <a href="<?php echo SITE_BASE_URL; ?>/ranchi-to-kolkata-packers-and-movers" class="cluster-link-item">🛣️ Ranchi to Kolkata Movers</a>
       <a href="<?php echo SITE_BASE_URL; ?>/ranchi-to-delhi-packers-and-movers" class="cluster-link-item">🛣️ Ranchi to Delhi Movers</a>

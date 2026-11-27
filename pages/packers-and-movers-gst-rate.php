@@ -28,11 +28,11 @@ require_once BASE_PATH . '/includes/config.php';
         "image": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
         "@id": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-gst-rate#movingcompany",
         "url": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-gst-rate",
-        "telephone": "+918409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "₹3,500 - ₹65,000",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Harmu Road, Near Sahajanand Chowk",
+            "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
             "addressLocality": "Ranchi",
             "addressRegion": "Jharkhand",
             "postalCode": "834002",
@@ -40,22 +40,22 @@ require_once BASE_PATH . '/includes/config.php';
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 23.3441,
-            "longitude": 85.3096
+            "latitude": 23.3639813,
+            "longitude": 85.3090259
         },
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
         },
         "areaServed": {
             "@type": "Country",
             "name": "India"
         },
         "sameAs": [
-            "https://www.facebook.com/shreeashirwadpackers",
-            "https://twitter.com/ashirwadpackers"
+            "<?php echo SOCIAL_FACEBOOK; ?>",
+            "<?php echo SOCIAL_TWITTER; ?>"
         ]
     }
     </script>
@@ -695,7 +695,7 @@ require_once BASE_PATH . '/includes/config.php';
         <p>To calculate your estimated moving tariff with accurate GST breakdowns, explore our <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi" style="color: #0d9488; font-weight: 700; text-decoration: underline;">live packers and movers charges calculator</a>, check our <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km" style="color: #0d9488; font-weight: 700; text-decoration: underline;">per km rate card</a>, and inspect our complete guide on <a href="<?php echo SITE_BASE_URL; ?>/iba-approved-packers-and-movers-bill-format" style="color: #0d9488; font-weight: 700; text-decoration: underline;">IBA approved packers and movers bill formats</a>.</p>
 
         <div class="pmgst-img-container">
-            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Sofa furniture protective wrapping and edge padding with authentic GST billing" width="580" height="386" loading="lazy">
+            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Sofa furniture protective wrapping and edge padding with authentic GST billing" width="580" height="386">
         </div>
 
         <!-- Section 5: Common GST Fraud & How to Spot Fake Moving Bills -->
@@ -763,7 +763,7 @@ require_once BASE_PATH . '/includes/config.php';
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Packers and Movers Charges Per KM</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi">Live Relocation Cost Calculator</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/single-item-furniture-shifting-service">Single Item Shifting Services</a>
-                <a href="<?php echo SITE_BASE_URL; ?>/household-goods-storage-and-warehousing">Household Storage &amp; Warehousing</a>
+                <a href="<?php echo SITE_BASE_URL; ?>/warehouse-service/">Household Storage &amp; Warehousing</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">Intercity Moving Rate Calculator</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/">Shree Ashirwad Central Company Headquarters</a>
             </div>
@@ -774,8 +774,8 @@ require_once BASE_PATH . '/includes/config.php';
             <h2>Need 100% GST-Compliant Moving with Verified Invoicing?</h2>
             <p>Contact Shree Ashirwad Packers and Movers today for certified relocation services with legitimate 100% tax-compliant invoicing, Input Tax Credit support, and transparent written rate contracts.</p>
             <div class="pmgst-btn-row">
-                <a href="tel:+918409531615" class="pmgst-btn-call">Call GST Desk: 8409531615</a>
-                <a href="https://wa.me/918409531615?text=Hello%20Shree%20Ashirwad,%20I%20need%20a%20GST-compliant%20moving%20quote" class="pmgst-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Tax Desk</a>
+                <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="pmgst-btn-call">Call GST Desk: <?php echo PRIMARY_PHONE; ?></a>
+                <a href="https://wa.me/919835565233?text=Hello%20Shree%20Ashirwad,%20I%20need%20a%20GST-compliant%20moving%20quote" class="pmgst-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Tax Desk</a>
             </div>
         </div>
     </main>

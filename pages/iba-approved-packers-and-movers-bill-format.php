@@ -28,11 +28,11 @@ require_once BASE_PATH . '/includes/config.php';
         "image": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
         "@id": "<?php echo SITE_BASE_URL; ?>/iba-approved-packers-and-movers-bill-format#movingcompany",
         "url": "<?php echo SITE_BASE_URL; ?>/iba-approved-packers-and-movers-bill-format",
-        "telephone": "+918409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "₹3,500 - ₹65,000",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Harmu Road, Near Sahajanand Chowk",
+            "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
             "addressLocality": "Ranchi",
             "addressRegion": "Jharkhand",
             "postalCode": "834002",
@@ -40,22 +40,22 @@ require_once BASE_PATH . '/includes/config.php';
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 23.3441,
-            "longitude": 85.3096
+            "latitude": 23.3639813,
+            "longitude": 85.3090259
         },
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
         },
         "areaServed": {
             "@type": "Country",
             "name": "India"
         },
         "sameAs": [
-            "https://www.facebook.com/shreeashirwadpackers",
-            "https://twitter.com/ashirwadpackers"
+            "<?php echo SOCIAL_FACEBOOK; ?>",
+            "<?php echo SOCIAL_TWITTER; ?>"
         ]
     }
     </script>
@@ -711,7 +711,7 @@ require_once BASE_PATH . '/includes/config.php';
         <p>For more detailed tax compliance information, check our guide on <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-gst-rate" style="color: #1e3a8a; font-weight: 700; text-decoration: underline;">Packers and Movers GST Rates (18% vs 5%)</a>, calculate your route estimates with our <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi" style="color: #1e3a8a; font-weight: 700; text-decoration: underline;">live relocation cost calculator</a>, and review our <a href="<?php echo SITE_BASE_URL; ?>/how-to-calculate-packers-and-movers-charges" style="color: #1e3a8a; font-weight: 700; text-decoration: underline;">guide to calculating moving charges</a>.</p>
 
         <div class="ibab-img-container">
-            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Sofa furniture protective wrapping and edge padding with verified IBA billing paperwork" width="580" height="386" loading="lazy">
+            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/sofa-furniture-protective-packing-ranchi.jpg" alt="Sofa furniture protective wrapping and edge padding with verified IBA billing paperwork" width="580" height="386">
         </div>
 
         <!-- Section 5: Why Bank and PSU Staff Trust Shree Ashirwad -->
@@ -774,7 +774,7 @@ require_once BASE_PATH . '/includes/config.php';
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Packers and Movers Charges Per KM</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi">Live Relocation Cost Calculator</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/single-item-furniture-shifting-service">Single Item Shifting Services</a>
-                <a href="<?php echo SITE_BASE_URL; ?>/household-goods-storage-and-warehousing">Household Storage &amp; Warehousing</a>
+                <a href="<?php echo SITE_BASE_URL; ?>/warehouse-service/">Household Storage &amp; Warehousing</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">Intercity Moving Rate Calculator</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/">Shree Ashirwad Central Company Headquarters</a>
             </div>
@@ -785,8 +785,8 @@ require_once BASE_PATH . '/includes/config.php';
             <h2>Transferring Soon? Get 100% Audit-Proof Relocation Billing</h2>
             <p>Contact Shree Ashirwad Packers and Movers today. Get verified IBA-standard moving documentation, original LR Bilties, stamped receipts, and guaranteed smooth reimbursement processing.</p>
             <div class="ibab-btn-row">
-                <a href="tel:+918409531615" class="ibab-btn-call">Call Claim Helpdesk: 8409531615</a>
-                <a href="https://wa.me/918409531615?text=Hello%20Shree%20Ashirwad,%20I%20need%20transfer%20reimbursement%20bill%20support" class="ibab-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Claims Desk</a>
+                <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="ibab-btn-call">Call Claim Helpdesk: <?php echo PRIMARY_PHONE; ?></a>
+                <a href="https://wa.me/919835565233?text=Hello%20Shree%20Ashirwad,%20I%20need%20transfer%20reimbursement%20bill%20support" class="ibab-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Claims Desk</a>
             </div>
         </div>
     </main>

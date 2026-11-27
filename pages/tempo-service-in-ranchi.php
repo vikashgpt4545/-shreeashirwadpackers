@@ -29,7 +29,7 @@ $canonical_url = PRODUCTION_CANONICAL_DOMAIN . "/tempo-service-in-ranchi";
         "name": "Shree Ashirwad Packers and Movers - Tempo & Mini Truck Division Ranchi",
         "image": "<?php echo SITE_BASE_URL; ?>/images/door-to-door-delivery-truck-jharkhand.jpg",
         "url": "<?php echo $canonical_url; ?>",
-        "telephone": "+918409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "₹750 - ₹4,500",
         "address": {
             "@type": "PostalAddress",
@@ -47,8 +47,8 @@ $canonical_url = PRODUCTION_CANONICAL_DOMAIN . "/tempo-service-in-ranchi";
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "06:00",
-            "closes": "23:00"
+            "opens": "00:00",
+            "closes": "23:59"
         }
     }
     </script>
@@ -68,12 +68,6 @@ $canonical_url = PRODUCTION_CANONICAL_DOMAIN . "/tempo-service-in-ranchi";
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Packers and Movers in Ranchi",
-                "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
                 "name": "Tempo Service in Ranchi",
                 "item": "<?php echo $canonical_url; ?>"
             }

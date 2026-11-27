@@ -88,7 +88,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+919835565233",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "packers and movers in hazaribagh, best packers and movers in hazaribagh, household shifting in hazaribagh, house shifting hazaribagh, packers and movers barkagaon, packers and movers bsf meru, packers and movers ntpc hazaribagh, packers and movers hazaribagh to ranchi, packers and movers hazaribagh to patna, car transport in hazaribagh, bike parcel hazaribagh, iba approved packers in hazaribagh",
@@ -96,18 +96,18 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
     "paymentAccepted": "Cash, UPI, Net Banking, Cheque",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Matwari Main Road, Near Jhanda Chowk",
-      "addressLocality": "Hazaribagh",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
-      "postalCode": "825301",
+      "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 23.9960,
-      "longitude": 85.3680
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=23.9960,85.3680",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -120,13 +120,16 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
           "Saturday",
           "Sunday"
         ],
-        "opens": "07:00",
-        "closes": "22:00"
+        "opens": "00:00",
+        "closes": "23:59"
       }
     ],
     "sameAs": [
-      "https://www.facebook.com/shreeashirwadpackers",
-      "https://www.instagram.com/shreeashirwadpackers"
+      "<?php echo SOCIAL_FACEBOOK; ?>",
+      "<?php echo SOCIAL_TWITTER; ?>",
+      "<?php echo SOCIAL_INSTAGRAM; ?>",
+      "<?php echo SOCIAL_YOUTUBE; ?>",
+      "<?php echo SOCIAL_PINTEREST; ?>"
     ],
     "areaServed": [
       { "@type": "AdministrativeArea", "name": "Hazaribagh" },
@@ -141,14 +144,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
       { "@type": "AdministrativeArea", "name": "Chauparan" },
       { "@type": "AdministrativeArea", "name": "Ichak" },
       { "@type": "AdministrativeArea", "name": "Pelawal" }
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "388",
-      "bestRating": "5",
-      "worstRating": "1"
-    }
+    ]
   }
   </script>
 
@@ -167,8 +163,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Jharkhand Relocation Services",
-        "item": "<?php echo SITE_BASE_URL; ?>/#service-areas"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -191,7 +187,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-haz
         "name": "Why is Shree Ashirwad the best packers and movers in Hazaribagh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shree Ashirwad Packers and Movers brings more than 16 years of verified relocation expertise to Hazaribagh. We offer standardized 5-layer protective packing, trained in-house moving labor, authentic IBA-approved bills for BSF, NTPC, CCL, and bank employees, dedicated GPS-tracked container trucks, and seamless transit across NH-20 and NH-19 towards Ranchi, Patna, Kolkata, and Delhi NCR."
+          "text": "Shree Ashirwad Packers and Movers brings more than 15 years of verified relocation expertise to Hazaribagh. We offer standardized 5-layer protective packing, trained in-house moving labor, authentic IBA-approved bills for BSF, NTPC, CCL, and bank employees, dedicated GPS-tracked container trucks, and seamless transit across NH-20 and NH-19 towards Ranchi, Patna, Kolkata, and Delhi NCR."
         }
       },
       {

@@ -74,10 +74,22 @@ $redirect_map = [
     'packers-and-movers-in-silli-ranchi' => '/packers-and-movers-in-silli',
     'packers-and-movers-in-sonahatu-ranchi' => '/packers-and-movers-in-sonahatu',
 
-    // Ranchi Head-Term Cannibalization Consolidation to Homepage Authority
+    // Ranchi Head-Term & Service Cannibalization Consolidation to Canonical Hubs
     'packers-and-movers-in-ranchi-jharkhand' => '/',
     'professional-packers-and-movers-in-ranchi' => '/',
     'packers-and-movers-in-ranchi' => '/',
+    'warehouse-services-in-ranchi' => '/warehouse-service/',
+    'household-goods-storage-and-warehousing' => '/warehouse-service/',
+    'household-storage-guide-ranchi' => '/warehouse-service/',
+    'residential-shifting-services-in-ranchi' => '/residential-shifting/',
+    'household-shifting-services-in-ranchi' => '/residential-shifting/',
+    'local-shifting-services-in-ranchi' => '/residential-shifting/',
+    'office-shifting-services-in-ranchi' => '/business-shifting/',
+    'it-office-and-data-center-relocation-in-ranchi' => '/business-shifting/',
+    'server-and-it-data-center-relocation-ranchi' => '/business-shifting/',
+    'data-center-server-and-office-relocation' => '/business-shifting/',
+    'vehicle-shifting-services-in-ranchi' => '/vehicle-shifting/',
+    'bike-transport-guide-ranchi' => '/bike-transport-in-ranchi',
 
     // Spelling Duplicates & Regional Slugs
     'packers-and-movers-in-bahragora' => '/packers-and-movers-in-baharagora',
@@ -149,7 +161,7 @@ $redirect_map = [
     'contact-us.html' => '/contact',
     'car-shifting-charges-calculator' => '/car-transportation-cost-calculator',
     'intercity-packers-and-movers-cost-calculator' => '/packers-and-movers-cost-calculator',
-    'intercity-relocation-services' => '/residential-shifting/',
+    'intercity-relocation-services' => '/domestics-service/',
     'intercity-packers-and-movers' => '/packers-and-movers-cost-calculator',
     'ranchi-to-delhi-relocation-guide' => '/ranchi-to-delhi-shifting-guide',
     'ranchi-to-bangalore-relocation-guide' => '/ranchi-to-bangalore-packers-and-movers',
@@ -231,22 +243,79 @@ if ($path !== '/' && substr($path, -1) === '/' && !in_array(trim($path, '/'), $s
 // Direct file check for standalone scripts, pages, and static assets
 $clean_slug = preg_replace('/\.php$/i', '', trim($path, '/'));
 if (!empty($clean_slug) && file_exists(__DIR__ . '/pages/' . $clean_slug . '.php')) {
+    // Protect sitewide quality score: send X-Robots-Tag noindex,follow for out-of-Jharkhand doorway pages
+    $jharkhand_anchors = [
+        'ranchi', 'bokaro', 'dhanbad', 'jamshedpur', 'hazaribagh', 'deoghar', 'giridih', 'ramgarh',
+        'dumka', 'daltonganj', 'palamu', 'chaibasa', 'koderma', 'gumla', 'lohardaga', 'chatra',
+        'garhwa', 'gharwha', 'godda', 'jamtara', 'khunti', 'latehar', 'pakur', 'sahibganj',
+        'saraikela', 'seraikela', 'simdega', 'jharkhand', 'medininagar', 'chas', 'phusro',
+        'ghatshila', 'baharagora', 'chakradharpur', 'madhupur', 'jasidih', 'jhumri', 'chirkunda',
+        'barhi', 'barkagaon', 'namkum', 'harmu', 'morabadi', 'bariatu', 'kanke', 'lalpur',
+        'doranda', 'hatia', 'dhurwa', 'kokar', 'ratu', 'booty-more', 'ashok-nagar', 'bundu',
+        'chanho', 'lapung', 'mandar', 'ormanjhi', 'silli', 'sonahatu', 'bermo', 'gomia',
+        'chandrapura', 'jharia', 'katras', 'sindri', 'govindpur', 'nirsa', 'adityapur', 'gamharia',
+        'patratu', 'mandi', 'bhurkunda', 'rajrappa', 'basukinath', 'rajmahal', 'barharwa',
+        'hussainabad', 'nagar-untari', 'bishrampur', 'chakulia', 'musabani', 'jadugora', 'manoharpur',
+        'noamundi', 'barajamda', 'torpa', 'tamar', 'angara', 'muri', 'tatisilwai', 'tupudana', 'hinoo'
+    ];
+    $out_of_state_metros = [
+        '-bangalore', '-bengaluru', '-mumbai', '-pune', '-hyderabad', '-chennai', '-delhi',
+        '-noida', '-gurgaon', '-gurugram', '-faridabad', '-ghaziabad', '-kolkata', '-howrah',
+        '-jaipur', '-ahmedabad', '-surat', '-vadodara', '-rajkot', '-indore', '-bhopal',
+        '-lucknow', '-kanpur', '-chandigarh', '-mohali', '-panchkula', '-haldwani', '-dehradun',
+        '-srinagar', '-jammu', '-amritsar', '-ludhiana', '-jalandhar', '-nagpur', '-nashik',
+        '-thane', '-navi-mumbai', '-kochi', '-coimbatore', '-madurai', '-vijayawada',
+        '-visakhapatnam', '-vizag', '-mysore', '-mangalore', '-guwahati', '-bhubaneswar',
+        '-cuttack', '-raipur', '-patna', '-varanasi', '-agra', '-meerut', '-jodhpur', '-udaipur',
+        '-kota', '-gwalior', '-jabalpur', '-ujjain', '-sagar', '-ratlam', '-morbi', '-tirupur',
+        '-salem', '-tirunelveli', '-kurnool', '-guntur', '-nellore', '-warangal', '-puducherry',
+        '-jhansi', '-bareilly', '-aligarh', '-gorakhpur', '-allahabad', '-prayagraj', '-siliguri',
+        '-durgapur', '-asansol', '-kharagpur', '-rourkela', '-sambalpur', '-bilaspur', '-bhilai'
+    ];
+    $is_jharkhand_slug = false;
+    foreach ($jharkhand_anchors as $anchor) {
+        if (strpos($clean_slug, $anchor) !== false) {
+            $is_jharkhand_slug = true;
+            break;
+        }
+    }
+    $is_non_jh_doorway = false;
+    if (!$is_jharkhand_slug) {
+        // Non-Jharkhand city/locality doorway page
+        if (strpos($clean_slug, 'packers-and-movers-in-') === 0) {
+            foreach ($out_of_state_metros as $metro) {
+                if (strpos($clean_slug, $metro) !== false) {
+                    $is_non_jh_doorway = true;
+                    break;
+                }
+            }
+        }
+        // Non-Jharkhand intercity corridor (neither city is in Jharkhand)
+        if (preg_match('/^[a-z-]+-to-[a-z-]+-packers-and-movers$/i', $clean_slug)) {
+            $is_non_jh_doorway = true;
+        }
+    }
+    if ($is_non_jh_doorway) {
+        header('X-Robots-Tag: noindex, follow');
+    }
     include __DIR__ . '/pages/' . $clean_slug . '.php';
     exit;
 }
 
-// Vizag <-> Visakhapatnam corridor slug interchangeability
+// Vizag <-> Visakhapatnam corridor slug canonical 301 redirect (eliminates HTTP 200 duplicates)
 if (!empty($clean_slug)) {
     if (strpos($clean_slug, '-vizag-') !== false) {
         $alt_slug = str_replace('-vizag-', '-visakhapatnam-', $clean_slug);
         if (file_exists(__DIR__ . '/pages/' . $alt_slug . '.php')) {
-            include __DIR__ . '/pages/' . $alt_slug . '.php';
+            header('HTTP/1.1 301 Moved Permanently');
+            header('Location: ' . SITE_BASE_URL . '/' . $alt_slug);
             exit;
         }
     } elseif (strpos($clean_slug, '-visakhapatnam-') !== false) {
         $alt_slug = str_replace('-visakhapatnam-', '-vizag-', $clean_slug);
         if (file_exists(__DIR__ . '/pages/' . $alt_slug . '.php')) {
-            include __DIR__ . '/pages/' . $alt_slug . '.php';
+            header('HTTP/1.1 301 Moved Permanently');
+            header('Location: ' . SITE_BASE_URL . '/' . $alt_slug);
             exit;
         }
     }
@@ -667,11 +736,10 @@ if ($path === '/contact' || $path === '/contact/') {
     }
 }
 
-// 2. Dispatch Managed Routes (All 45 preserved pages)
+// 2. Fallback: If a registered route lacks a physical page file, return proper 404 (never a thin soft-404 200 page)
 if ($matched_route) {
-    http_response_code(200);
-    $page_title = htmlspecialchars($matched_route['title'], ENT_QUOTES, 'UTF-8');
-    $canonical_url = htmlspecialchars($matched_route['canonical'], ENT_QUOTES, 'UTF-8');
+    http_response_code(404);
+    header('X-Robots-Tag: noindex, follow');
     $base_url = SITE_BASE_URL;
     ?>
     <!DOCTYPE html>
@@ -679,34 +747,27 @@ if ($matched_route) {
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title><?php echo $page_title; ?></title>
-      <meta name="robots" content="index, follow">
-      <link rel="canonical" href="<?php echo $canonical_url; ?>">
+      <title>404 - Page Not Found | Shree Ashirwad Packers</title>
+      <meta name="robots" content="noindex, follow">
       <link rel="stylesheet" href="<?php echo $base_url; ?>/assets/css/style.css">
       <link rel="icon" type="image/png" href="<?php echo $base_url; ?>/assets/images/favicon.png">
     </head>
     <body>
       <?php include __DIR__ . '/includes/header.php'; ?>
-
       <main style="padding: 60px 0; background: #f8fafc; min-height: 50vh;">
-        <div class="container" style="max-width: 800px; text-align: center; background: #ffffff; padding: 40px 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
-          <span style="background:#fff2eb; color:#ff6a28; padding: 6px 14px; border-radius: 9999px; font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">
-            Shree Ashirwad Packers and Movers
-          </span>
-          <h1 style="font-size: 2rem; color: #0f223d; margin: 20px 0 12px; font-weight: 800;"><?php echo $page_title; ?></h1>
-          <p style="color: #64748b; font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
-            We provide fast, dependable, and affordable packing and moving solutions across Jharkhand. This page is active and accounted for in our new high-speed Core PHP system.
+        <div class="container" style="max-width: 720px; text-align: center; background: #ffffff; padding: 40px 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+          <h1 style="font-size: 2.4rem; color: #0f223d; margin: 0 0 12px; font-weight: 800;">Page Not Found</h1>
+          <p style="color: #64748b; font-size: 1.02rem; line-height: 1.6; margin-bottom: 24px;">
+            The requested relocation page is no longer available. Explore our core Ranchi &amp; Jharkhand moving services or call us directly for assistance.
           </p>
           <div style="display:flex; justify-content:center; gap: 14px; flex-wrap: wrap;">
             <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-hero-call">Call: <?php echo PRIMARY_PHONE; ?></a>
-            <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" class="btn-hero-whatsapp">WhatsApp Quote</a>
+            <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btn-hero-whatsapp">WhatsApp Quote</a>
             <a href="<?php echo $base_url; ?>/" class="btn-header-quote">Back to Home</a>
           </div>
         </div>
       </main>
-
       <?php include __DIR__ . '/includes/footer.php'; ?>
-      <script src="<?php echo $base_url; ?>/assets/js/main.js" defer></script>
     </body>
     </html>
     <?php

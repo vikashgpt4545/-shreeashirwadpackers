@@ -55,8 +55,6 @@ require_once BASE_PATH . '/includes/seo.php';
         <nav class="breadcrumb-trail" aria-label="Breadcrumb">
           <a href="<?php echo SITE_BASE_URL; ?>/" title="Return to Shree Ashirwad Packers Homepage">Home</a>
           <span class="breadcrumb-sep">&gt;</span>
-          <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" title="Packers and Movers in Ranchi">Packers and Movers in Ranchi</a>
-          <span class="breadcrumb-sep">&gt;</span>
           <span aria-current="page">About Us</span>
         </nav>
         <h1 class="page-hero-title">
@@ -483,7 +481,7 @@ require_once BASE_PATH . '/includes/seo.php';
         <div class="services-chips-grid">
           
           <div class="service-chip-card">
-            <h4>Household Shifting Services in Ranchi</h4>
+            <h3>Household Shifting Services in Ranchi</h3>
             <p>
               Complete home relocation for 1 BHK, 2 BHK, 3 BHK flats and independent bungalows in Ranchi, Bokaro, Jamshedpur, and Dhanbad with room-by-room unpacking.
             </p>
@@ -491,7 +489,7 @@ require_once BASE_PATH . '/includes/seo.php';
           </div>
 
           <div class="service-chip-card">
-            <h4>Office Shifting Services in Ranchi</h4>
+            <h3>Office Shifting Services in Ranchi</h3>
             <p>
               Zero-downtime commercial corporate relocation including server racks, modular workstations, executive desks, conference rooms, and sensitive file archives.
             </p>
@@ -499,7 +497,7 @@ require_once BASE_PATH . '/includes/seo.php';
           </div>
 
           <div class="service-chip-card">
-            <h4>Car Transport in Ranchi</h4>
+            <h3>Car Transport in Ranchi</h3>
             <p>
               Door-to-door hydraulic closed car carrier service ensuring scratch-free, zero-odometer transit for hatchbacks, sedans, and luxury SUVs across India.
             </p>
@@ -507,7 +505,7 @@ require_once BASE_PATH . '/includes/seo.php';
           </div>
 
           <div class="service-chip-card">
-            <h4>Bike Transport in Ranchi</h4>
+            <h3>Bike Transport in Ranchi</h3>
             <p>
               Specialized two-wheeler motorcycle and scooter packaging using thick foam wrapping, bubble wrap, and sturdy wooden crate enclosures to prevent scratches.
             </p>

@@ -19,7 +19,31 @@ require_once BASE_PATH . '/includes/config.php';
     <meta name="description" content="Calculate accurate packers and movers charges online with our interactive moving cost calculator. Estimate 1 BHK, 2 BHK, 3 BHK, 4 BHK, car & bike shifting costs with zero hidden charges. Call 8409531615.">
     <meta name="keywords" content="packers and movers cost calculator, house shifting price calculator, packers and movers charges calculator, shifting cost estimator, local moving cost calculator, intercity packers cost calculator, packers and movers rate estimator">
     <link rel="canonical" href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">
+    <link rel="icon" type="image/png" href="<?php echo SITE_BASE_URL; ?>/assets/images/favicon.png">
+    <link rel="shortcut icon" href="<?php echo SITE_BASE_URL; ?>/favicon.ico">
+    <meta property="og:title" content="Packers and Movers Cost Calculator | Instant Moving Quote - Shree Ashirwad">
+    <meta property="og:description" content="Calculate accurate packers and movers charges online with our interactive moving cost calculator for 1 BHK, 2 BHK, 3 BHK, 4 BHK, car and bike shifting.">
+    <meta property="og:url" content="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg">
     <link rel="stylesheet" href="<?php echo SITE_BASE_URL; ?>/assets/css/style.css">
+
+    <!-- Schema 0: WebApplication -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Packers and Movers Cost Calculator",
+        "url": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+        }
+    }
+    </script>
 
     <!-- Schema 1: MovingCompany -->
     <script type="application/ld+json">
@@ -29,7 +53,7 @@ require_once BASE_PATH . '/includes/config.php';
         "name": "Shree Ashirwad Packers and Movers",
         "image": "<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg",
         "url": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator",
-        "telephone": "+91-8409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "INR 3,500 - 65,000",
         "address": {
             "@type": "PostalAddress",
@@ -85,7 +109,7 @@ require_once BASE_PATH . '/includes/config.php';
         "provider": {
             "@type": "MovingCompany",
             "name": "Shree Ashirwad Packers and Movers",
-            "telephone": "+91-8409531615"
+            "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>"
         },
         "areaServed": {
             "@type": "Country",
@@ -236,7 +260,7 @@ require_once BASE_PATH . '/includes/config.php';
                         <option value="1bhk" selected>1 BHK Apartment (Standard)</option>
                         <option value="2bhk">2 BHK Apartment / Independent Floor</option>
                         <option value="3bhk">3 BHK Family Flat / Duplex</option>
-                        <option value="4bhk">4 BHK / Luxury Villa / Bunglow</option>
+                        <option value="4bhk">4 BHK / Luxury Villa / Bungalow</option>
                         <option value="bike">Two-Wheeler / Bike Only</option>
                         <option value="car">Car Transportation Only</option>
                     </select>
@@ -298,7 +322,7 @@ require_once BASE_PATH . '/includes/config.php';
                 </div>
             </div>
             <p style="margin: 16px 0 0; font-size: 0.88rem; color: #047857; text-align: center;">
-                *Note: Estimate includes door-to-door delivery, certified packing materials, and skilled labor. Tolls, parking, and optional 3% transit insurance are extra as per actuals.
+                *Note: Estimate includes door-to-door delivery, certified packing materials, and skilled labor. Tolls, parking, and optional 1.5%–3% transit insurance are extra as per actuals.
             </p>
         </div>
     </div>
@@ -311,7 +335,7 @@ require_once BASE_PATH . '/includes/config.php';
         <p>Whether you are shifting locally within Ranchi between neighborhoods like Morabadi, Harmu, Kanke Road, and Bariatu, or organizing an interstate relocation to Patna, Kolkata, Delhi, or Bangalore, our live tariff engine calculates baseline rates across distinct cost buckets. For a comprehensive overview of regional rates, review our dedicated <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi" style="color: #ff6a28; font-weight: 700;">Packers and Movers Charges in Ranchi</a> price guide.</p>
 
         <div class="pmc-image-container">
-            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Packers and Movers Cost Calculator - Household Relocation Cartons" width="580" height="387" loading="lazy">
+            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Packers and Movers Cost Calculator - Household Relocation Cartons" width="580" height="387">
         </div>
 
         <div class="pmc-table-wrap">
@@ -536,8 +560,8 @@ require_once BASE_PATH . '/includes/config.php';
         <h2>Get a Free Written Moving Quote in 15 Minutes</h2>
         <p>Speak directly with our senior relocation estimator for a guaranteed binding rate with zero hidden costs.</p>
         <div class="pmc-cta-btns">
-            <a href="tel:8409531615" class="pmc-btn-call">📞 Call 8409531615</a>
-            <a href="https://wa.me/918409531615?text=Hi%20Shree%20Ashirwad%20Packers%2C%20I%20used%20your%20cost%20calculator%20and%20need%20a%20written%20moving%20estimate." target="_blank" rel="noopener" class="pmc-btn-wa">💬 WhatsApp Instant Quote</a>
+            <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="pmc-btn-call">📞 Call <?php echo PRIMARY_PHONE; ?></a>
+            <a href="https://wa.me/919835565233?text=Hi%20Shree%20Ashirwad%20Packers%2C%20I%20used%20your%20cost%20calculator%20and%20need%20a%20written%20moving%20estimate." target="_blank" rel="noopener" class="pmc-btn-wa">💬 WhatsApp Instant Quote</a>
         </div>
     </div>
 </main>

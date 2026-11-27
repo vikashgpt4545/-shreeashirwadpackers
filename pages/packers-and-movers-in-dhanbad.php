@@ -89,7 +89,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-dha
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+918409531615",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "packers and movers in dhanbad, best packers and movers in dhanbad, movers and packers dhanbad, packers and movers bank more dhanbad, packers and movers saraidhela dhanbad, packers and movers iit ism dhanbad, household shifting services dhanbad, car transport dhanbad, bike transport dhanbad, iba approved packers and movers in dhanbad",
@@ -97,18 +97,18 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-dha
     "paymentAccepted": "Cash, UPI, Net Banking, Cheque",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Bank More, Near Shramik Chowk",
-      "addressLocality": "Dhanbad",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
-      "postalCode": "826001",
+      "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 23.7957,
-      "longitude": 86.4304
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=23.7957,86.4304",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -154,8 +154,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-dha
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Jharkhand",
-        "item": "<?php echo SITE_BASE_URL; ?>/#services"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -178,7 +178,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-dha
         "name": "Why is Shree Ashirwad the preferred packers and movers in Dhanbad?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shree Ashirwad Packers maintains an active on-ground branch in Bank More, near Shramik Chowk, Dhanbad. We bring 16+ years of specialized experience in BCCL executive relocations, IIT (ISM) faculty transfers, IBA-approved billing, dedicated GPS container trucks, and multi-layer protective packaging."
+          "text": "Shree Ashirwad Packers operates daily direct dispatch serving Bank More, Saraidhela, and all Dhanbad localities from our verified Bokaro branch and Ranchi HQ. We bring 15+ years of specialized experience in BCCL executive relocations, IIT (ISM) faculty transfers, IBA-approved billing, dedicated GPS container trucks, and multi-layer protective packaging."
         }
       },
       {

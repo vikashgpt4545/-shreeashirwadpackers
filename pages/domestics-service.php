@@ -63,9 +63,9 @@ require_once __DIR__ . '/includes/seo.php';
           Planning an intercity or interstate relocation from Ranchi or anywhere in Jharkhand? Trust Shree Ashirwad Packers and Movers for dependable, zero-transshipment domestic shifting across all 28 Indian states. Featuring dedicated closed container trucks, satellite GPS live tracking, 5-layer shockproof packing, and 100% IBA approved billing for bank and corporate transfer claims.
         </p>
         <div class="about-cta-row" style="justify-content: center; margin-top: 24px;">
-          <a href="tel:+918409531615" class="btn-primary-custom" title="Call Domestic Relocation Desk: 8409531615">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-            Domestic Quote: 8409531615
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Domestic Relocation Desk: 9835565233">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+            Domestic Quote: 9835565233
           </a>
           <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btn-outline-custom" title="Get Intercity Shifting Estimate on WhatsApp">
             WhatsApp Estimate &rarr;
@@ -134,14 +134,14 @@ require_once __DIR__ . '/includes/seo.php';
           
           <div class="about-images-wrapper">
             <div class="about-image-main">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.jpg" alt="Domestic Intercity Container Truck Loading in Jharkhand - Shree Ashirwad Packers" title="Domestic Moving Services in Ranchi - All India Container Relocation" width="560" height="380" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/intercity-shifting-truck-loading-jharkhand.jpg" alt="Domestic Intercity Container Truck Loading in Jharkhand - Shree Ashirwad Packers" title="Domestic Moving Services in Ranchi - All India Container Relocation" width="560" height="380" loading="lazy">
               <div class="about-badge-floating">
                 <span class="badge-num">28 States</span>
                 <span class="badge-txt">Covered Direct</span>
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe Transit Closed Container Truck in Ranchi - Shree Ashirwad Packers" title="Closed Container Shifting Fleet in Ranchi" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe Transit Closed Container Truck in Ranchi - Shree Ashirwad Packers" title="Closed Container Shifting Fleet in Ranchi" width="280" height="190" loading="lazy">
             </div>
           </div>
 
@@ -164,9 +164,9 @@ require_once __DIR__ . '/includes/seo.php';
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Call Domestic Shifting Specialist at 8409531615">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Call Domestic Desk: 8409531615
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Domestic Shifting Specialist at 9835565233">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+                Call Domestic Desk: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Contact Shree Ashirwad Packers Ranchi Office">Plan Interstate Move &rarr;</a>
             </div>

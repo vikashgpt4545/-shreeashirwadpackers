@@ -89,7 +89,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bok
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/wooden-furniture-wrapping-bokaro.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+918409531615",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "packers and movers in bokaro, best packers and movers in bokaro, movers and packers near me in bokaro, packers and movers in chas bokaro, household shifting services in bokaro, car transport in bokaro, bike transport in bokaro, packers and movers in sector 4 bokaro, packers and movers in sector 12 bokaro, iba approved packers and movers in bokaro, reliable movers and packers bokaro, packing and moving company in bokaro, local shifting in bokaro",
@@ -169,8 +169,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bok
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Jharkhand",
-        "item": "<?php echo SITE_BASE_URL; ?>/#services"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -209,7 +209,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bok
         "name": "Where is your branch office located in Bokaro?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our verified local branch office in Bokaro is located at Plot no - 54/c, Post office sector - 12/A, Bokaro, Jharkhand - 827012. You can contact our local moving coordinator directly at 8409531615."
+          "text": "Our verified local branch office in Bokaro is located at Plot no - 54/c, Post office sector - 12/A, Bokaro, Jharkhand - 827012. You can contact our local moving coordinator directly at <?php echo PRIMARY_PHONE; ?>."
         }
       },
       {

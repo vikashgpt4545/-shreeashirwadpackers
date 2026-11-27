@@ -30,7 +30,7 @@ require_once BASE_PATH . '/includes/config.php';
         "priceRange": "₹₹",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Harmu Housing Colony, Near Patel Chowk",
+            "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
             "addressLocality": "Ranchi",
             "addressRegion": "Jharkhand",
             "postalCode": "834002",
@@ -38,14 +38,14 @@ require_once BASE_PATH . '/includes/config.php';
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 23.3541,
-            "longitude": 85.3182
+            "latitude": 23.3639813,
+            "longitude": 85.3090259
         },
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
         }
     }
     </script>
@@ -66,7 +66,7 @@ require_once BASE_PATH . '/includes/config.php';
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Vehicle Transport",
-                "item": "<?php echo SITE_BASE_URL; ?>/car-transport-cost-guide-ranchi"
+                "item": "<?php echo SITE_BASE_URL; ?>/vehicle-shifting/"
             },
             {
                 "@type": "ListItem",
@@ -211,7 +211,7 @@ require_once BASE_PATH . '/includes/config.php';
                 <p>Relocating your vehicle across India from Ranchi? Explore verified city-wise car shipping tariffs, compare open multi-car carrier vs. enclosed container transit, and learn how our zero-meter driving guarantee protects your car from road hazards.</p>
                 <div class="ctcg-cta-group">
                     <a href="tel:+919835565233" class="ctcg-btn-call">Direct Call: +91 9835565233</a>
-                    <a href="https://wa.me/918409531615?text=Hi%20Shree%20Ashirwad%20Packers%2C%20please%20send%20me%20a%20car%20transport%20quote%20from%20Ranchi" class="ctcg-btn-wa" target="_blank" rel="noopener">WhatsApp Car Transport Quote</a>
+                    <a href="https://wa.me/919835565233?text=Hi%20Shree%20Ashirwad%20Packers%2C%20please%20send%20me%20a%20car%20transport%20quote%20from%20Ranchi" class="ctcg-btn-wa" target="_blank" rel="noopener noreferrer">WhatsApp Car Transport Quote</a>
                 </div>
             </div>
         </section>
@@ -231,7 +231,7 @@ require_once BASE_PATH . '/includes/config.php';
                         </div>
                     </div>
                     <div class="ctcg-img-box">
-                        <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Automated hydraulic multi-car carrier loading vehicles in Ranchi Jharkhand" loading="lazy">
+                        <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg" alt="Automated hydraulic multi-car carrier loading vehicles in Ranchi Jharkhand" width="580" height="387" loading="lazy">
                     </div>
                 </div>
             </section>

@@ -141,7 +141,7 @@ require_once __DIR__ . '/includes/seo.php';
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/heavy-machinery-office-shifting-jharkhand.jpg" alt="Commercial Equipment and Machinery Moving in Jharkhand - Shree Ashirwad Packers" title="Commercial Heavy Equipment and Machinery Shifting" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/heavy-machinery-office-shifting-jharkhand.jpg" alt="Commercial Equipment and Machinery Moving in Jharkhand - Shree Ashirwad Packers" title="Commercial Heavy Equipment and Machinery Shifting" width="280" height="190" loading="lazy">
             </div>
           </div>
 
@@ -152,21 +152,21 @@ require_once __DIR__ . '/includes/seo.php';
             </h2>
             
             <p class="about-lead">
-              Relocating a commercial workspace, corporate branch, or regional headquarters involves complex operational stakes. Unlike residential moves, professional <strong>office shifting services in ranchi</strong> and <strong>corporate relocation services in ranchi</strong> demand absolute precision, rigorous data security, specialized IT handling, and a strict commitment to zero billable business disruption. As a premier <strong>commercial moving services company</strong>, we deploy certified <strong>commercial movers</strong> and <strong>professional office movers</strong> who understand the extreme time sensitivity of business operations.
+              Relocating a commercial workspace, corporate branch, or regional headquarters involves complex operational stakes. Professional <strong>office shifting services in Ranchi</strong> demand rigorous asset security, anti-static IT handling, modular workstation dismantling, and strict weekend scheduling to guarantee zero business downtime.
             </p>
 
             <p class="about-text">
-              Ranchi serves as Jharkhand's premier commercial and administrative capital, housing major Public Sector Undertakings (PSUs) such as <strong>Central Coalfields Limited (CCL), CMPDI, MECON Limited, and Heavy Engineering Corporation (HEC)</strong> alongside regional offices of nationalized banks, IT software consulting firms, pharmaceutical distributors, and multinational corporations. From high-density corporate districts handled by our <strong>packers and movers in lalpur ranchi</strong> and <strong>packers and movers in doranda ranchi</strong>, to modern enterprise hubs served by our <strong>packers and movers in ashok nagar ranchi</strong> and <strong>packers and movers in harmu ranchi</strong>, as well as industrial belts managed by our <strong>packers and movers in tupudana ranchi</strong> and <strong>packers and movers in kokar ranchi</strong>, commercial enterprise moving requires seasoned <strong>office packers and movers in ranchi</strong>.
+              As Jharkhand's commercial and administrative capital, Ranchi is home to major PSUs including <strong>Central Coalfields Limited (CCL), CMPDI, MECON Limited, and HEC</strong>, alongside nationalized bank zonal offices, IT consulting firms, and healthcare networks. Our commercial crews regularly execute office relocations across Lalpur, Doranda, Ashok Nagar, Harmu, Tupudana, and Kokar Industrial Area.
             </p>
 
             <p class="about-text">
-              At <strong>Shree Ashirwad Packers and Movers Ranchi</strong>, we have engineered a dedicated corporate moving division with over 15 years of institutional experience. Recognized as the <strong>best packers and movers in ranchi</strong> and among the most <strong>trusted packers and movers in ranchi</strong>, we operate as <strong>IBA approved packers and movers in ranchi</strong> and <strong>ISO certified packers and movers in ranchi</strong>. As the premier <strong>packers and movers in ranchi jharkhand</strong>, whether you are transitioning a fast-growing 15-desk tech agency or shifting a multi-story corporate headquarters with 300+ workstations, data center servers, and confidential archive rooms, our certified <strong>commercial relocation services in ranchi</strong> and <strong>commercial packers and movers</strong> execute with military precision.
+              With over 15 years of institutional experience, <strong>Shree Ashirwad Packers and Movers</strong> operates as an IBA-approved and ISO 9001:2015 certified corporate moving partner. Whether transitioning a 15-seat agency or a 300+ workstation headquarters with live server racks and confidential archives, our dedicated project managers deliver on schedule with 100% GST-compliant invoicing.
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Call Corporate Shifting Manager at 8409531615">
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Corporate Shifting Manager at 9835565233">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Direct Corporate Desk: 8409531615
+                Direct Corporate Desk: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Request Corporate Moving Proposal">Request Written Proposal &rarr;</a>
             </div>
@@ -279,7 +279,7 @@ require_once __DIR__ . '/includes/seo.php';
               <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M4 1v4h16V1H4zm14 3H6V2h12v2zm-14 3v4h16V7H4zm14 3H6V8h12v2zm-14 3v4h16v-4H4zm14 3H6v-2h12v2zm-14 3v4h16v-4H4zm14 3H6v-2h12v2z"/></svg>
             </div>
             <div class="it-asset-content">
-              <h4>IT Server Racks & Networking Hubs</h4>
+              <h3>IT Server Racks &amp; Networking Hubs</h3>
               <p>
                 Server equipment requires electrostatic discharge (ESD) protection. We utilize specialized pink anti-static bubble wrap, moisture-absorbing silica packets, and shock-resistant custom crating. Network cables are tagged with source-destination color markers for rapid reconnectivity.
               </p>
@@ -291,7 +291,7 @@ require_once __DIR__ . '/includes/seo.php';
               <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
             </div>
             <div class="it-asset-content">
-              <h4>Confidential Document Archives & Legal Files</h4>
+              <h3>Confidential Document Archives &amp; Legal Files</h3>
               <p>
                 Audit records, legal case files, and employee personnel documents are packed into heavy-duty file cartons with serial numbers. Each box is secured with tamper-evident security barcode seals, and a formal chain-of-custody manifest is signed prior to container dispatch.
               </p>

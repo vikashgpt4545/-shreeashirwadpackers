@@ -63,9 +63,9 @@ require_once __DIR__ . '/includes/seo.php';
           Eliminate dropped items, cracked doorframes, and damaged floors with Jharkhand's certified heavy goods handlers. We deploy hydraulic pallet trucks, stair-climbing hand dollies, ergonomic shoulder-dolly harnesses, and balanced container stacking for zero-damage transit.
         </p>
         <div class="about-cta-row" style="justify-content: center; margin-top: 24px;">
-          <a href="tel:+918409531615" class="btn-primary-custom" title="Call Heavy Handling Specialist: 8409531615">
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Heavy Handling Specialist: 9835565233">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-            Instant Loading Quote: 8409531615
+            Instant Loading Quote: 9835565233
           </a>
           <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btn-outline-custom" title="Get Loading and Unloading Estimate on WhatsApp">
             WhatsApp Estimate &rarr;
@@ -134,14 +134,14 @@ require_once __DIR__ . '/includes/seo.php';
           
           <div class="about-images-wrapper">
             <div class="about-image-main">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading and Unloading Crew in Ranchi - Shree Ashirwad Packers" title="Loading and Unloading Services in Ranchi - Certified Heavy Handlers" width="560" height="380" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading and Unloading Crew in Ranchi - Shree Ashirwad Packers" title="Loading and Unloading Services in Ranchi - Certified Heavy Handlers" width="560" height="380" loading="lazy">
               <div class="about-badge-floating">
                 <span class="badge-num">100%</span>
                 <span class="badge-txt">Certified Riggers</span>
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/waterproof-container-loading-jharkhand.jpg" alt="Waterproof Container Loading and Axle Weight Balancing - Shree Ashirwad Packers" title="Container Heavy Goods Loading in Jharkhand" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/waterproof-container-loading-jharkhand.jpg" alt="Waterproof Container Loading and Axle Weight Balancing - Shree Ashirwad Packers" title="Container Heavy Goods Loading in Jharkhand" width="280" height="190" loading="lazy">
             </div>
           </div>
 
@@ -164,9 +164,9 @@ require_once __DIR__ . '/includes/seo.php';
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Call Loading Specialist at 8409531615">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Call Loading Desk: 8409531615
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Loading Specialist at 9835565233">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+                Call Loading Desk: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Contact Shree Ashirwad Packers Ranchi Office">Request Loading Crew &rarr;</a>
             </div>

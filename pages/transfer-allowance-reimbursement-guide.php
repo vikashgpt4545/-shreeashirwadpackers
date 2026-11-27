@@ -26,11 +26,11 @@ require_once BASE_PATH . '/includes/config.php';
         "name": "Shree Ashirwad Packers and Movers Ranchi Corporate & PSU Relocation",
         "image": "<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg",
         "url": "<?php echo SITE_BASE_URL; ?>/transfer-allowance-reimbursement-guide",
-        "telephone": "+91 8409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "₹₹",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu",
+            "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
             "addressLocality": "Ranchi",
             "addressRegion": "Jharkhand",
             "postalCode": "834002",
@@ -44,8 +44,8 @@ require_once BASE_PATH . '/includes/config.php';
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
         }
     }
     </script>
@@ -210,8 +210,8 @@ require_once BASE_PATH . '/includes/config.php';
                 <h1>Transfer Allowance Reimbursement Guide: Government & PSU Shifting Bills</h1>
                 <p>Are you an employee of CCL, CMPDI, SAIL, MECON, Indian Railways, Central Bank, or the Armed Forces stationed in Ranchi? Master the exact documentation, 7th Pay Commission entitlements, and audit-approved billing formats required for 100% hassle-free transfer allowance reimbursement.</p>
                 <div class="targ-cta-group">
-                    <a href="tel:+918409531615" class="targ-btn-call">Direct Call: +91 8409531615</a>
-                    <a href="https://wa.me/918409531615?text=Hi%20Shree%20Ashirwad%20Packers%2C%20I%20need%20transfer%20allowance%20shifting%20bills%20and%20claim%20documentation%20for%20Ranchi" class="targ-btn-wa" target="_blank" rel="noopener">WhatsApp Reimbursement Desk</a>
+                    <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="targ-btn-call">Direct Call: <?php echo PRIMARY_PHONE_DISPLAY; ?></a>
+                    <a href="https://wa.me/919835565233?text=Hi%20Shree%20Ashirwad%20Packers%2C%20I%20need%20transfer%20allowance%20shifting%20bills%20and%20claim%20documentation%20for%20Ranchi" class="targ-btn-wa" target="_blank" rel="noopener">WhatsApp Reimbursement Desk</a>
                 </div>
             </div>
         </section>
@@ -231,7 +231,7 @@ require_once BASE_PATH . '/includes/config.php';
                         </div>
                     </div>
                     <div class="targ-img-box">
-                        <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Certified household relocation cartons packed for government employee transfer in Ranchi" loading="lazy">
+                        <img loading="lazy" decoding="async" width="580" height="387" src="<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg" alt="Certified household relocation cartons packed for government employee transfer in Ranchi">
                     </div>
                 </div>
             </section>
@@ -339,7 +339,7 @@ require_once BASE_PATH . '/includes/config.php';
                         <p>Follow this chronological roadmap to ensure your transfer grant and freight reimbursement are approved without a single audit delay:</p>
                         <ul>
                             <li><strong>Step 1: Obtain Official Transfer Order:</strong> Keep 3 certified photocopies of your office transfer notification or deployment letter issued by your controlling authority.</li>
-                            <li><strong>Step 2: Pre-Move Home Survey:</strong> Contact our Ranchi office at <strong>+91 8409531615</strong> for a free pre-move assessment. Our surveyor computes volumetric weight ensuring you remain strictly within your entitled weight limits.</li>
+                            <li><strong>Step 2: Pre-Move Home Survey:</strong> Contact our Ranchi office at <strong><?php echo PRIMARY_PHONE_DISPLAY; ?></strong> for a free pre-move assessment. Our surveyor computes volumetric weight ensuring you remain strictly within your entitled weight limits.</li>
                             <li><strong>Step 3: Packing & Weighbridge Verification:</strong> On moving day, our team packs your residence, prepares the serialized packing inventory, and drives the loaded container across an authorized electronic weighbridge (Dharam Kanta) to print the tare and gross weight receipts.</li>
                             <li><strong>Step 4: Transit & Doorstep Delivery:</strong> Goods are transported under transit insurance coverage directly to your new quarters at the destination station and placed in your assigned rooms.</li>
                             <li><strong>Step 5: Submission to Accounts Section:</strong> Submit the 6-document dossier provided by Shree Ashirwad along with your signed TA on Transfer bill (Form TR-25) to your departmental drawing and disbursing officer.</li>
@@ -348,7 +348,7 @@ require_once BASE_PATH . '/includes/config.php';
                         </ul>
                     </div>
                     <div class="targ-img-box">
-                        <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/double-bed-furniture-dismantling-ranchi.jpg" alt="Technician preparing inventory for government transfer allowance in Ranchi" loading="lazy">
+                        <img loading="lazy" decoding="async" width="580" height="387" src="<?php echo SITE_BASE_URL; ?>/images/double-bed-furniture-dismantling-ranchi.jpg" alt="Technician preparing inventory for government transfer allowance in Ranchi">
                     </div>
                 </div>
             </section>
@@ -358,7 +358,7 @@ require_once BASE_PATH . '/includes/config.php';
                 <h2>Transit Warehousing & Dormant Postings (Defense & Field Engineers)</h2>
                 <div class="targ-grid-2">
                     <div class="targ-img-box">
-                        <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/commercial-goods-storage-warehouse-ranchi.jpg" alt="Secure commercial warehouse storage for defense and PSU employees on outstation transfers" loading="lazy">
+                        <img loading="lazy" decoding="async" width="580" height="387" src="<?php echo SITE_BASE_URL; ?>/images/commercial-goods-storage-warehouse-ranchi.jpg" alt="Secure commercial warehouse storage for defense and PSU employees on outstation transfers">
                     </div>
                     <div>
                         <p>Military officers deployed to field areas or non-family stations (such as border postings or remote coal washeries in Bokaro, Hazaribagh, or North Karanpura) frequently require safe household storage in Ranchi until they are allotted married quarters at their peace station.</p>
@@ -415,7 +415,7 @@ require_once BASE_PATH . '/includes/config.php';
                     <a href="<?php echo SITE_BASE_URL; ?>/">Packers and Movers Ranchi HQ</a>
                     <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-in-ranchi">Live Tariff Calculator</a>
                     <a href="<?php echo SITE_BASE_URL; ?>/how-much-packers-movers-charge-ranchi">How Much Packers Charge in Ranchi</a>
-                    <a href="<?php echo SITE_BASE_URL; ?>/household-storage-guide-ranchi">Household Storage Guide</a>
+                    <a href="<?php echo SITE_BASE_URL; ?>/warehouse-service/">Household Storage &amp; Warehousing</a>
                     <a href="<?php echo SITE_BASE_URL; ?>/home-shifting-checklist-ranchi">Home Shifting Checklist Ranchi</a>
                     <a href="<?php echo SITE_BASE_URL; ?>/loading-unloading-labour-guide">Loading Labour Guide</a>
                     <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-doranda-ranchi">Packers and Movers Doranda (MECON/AG)</a>

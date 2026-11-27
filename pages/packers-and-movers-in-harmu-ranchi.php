@@ -30,8 +30,8 @@ include_once __DIR__ . '/../includes/config.php';
     "priceRange": "INR 4,500 - 45,000",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu",
-      "addressLocality": "Harmu, Ranchi",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
       "postalCode": "834002",
       "addressCountry": "IN"
@@ -56,8 +56,8 @@ include_once __DIR__ . '/../includes/config.php';
         "Saturday",
         "Sunday"
       ],
-      "opens": "07:00",
-      "closes": "22:00"
+      "opens": "00:00",
+      "closes": "23:59"
     }
   }
   </script>
@@ -76,8 +76,8 @@ include_once __DIR__ . '/../includes/config.php';
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Packers and Movers in Ranchi",
-        "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",

@@ -29,7 +29,7 @@ require_once BASE_PATH . '/includes/config.php';
         "name": "Shree Ashirwad Packers and Movers - Defence Relocation Wing",
         "image": "<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg",
         "url": "<?php echo SITE_BASE_URL; ?>/defence-and-army-cantt-relocation-ranchi",
-        "telephone": "+91-8409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "INR 4,000 - 65,000",
         "address": {
             "@type": "PostalAddress",
@@ -63,12 +63,6 @@ require_once BASE_PATH . '/includes/config.php';
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Packers and Movers in Ranchi",
-                "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
                 "name": "Defence Cantt Relocation",
                 "item": "<?php echo SITE_BASE_URL; ?>/defence-and-army-cantt-relocation-ranchi"
             }
@@ -85,7 +79,7 @@ require_once BASE_PATH . '/includes/config.php';
         "provider": {
             "@type": "MovingCompany",
             "name": "Shree Ashirwad Packers and Movers",
-            "telephone": "+91-8409531615"
+            "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>"
         },
         "areaServed": {
             "@type": "State",
@@ -192,9 +186,8 @@ require_once BASE_PATH . '/includes/config.php';
   <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
     <nav aria-label="breadcrumb">
       <ol class="breadcrumb" style="display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 0.9rem;">
-        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/" style="color: #0284c7; text-decoration: none;"><i class="fa fa-home"></i> Home</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
-        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" style="color: #0284c7; text-decoration: none;">Packers and Movers in Ranchi</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
-        <li class="breadcrumb-item active" aria-current="page" style="color: #64748b; font-weight: 600;">Defence & Army Cantt Relocation Ranchi</li>
+        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/" style="color: #0284c7; text-decoration: none;">Home</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
+        <li class="breadcrumb-item active" aria-current="page" style="color: #64748b; font-weight: 600;">Defence &amp; Army Cantt Relocation Ranchi</li>
       </ol>
     </nav>
   </div>

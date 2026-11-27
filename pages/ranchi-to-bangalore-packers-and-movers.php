@@ -108,10 +108,10 @@ $meta_keywords = "ranchi to bangalore packers and movers, packers and movers ran
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 23.3441,
-      "longitude": 85.3096
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=23.3441,85.3096",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -128,13 +128,6 @@ $meta_keywords = "ranchi to bangalore packers and movers, packers and movers ran
         "closes": "23:59"
       }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "465",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
     "areaServed": [
       { "@type": "City", "name": "Ranchi" },
       { "@type": "City", "name": "Bangalore" },

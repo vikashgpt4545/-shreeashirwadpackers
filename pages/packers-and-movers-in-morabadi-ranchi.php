@@ -31,15 +31,15 @@ include_once __DIR__ . '/../includes/config.php';
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
-      "addressLocality": "Morabadi, Ranchi",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
       "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 23.3887,
-      "longitude": 85.3340
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
     "areaServed": {
       "@type": "City",
@@ -56,8 +56,8 @@ include_once __DIR__ . '/../includes/config.php';
         "Saturday",
         "Sunday"
       ],
-      "opens": "07:00",
-      "closes": "22:00"
+      "opens": "00:00",
+      "closes": "23:59"
     }
   }
   </script>
@@ -76,8 +76,8 @@ include_once __DIR__ . '/../includes/config.php';
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Packers and Movers in Ranchi",
-        "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -157,7 +157,7 @@ include_once __DIR__ . '/../includes/config.php';
         "name": "How quickly can you arrange a move in Morabadi?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We offer same-day and next-day local moving services in Morabadi. Our logistics hub near Morabadi Ground allows our field assessment team to visit your apartment or bungalow within 60 minutes for a free physical pre-move survey."
+          "text": "We offer same-day and next-day local moving services in Morabadi. Our Ranchi headquarters in Harmu dispatches field survey teams to Morabadi apartments and bungalows within 30 to 60 minutes for a free physical pre-move survey."
         }
       },
       {

@@ -122,7 +122,7 @@ require_once __DIR__ . '/includes/seo.php';
             <div class="credential-info">
               <span class="credential-number">4.9 / 5.0 ★</span>
               <span class="credential-title">Google Verified</span>
-              <span class="credential-sub">664+ Real Customer Reviews</span>
+              <span class="credential-sub">703+ Real Customer Reviews</span>
             </div>
           </div>
 
@@ -137,14 +137,14 @@ require_once __DIR__ . '/includes/seo.php';
           
           <div class="about-images-wrapper">
             <div class="about-image-main">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/packing-materials-corrugated-sheets-ranchi.jpg" alt="Professional Packing and Unpacking Services in Ranchi - Shree Ashirwad Packers" title="Packing and Unpacking Services in Ranchi - 5-Layer Packaging Shield" width="560" height="380" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/packing-materials-corrugated-sheets-ranchi.jpg" alt="Professional Packing and Unpacking Services in Ranchi - Shree Ashirwad Packers" title="Packing and Unpacking Services in Ranchi - 5-Layer Packaging Shield" width="560" height="380" loading="lazy">
               <div class="about-badge-floating">
                 <span class="badge-num">5-Layer</span>
                 <span class="badge-txt">Packaging Shield</span>
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/electronics-led-tv-crating-jharkhand.jpg" alt="Custom LED TV Wooden Crating and Packing in Jharkhand - Shree Ashirwad Packers" title="Custom LED TV Wooden Crating" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/electronics-led-tv-crating-jharkhand.jpg" alt="Custom LED TV Wooden Crating and Packing in Jharkhand - Shree Ashirwad Packers" title="Custom LED TV Wooden Crating" width="280" height="190" loading="lazy">
             </div>
           </div>
 
@@ -155,21 +155,21 @@ require_once __DIR__ . '/includes/seo.php';
             </h2>
             
             <p class="about-lead">
-              The safety and longevity of your household goods, modular furniture, fragile chinaware, and high-value electronics during transit depend almost entirely on the quality of packaging. At <strong>Shree Ashirwad Packers and Movers Ranchi</strong>, we provide industry-leading <strong>packing and unpacking services in ranchi</strong>, full-service <strong>house packing and moving services</strong>, and meticulous <strong>house unpacking services</strong> engineered to eliminate every chance of damage, scuffing, or breakage.
+              The safety of your household goods, modular furniture, fragile chinaware, and electronics during transit depends directly on packaging quality. At <strong>Shree Ashirwad Packers and Movers</strong>, we deliver scientifically engineered <strong>packing and unpacking services in Ranchi</strong> built to prevent scuffing, moisture ingress, and impact breakage.
             </p>
 
             <p class="about-text">
-              Whether you are preparing for a local move within Ranchi—from busy residential sectors served by our <strong>packers and movers in harmu ranchi</strong>, <strong>packers and movers in kanke road ranchi</strong>, and <strong>packers and movers in morabadi ranchi</strong>, to fast-growing corridors managed by our <strong>packers and movers in bariatu ranchi</strong>, <strong>packers and movers in lalpur ranchi</strong>, <strong>packers and movers in doranda ranchi</strong>, <strong>packers and movers in ratu road ranchi</strong>, and <strong>packers and movers in ashok nagar ranchi</strong>—or relocating interstate to metropolitan hubs across India, our certified packing specialists utilize multi-layer protective armor tailored to each asset's fragile profile.
+              Whether preparing for a local apartment move across Harmu, Kanke Road, Morabadi, Bariatu, Lalpur, Doranda, Ratu Road, and Ashok Nagar, or an interstate relocation out of Jharkhand, our trained packing technicians apply our 5-layer shockproof armor tailored to each item's fragility.
             </p>
 
             <p class="about-text">
-              Recognized as the <strong>best packers and movers in ranchi</strong> and the most <strong>trusted packers and movers in ranchi</strong>, Shree Ashirwad Packers is proud to be the premier <strong>packers and movers in ranchi jharkhand</strong>. As an <strong>iba approved packers and movers in ranchi</strong> and <strong>iso certified packers and movers in ranchi</strong> organization, we seamlessly link Ranchi with <strong>packers and movers in jamshedpur</strong>, <strong>packers and movers in dhanbad</strong>, <strong>packers and movers in bokaro</strong>, <strong>packers and movers in deoghar</strong>, and <strong>packers and movers in hazaribagh</strong>. Our <strong>professional packing and moving services</strong> encompass customized on-site wooden crating for smart LED/OLED TVs, air-bubble cushioned cell dividers for glassware, and end-to-end room-by-room unpacking with zero debris left behind.
+              As an IBA-approved and ISO 9001:2015 certified relocation provider serving Ranchi, Bokaro, Jamshedpur, Dhanbad, Deoghar, and Hazaribagh, our service covers on-site custom wooden crating for LED/OLED TVs, partitioned cell cartons for kitchen crockery, and complete destination unpacking with debris removal.
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Call Packing Specialist at 8409531615">
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Packing Specialist at 9835565233">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Call Packing Desk: 8409531615
+                Call Packing Desk: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Contact Shree Ashirwad Packers Ranchi Office">Request Packing Survey &rarr;</a>
             </div>

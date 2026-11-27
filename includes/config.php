@@ -49,14 +49,14 @@ if (strpos($http_host, 'shreeashirwadpackers.com') !== false) {
 // Business Entity & Contact Details (Verified directly from live website and official records)
 define('BUSINESS_NAME', 'Shree Ashirwad Packers and Movers');
 define('BRAND_SHORT_NAME', 'Shree Ashirwad Packers');
-define('PRIMARY_PHONE', '+91 8409531615');
-define('PRIMARY_PHONE_RAW', '+918409531615');
-define('PRIMARY_PHONE_DISPLAY', '+91 8409531615');
-define('SECONDARY_PHONE', '+91 8409531615');
-define('SECONDARY_PHONE_RAW', '+918409531615');
-define('SECONDARY_PHONE_DISPLAY', '+91 8409531615');
-define('WHATSAPP_NUMBER', '+918409531615');
-define('WHATSAPP_LINK', 'https://wa.me/918409531615?text=Hello%20Shree%20Ashirwad%20Packers,%20I%20would%20like%20to%20get%20a%20free%20moving%20quote.');
+define('PRIMARY_PHONE', '+91 9835565233');
+define('PRIMARY_PHONE_RAW', '+919835565233');
+define('PRIMARY_PHONE_DISPLAY', '+91 9835565233');
+define('SECONDARY_PHONE', '+91 9835565233');
+define('SECONDARY_PHONE_RAW', '+919835565233');
+define('SECONDARY_PHONE_DISPLAY', '+91 9835565233');
+define('WHATSAPP_NUMBER', '+919835565233');
+define('WHATSAPP_LINK', 'https://wa.me/919835565233?text=Hello%20Shree%20Ashirwad%20Packers,%20I%20would%20like%20to%20get%20a%20free%20moving%20quote.');
 define('OFFICIAL_EMAIL', 'enquiry@shreeashirwadpackers.com');
 
 // Verified Physical Addresses
@@ -243,7 +243,7 @@ function seo_auto_enrich_titles(string $buffer): string {
             } elseif (stripos($clean_text, 'WhatsApp') !== false) {
                 $title_val = 'Chat on WhatsApp with Shree Ashirwad Packers';
             } elseif (stripos($clean_text, 'Call') !== false) {
-                $title_val = 'Call Shree Ashirwad Packers: 8409531615';
+                $title_val = 'Call Shree Ashirwad Packers: 9835565233';
             } else {
                 $title_val = $clean_text;
             }
@@ -254,7 +254,7 @@ function seo_auto_enrich_titles(string $buffer): string {
                 $href = $href_m[2];
                 if (stripos($href, 'tel:') !== false) {
                     $phone = str_replace(['tel:', '+91', ' ', '-'], '', $href);
-                    $title_val = 'Call Shree Ashirwad Packers: ' . ($phone ?: '8409531615');
+                    $title_val = 'Call Shree Ashirwad Packers: ' . ($phone ?: '9835565233');
                 } elseif (stripos($href, 'mailto:') !== false) {
                     $title_val = 'Email Shree Ashirwad Packers';
                 } elseif (stripos($href, 'wa.me') !== false || stripos($href, 'whatsapp') !== false) {

@@ -89,26 +89,26 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-deo
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/residential-relocation-cartons-ranchi.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+919835565233",
-    "email": "support@shreeashirwadpackers.com",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
+    "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "packers and movers in deoghar, best packers and movers in deoghar, movers and packers deoghar, household shifting services deoghar, car transport deoghar, bike transport deoghar, packers and movers jasidih, packers and movers aiims deoghar, iba approved packers and movers in deoghar",
     "currenciesAccepted": "INR",
     "paymentAccepted": "Cash, UPI, Net Banking, Cheque",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Castairs Town, Near Tower Chowk",
-      "addressLocality": "Deoghar",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
-      "postalCode": "814112",
+      "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 24.4826,
-      "longitude": 86.6970
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=24.4826,86.6970",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -154,8 +154,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-deo
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Jharkhand",
-        "item": "<?php echo SITE_BASE_URL; ?>/#services"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -178,7 +178,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-deo
         "name": "Why is Shree Ashirwad considered the best packers and movers in Deoghar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shree Ashirwad Packers brings over 16 years of relocation expertise to Deoghar, featuring IBA-approved moving bills, ISO 9001:2015 certified packing materials, dedicated closed-container GPS trucks, full marine transit insurance, and a physical branch in Castairs Town near Tower Chowk."
+          "text": "Shree Ashirwad Packers brings over 15 years of relocation expertise to Deoghar and Jasidih, featuring IBA-approved moving bills, ISO 9001:2015 certified packing materials, dedicated closed-container GPS trucks, full marine transit insurance, and regular direct dispatch from our Ranchi HQ and Bokaro branch."
         }
       },
       {

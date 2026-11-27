@@ -88,7 +88,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/office-equipment-secure-packing-jamshedpur.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+918409531615",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "packers and movers in jamshedpur, best packers and movers in jamshedpur, household shifting in jamshedpur, house shifting jamshedpur, packers and movers bistupur, packers and movers sakchi, packers and movers telco jamshedpur, packers and movers adityapur, packers and movers jamshedpur to ranchi, packers and movers jamshedpur to kolkata, car transport in jamshedpur, bike parcel jamshedpur, iba approved packers in jamshedpur",
@@ -96,18 +96,18 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
     "paymentAccepted": "Cash, UPI, Net Banking, Cheque",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Main Road, Near Gopal Maidan, Bistupur",
-      "addressLocality": "Jamshedpur",
+      "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+      "addressLocality": "Ranchi",
       "addressRegion": "Jharkhand",
-      "postalCode": "831001",
+      "postalCode": "834002",
       "addressCountry": "IN"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 22.8046,
-      "longitude": 86.2029
+      "latitude": 23.3639813,
+      "longitude": 85.3090259
     },
-    "hasMap": "https://maps.google.com/?q=22.8046,86.2029",
+    "hasMap": "https://share.google/ThfGaS541NwFKVsQZ",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -120,13 +120,16 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
           "Saturday",
           "Sunday"
         ],
-        "opens": "07:00",
-        "closes": "22:00"
+        "opens": "00:00",
+        "closes": "23:59"
       }
     ],
     "sameAs": [
-      "https://www.facebook.com/shreeashirwadpackers",
-      "https://www.instagram.com/shreeashirwadpackers"
+      "<?php echo SOCIAL_FACEBOOK; ?>",
+      "<?php echo SOCIAL_TWITTER; ?>",
+      "<?php echo SOCIAL_INSTAGRAM; ?>",
+      "<?php echo SOCIAL_YOUTUBE; ?>",
+      "<?php echo SOCIAL_PINTEREST; ?>"
     ],
     "areaServed": [
       { "@type": "AdministrativeArea", "name": "Jamshedpur" },
@@ -141,14 +144,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
       { "@type": "AdministrativeArea", "name": "Mango" },
       { "@type": "AdministrativeArea", "name": "Jugsalai" },
       { "@type": "AdministrativeArea", "name": "Gamharia" }
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "703",
-      "bestRating": "5",
-      "worstRating": "1"
-    }
+    ]
   }
   </script>
 
@@ -167,8 +163,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Jharkhand Relocation Services",
-        "item": "<?php echo SITE_BASE_URL; ?>/#service-areas"
+        "name": "Jharkhand Service Areas",
+        "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
       },
       {
         "@type": "ListItem",
@@ -191,7 +187,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-jam
         "name": "Why is Shree Ashirwad the #1 packers and movers in Jamshedpur?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shree Ashirwad Packers and Movers brings more than 16 years of recognized relocation mastery to Jamshedpur and the Steel City industrial belt. We offer 5-layer protective packing, trained in-house moving labor, authentic IBA-approved bills for Tata Group, corporate, and bank employees, dedicated GPS-tracked closed container trucks, and seamless transit across NH-33 and NH-18 towards Ranchi, Kolkata, Bhubaneswar, and pan-India."
+          "text": "Shree Ashirwad Packers and Movers brings more than 15 years of recognized relocation mastery to Jamshedpur and the Steel City industrial belt. We offer 5-layer protective packing, trained in-house moving labor, authentic IBA-approved bills for Tata Group, corporate, and bank employees, dedicated GPS-tracked closed container trucks, and seamless transit across NH-33 and NH-18 towards Ranchi, Kolkata, Bhubaneswar, and pan-India."
         }
       },
       {

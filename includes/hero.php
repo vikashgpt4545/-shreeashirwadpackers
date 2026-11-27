@@ -24,9 +24,9 @@ $csrf_token = generate_csrf_token();
           <span class="hero-gradient-text">Packers and Movers in Ranchi</span>
         </h1>
 
-        <!-- Subtitle with Natural Verbatim Keywords -->
+        <!-- Subtitle with Natural Ranchi Value Proposition -->
         <p class="hero-subtitle">
-          Looking for trusted <strong>packers and movers in ranchi</strong>? As the premier <strong>packers and movers ranchi</strong> and licensed <strong>movers and packers ranchi</strong> team, Shree Ashirwad provides reliable <strong>household shifting services in ranchi</strong>, corporate relocation, and vehicle transport with 100% IBA-approved GST billing.
+          Trusted <strong>packers and movers in Ranchi</strong> since 2009. From Harmu HQ and our Bokaro branch, Shree Ashirwad delivers damage-free household shifting, corporate office relocation, and enclosed car &amp; bike transport across Jharkhand and pan-India with 100% IBA-approved GST billing.
         </p>
 
         <!-- Social Proof & Trust Bar -->
@@ -39,7 +39,7 @@ $csrf_token = generate_csrf_token();
             <svg viewBox="0 0 24 24" width="14" height="14" fill="#f59e0b"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
           </div>
           <span class="rating-score">4.9/5</span>
-          <span class="rating-label">Google Rating (700+ Reviews)</span>
+          <span class="rating-label">Google Rating (703+ Reviews)</span>
           <span class="rating-divider">•</span>
           <span class="rating-experience">15+ Years Trust</span>
         </div>
@@ -66,13 +66,13 @@ $csrf_token = generate_csrf_token();
 
         <!-- Primary Action Call / WhatsApp Buttons -->
         <div class="hero-actions">
-          <a href="tel:+918409531615" class="btn-hero-call" title="Call Shree Ashirwad Packers">
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-hero-call" title="Call Shree Ashirwad Packers: 9835565233">
             <span class="btn-icon-wrapper">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
             </span>
             <span class="btn-call-text">
               <small>Need Immediate Move?</small>
-              <strong>Call: 8409531615</strong>
+              <strong>Call: 9835565233</strong>
             </span>
           </a>
 

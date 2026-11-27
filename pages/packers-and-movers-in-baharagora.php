@@ -50,7 +50,6 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bah
 
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="<?php echo SITE_BASE_URL; ?>/assets/css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -65,21 +64,21 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bah
         "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
         "image": "<?php echo SITE_BASE_URL; ?>/images/bubble-wrap-household-cartons-jharkhand.jpg",
         "description": "Leading packers and movers in Baharagora, East Singhbhum situated at the tri-state junction of Jharkhand, Bengal, and Odisha providing 5-layer protective packing, household shifting, interstate border transit, and IBA-approved documentation.",
-        "telephone": "+918409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "₹3,000 - ₹50,000",
         "keywords": "packers and movers in baharagora, best packers and movers in baharagora, movers and packers near me in baharagora, household shifting in baharagora, packers and movers baharagora east singhbhum, packers and movers matihana, car transport baharagora, bike parcel baharagora, reliable movers and packers baharagora, packing and moving company in baharagora, iba approved packers baharagora",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "NH-18 & NH-49 Highway Junction, Near Matihana & Block Chowk",
-          "addressLocality": "Baharagora, East Singhbhum",
+          "streetAddress": "Anandpuri Chowk, Vidyanagar Road, Harmu Housing Colony",
+          "addressLocality": "Ranchi",
           "addressRegion": "Jharkhand",
-          "postalCode": "832101",
+          "postalCode": "834002",
           "addressCountry": "IN"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 22.2833,
-          "longitude": 86.7167
+          "latitude": 23.3639813,
+          "longitude": 85.3090259
         },
         "openingHoursSpecification": [
           {
@@ -93,8 +92,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bah
               "Saturday",
               "Sunday"
             ],
-            "opens": "07:00",
-            "closes": "22:00"
+            "opens": "00:00",
+            "closes": "23:59"
           }
         ],
         "areaServed": [
@@ -162,8 +161,8 @@ $canonical_url = "https://www.shreeashirwadpackers.com/packers-and-movers-in-bah
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Jharkhand",
-            "item": "<?php echo SITE_BASE_URL; ?>/#service-areas"
+            "name": "Jharkhand Service Areas",
+            "item": "<?php echo SITE_BASE_URL; ?>/jharkhand-service-areas"
           },
           {
             "@type": "ListItem",

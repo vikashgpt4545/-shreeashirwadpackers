@@ -29,7 +29,7 @@ require_once BASE_PATH . '/includes/config.php';
         "name": "Shree Ashirwad Packers and Movers",
         "image": "<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg",
         "url": "<?php echo SITE_BASE_URL; ?>/single-item-furniture-shifting-service",
-        "telephone": "+91-8409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "INR 1200 - 15000",
         "address": {
             "@type": "PostalAddress",
@@ -94,9 +94,7 @@ require_once BASE_PATH . '/includes/config.php';
         "offers": {
             "@type": "Offer",
             "priceCurrency": "INR",
-            "price": "1200",
-            "priceValidUntil": "2027-12-31",
-            "availability": "https://schema.org/InStock"
+            "price": "1200"
         }
     }
     </script>
@@ -714,7 +712,7 @@ require_once BASE_PATH . '/includes/config.php';
         </div>
 
         <div class="sifs-img-container">
-            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe transit containerized truck for consolidated single item and part load freight" width="580" height="386" loading="lazy">
+            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/safe-transit-container-truck-ranchi.jpg" alt="Safe transit containerized truck for consolidated single item and part load freight" width="580" height="386">
         </div>
 
         <!-- Section 6: DIY Hazards -->
@@ -771,10 +769,10 @@ require_once BASE_PATH . '/includes/config.php';
             <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 16px;">Browse our full suite of dedicated logistics, parcel delivery, vehicle carrier, and storage services tailored to specific moving needs:</p>
             <div class="sifs-cluster-links">
                 <a href="<?php echo SITE_BASE_URL; ?>/luggage-delivery-and-baggage-transport">Luggage &amp; Student Baggage Transport</a>
-                <a href="<?php echo SITE_BASE_URL; ?>/household-goods-storage-and-warehousing">Household Storage &amp; Warehousing Facility</a>
+                <a href="<?php echo SITE_BASE_URL; ?>/warehouse-service/">Household Storage &amp; Warehousing Facility</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/fragile-antique-and-piano-moving-service">Fragile Antique, Marble &amp; Piano Moving</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/interstate-bike-parcel-and-courier-service">Interstate Bike Parcel &amp; Two-Wheeler Courier</a>
-                <a href="<?php echo SITE_BASE_URL; ?>/data-center-server-and-office-relocation">Server Rack &amp; Corporate Office Shifting</a>
+                <a href="<?php echo SITE_BASE_URL; ?>/business-shifting/">Server Rack &amp; Corporate Office Shifting</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/pet-relocation-services-india">Domestic Pet Transport &amp; Relocation</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Packers and Movers Charges Per KM Rate Card</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/">Shree Ashirwad Packers Headquarters &amp; Central Hub</a>
@@ -786,8 +784,8 @@ require_once BASE_PATH . '/includes/config.php';
             <h2>Ready to Shift Your Single Furniture Item Safely?</h2>
             <p>Get an immediate, all-inclusive price quote with zero hidden surcharges. Our crew handles the packing, dismantling, loading, transportation, and setup with utmost care.</p>
             <div class="sifs-btn-row">
-                <a href="tel:+918409531615" class="sifs-btn-call">Call Now: 8409531615</a>
-                <a href="https://wa.me/918409531615?text=Hello%20Shree%20Ashirwad,%20please%20share%20single%20item%20furniture%20moving%20rates" class="sifs-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us Now</a>
+                <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="sifs-btn-call">Call Now: <?php echo PRIMARY_PHONE; ?></a>
+                <a href="https://wa.me/919835565233?text=Hello%20Shree%20Ashirwad,%20please%20share%20single%20item%20furniture%20moving%20rates" class="sifs-btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us Now</a>
             </div>
         </div>
     </main>

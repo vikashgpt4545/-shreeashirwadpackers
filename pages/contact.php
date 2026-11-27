@@ -77,9 +77,9 @@ $csrf_token = generate_csrf_token();
           <span style="color: rgba(255,255,255,0.85); font-size: 0.9rem;">703+ Verified Customer Reviews in Ranchi</span>
         </div>
         <div class="hero-cta-buttons" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 24px;">
-          <a href="tel:+918409531615" class="btn-primary-custom" title="Call Shree Ashirwad 24/7 Helpline: 8409531615">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-            Call 24/7 Helpline: 8409531615
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Shree Ashirwad 24/7 Helpline: 9835565233">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+            Call 24/7 Helpline: 9835565233
           </a>
           <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btn-outline-custom" title="Chat with Move Specialist on WhatsApp" style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); color: #ffffff;">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
@@ -101,7 +101,7 @@ $csrf_token = generate_csrf_token();
             <div class="credential-info">
               <span class="credential-number">24/7 Helpline</span>
               <span class="credential-title">Instant Support Desk</span>
-              <span class="credential-sub">8409531615</span>
+              <span class="credential-sub">9835565233</span>
             </div>
           </div>
 
@@ -395,7 +395,7 @@ $csrf_token = generate_csrf_token();
                   Landmarks & Parking Access
                 </h4>
                 <p style="font-size: 0.88rem; color: #64748b; margin: 0; line-height: 1.5;">
-                  Located conveniently near Oxygen Park with broad road frontage, our headquarters offers dedicated parking for customer vehicles and ample turning clearance for 14-foot, 17-foot, and 20-foot closed container trucks.
+                  Located conveniently at Anandpuri Chowk on Vidyanagar Road near Harmu Bypass with broad road frontage, our headquarters offers dedicated parking for customer vehicles and ample turning clearance for 14-foot, 17-foot, and 20-foot closed container trucks.
                 </p>
               </div>
 
@@ -410,9 +410,9 @@ $csrf_token = generate_csrf_token();
                 Facing a sudden lease expiration, transfer order, or immediate possession requirement? We operate rapid-response mobile packing crews equipped with packing supplies and closed trucks ready for same-day dispatch across Harmu, Kanke, Morabadi, Bariatu, and Doranda.
               </p>
               <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                <a href="tel:+918409531615" class="btn-primary-custom" title="Call Emergency Moving Support: 8409531615" style="padding: 10px 18px; font-size: 0.9rem;">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                  Emergency Hotline: 8409531615
+                <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Emergency Moving Support: 9835565233" style="padding: 10px 18px; font-size: 0.9rem;">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+                  Emergency Hotline: 9835565233
                 </a>
               </div>
             </div>
@@ -424,7 +424,7 @@ $csrf_token = generate_csrf_token();
       </div>
     </section>
 
-    <!-- 6. Section: Regional Branch Depots Across Jharkhand -->
+    <!-- 6. Section: Verified Offices & Jharkhand Service Coverage Zones -->
     <section class="about-section" style="padding: 70px 0; background: #ffffff;">
       <div class="container">
         
@@ -433,126 +433,126 @@ $csrf_token = generate_csrf_token();
             Network Across Jharkhand
           </span>
           <h2 style="font-size: 2.2rem; color: #0f223d; margin: 16px 0 12px; font-weight: 800; line-height: 1.25;">
-            Our Regional Branch Depots & Operational Hubs
+            Our Verified Offices &amp; Jharkhand Dispatch Corridors
           </h2>
           <p style="font-size: 1.05rem; color: #64748b; line-height: 1.6;">
-            Unlike online aggregators who operate solely on a mobile phone with zero physical infrastructure, Shree Ashirwad Packers maintains verified operational branch hubs across all key industrial and residential corridors of Jharkhand.
+            Operating directly from our verified <strong>Ranchi Headquarters</strong> and <strong>Bokaro Steel City Branch</strong>, Shree Ashirwad Packers dispatches dedicated closed-container fleets across every major industrial and residential corridor of Jharkhand.
           </p>
         </div>
 
         <div class="b2b-sectors-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
           
-          <!-- Branch 1: Ranchi HQ & Warehouse Hub -->
+          <!-- Office 1: Ranchi HQ & Warehouse Hub -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Ranchi Central Hub & Warehouse</h3>
-                <span style="background: #dcfce7; color: #16a34a; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Headquarters</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Ranchi Central Hub &amp; Warehouse</h3>
+                <span style="background: #dcfce7; color: #16a34a; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Verified HQ</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> Anandpuri Chowk, Vidyanagar Road, Harmu, Ranchi - 834002<br>
-                <strong>Facilities:</strong> Central Fleet Depot, 10,000 sq.ft. Pest-Controlled Storage Warehouse, Heavy Rigging Equipment, 24/7 Control Desk.<br>
+                <strong>Verified Address:</strong> Anandpuri Chowk, Vidyanagar Road, Harmu, Ranchi - 834002<br>
+                <strong>Facilities:</strong> Central Fleet Depot, Pest-Controlled Storage Warehouse, Heavy Rigging Equipment, 24/7 Control Desk.<br>
                 <strong>Coverage:</strong> Harmu, Kanke, Bariatu, Lalpur, Doranda, Ashok Nagar, Namkum, Tupudana, Dhurwa, and surrounding sectors.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Helpline: 8409531615</span>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Helpline: 9835565233</span>
               <a href="<?php echo SITE_BASE_URL; ?>/" title="Visit Ranchi Packers and Movers Hub" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Hub &rarr;</a>
             </div>
           </div>
 
-          <!-- Branch 2: Bokaro Steel City Branch -->
+          <!-- Office 2: Bokaro Steel City Branch -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Bokaro Steel City Hub</h3>
-                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Direct Branch</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Bokaro Steel City Branch</h3>
+                <span style="background: #dcfce7; color: #16a34a; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Verified Branch</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> Plot no - 54/c, Post office sector - 12/A, Bokaro - 827012<br>
-                <strong>Facilities:</strong> Dedicated BSL PSU Officer Transfer Desk, Heavy Plant Equipment Shifting, Secure Short-Term Household Storage.<br>
+                <strong>Verified Address:</strong> Plot no - 54/c, Post office sector - 12/A, Bokaro - 827012<br>
+                <strong>Facilities:</strong> Dedicated BSL PSU Officer Transfer Desk, Heavy Plant Equipment Shifting, Secure Household Storage.<br>
                 <strong>Coverage:</strong> Chas, Sector 1 to 12, Camp 2, Bokaro Thermal, Bermo, and Chandrapura.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 8409531615</span>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 9835565233</span>
               <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-bokaro" title="Visit Bokaro Packers and Movers Branch" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Branch &rarr;</a>
             </div>
           </div>
 
-          <!-- Branch 3: Dhanbad Coalfield Hub -->
+          <!-- Coverage Zone 3: Dhanbad Coalfield Corridor -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Dhanbad Coal Capital Hub</h3>
-                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Direct Branch</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Dhanbad Coalfield Service Zone</h3>
+                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Daily Dispatch</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> Bank More, Near Shramik Chowk, Dhanbad - 826001<br>
-                <strong>Facilities:</strong> BCCL & Railway Official Transfer Relocation Center, Car Carrier Loading Deck, Two-Wheeler Crating.<br>
+                <strong>Dispatched From:</strong> Bokaro Branch &amp; Ranchi HQ<br>
+                <strong>Specialties:</strong> BCCL, IIT (ISM) &amp; Railway Official Transfer Relocations, Car Carrier Loading, Two-Wheeler Crating.<br>
                 <strong>Coverage:</strong> Bank More, Hirapur, Saraidhela, Govindpur, Katras, Jharia, and Sindri.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 8409531615</span>
-              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-dhanbad" title="Visit Dhanbad Packers and Movers Branch" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Branch &rarr;</a>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Booking Desk: 9835565233</span>
+              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-dhanbad" title="Visit Dhanbad Packers and Movers Service Page" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Services &rarr;</a>
             </div>
           </div>
 
-          <!-- Branch 4: Jamshedpur Steel City Hub -->
+          <!-- Coverage Zone 4: Jamshedpur Steel City Corridor -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Jamshedpur Tatanagar Hub</h3>
-                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Direct Branch</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Jamshedpur &amp; Kolhan Service Zone</h3>
+                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Daily Dispatch</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> Main Road Bistupur, Near Voltas House, Jamshedpur - 831001<br>
-                <strong>Facilities:</strong> Tata Group & Corporate Employee Transfer Desk, Precision Packaging for Lab & Server Hardware, Adityapur Industrial Rigging.<br>
+                <strong>Dispatched From:</strong> Ranchi HQ (Direct NH-33 Fleet)<br>
+                <strong>Specialties:</strong> Tata Group &amp; Corporate Employee Transfers, Lab &amp; Server Packing, Adityapur Industrial Moving.<br>
                 <strong>Coverage:</strong> Bistupur, Sakchi, Kadma, Sonari, Telco, Gamharia, and Adityapur Industrial Complex.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 8409531615</span>
-              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-jamshedpur" title="Visit Jamshedpur Packers and Movers Branch" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Branch &rarr;</a>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Booking Desk: 9835565233</span>
+              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-jamshedpur" title="Visit Jamshedpur Packers and Movers Service Page" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Services &rarr;</a>
             </div>
           </div>
 
-          <!-- Branch 5: Hazaribagh & Ramgarh Hub -->
+          <!-- Coverage Zone 5: Hazaribagh & Ramgarh Corridor -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Hazaribagh & Ramgarh Hub</h3>
-                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Direct Branch</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Hazaribagh &amp; Ramgarh Service Zone</h3>
+                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Daily Dispatch</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> NH-33 Main Highway Junction, Near Cantonment, Ramgarh & Hazaribagh - 829122<br>
-                <strong>Facilities:</strong> Defence Personnel & Military Relocation Cell, CCL Employee Moving Center, Highway Container Staging Yard.<br>
+                <strong>Dispatched From:</strong> Ranchi HQ (NH-20 / NH-33 Corridor)<br>
+                <strong>Specialties:</strong> Defence &amp; BSF Meru Relocation Cell, NTPC &amp; CCL Employee Transfers, Closed Container Fleet.<br>
                 <strong>Coverage:</strong> Hazaribagh Town, Ramgarh Cantt, Patratu, Gola, Barkakana, and Mandu.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 8409531615</span>
-              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-hazaribagh" title="Visit Hazaribagh Packers and Movers Branch" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Branch &rarr;</a>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Booking Desk: 9835565233</span>
+              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-hazaribagh" title="Visit Hazaribagh Packers and Movers Service Page" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Services &rarr;</a>
             </div>
           </div>
 
-          <!-- Branch 6: Deoghar & Santhal Pargana Hub -->
+          <!-- Coverage Zone 6: Deoghar & Santhal Pargana Corridor -->
           <div class="b2b-sector-card" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Deoghar & Santhal Pargana Hub</h3>
-                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Direct Branch</span>
+                <h3 style="font-size: 1.2rem; color: #0f223d; font-weight: 700; margin: 0;">Deoghar &amp; Santhal Pargana Zone</h3>
+                <span style="background: #eff6ff; color: #2563eb; font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">Scheduled Fleet</span>
               </div>
               <p style="font-size: 0.9rem; color: #64748b; line-height: 1.5; margin-bottom: 12px;">
-                <strong>Address:</strong> Castairs Town, Near Tower Chowk, Deoghar - 814112<br>
-                <strong>Facilities:</strong> Eastern Jharkhand Dispatch Point, Inter-State West Bengal & Bihar Corridor Transit Terminal, Express Household Delivery.<br>
+                <strong>Dispatched From:</strong> Bokaro Branch &amp; Ranchi HQ<br>
+                <strong>Specialties:</strong> AIIMS Deoghar Doctor &amp; Staff Transfers, Bihar &amp; West Bengal Interstate Corridor Moves.<br>
                 <strong>Coverage:</strong> Deoghar, Jasidih, Madhupur, Dumka, Jamtara, and Godda.
               </p>
             </div>
             <div style="padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Branch Phone: 8409531615</span>
-              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-deoghar" title="Visit Deoghar Packers and Movers Branch" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Branch &rarr;</a>
+              <span style="font-size: 0.85rem; font-weight: 600; color: #0f223d;">Booking Desk: 9835565233</span>
+              <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-deoghar" title="Visit Deoghar Packers and Movers Service Page" style="color: #ff6a28; text-decoration: none; font-size: 0.85rem; font-weight: 600;">View Services &rarr;</a>
             </div>
           </div>
 

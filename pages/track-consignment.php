@@ -68,12 +68,6 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Packers and Movers in Ranchi",
-                "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
                 "name": "Track Consignment",
                 "item": "<?php echo $canonical_url; ?>"
             }
@@ -126,7 +120,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
                 "name": "What should I do if my tracking status shows no updates?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "If your vehicle is traversing remote highway sections with temporary cellular blind spots, updates may pause briefly. You can call our 24/7 dedicated control room at +91 8409531615 for direct driver radio coordinates."
+                    "text": "If your vehicle is traversing remote highway sections with temporary cellular blind spots, updates may pause briefly. You can call our 24/7 dedicated control room at +91 9835565233 for direct driver radio coordinates."
                 }
             },
             {
@@ -514,10 +508,13 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
                     </div>
                 </div>
 
-                <div style="margin-top: 20px; font-size: 0.92rem; color: #334155; line-height: 1.6;">
-                    <p><strong>Origin Hub:</strong> Ranchi Central Logistics Yard | <strong>Destination:</strong> Scheduled Doorstep Delivery</p>
-                    <p><strong>Last GPS Ping:</strong> Vehicle moving smoothly along national highway corridor. Expected delivery within scheduled window.</p>
-                    <p style="margin-bottom: 0;"><strong>Direct Helpline:</strong> Call our 24/7 central desk at <a href="tel:+918409531615" style="color: #0984e3; font-weight: 700;">+91 8409531615</a> for immediate coordinator contact.</p>
+                <div style="margin-top: 20px; font-size: 0.94rem; color: #334155; line-height: 1.65;">
+                    <p><strong>Verification Required for Live GPS Telemetry:</strong> To protect customer privacy and provide accurate real-time highway coordinates for Consignment / LR <strong id="trk-display-id-inline"></strong>, our 24/7 Ranchi Control Desk verifies your registered mobile number against the dispatch Bilty.</p>
+                    <div style="display:flex; gap:12px; flex-wrap:wrap; margin:14px 0;">
+                        <a id="trk-wa-btn" href="https://wa.me/919835565233" target="_blank" rel="noopener noreferrer" style="background:#25d366; color:#ffffff; padding:10px 20px; border-radius:8px; font-weight:700; text-decoration:none;">Get Live GPS Status on WhatsApp</a>
+                        <a href="tel:+919835565233" style="background:#0984e3; color:#ffffff; padding:10px 20px; border-radius:8px; font-weight:700; text-decoration:none;">Call 24/7 Control Room: +91 9835565233</a>
+                    </div>
+                    <p style="margin-bottom: 0; font-size:0.86rem; color:#64748b;">Our supervisor replies with live GPS location pin, vehicle registration number, and updated ETA within 5 minutes.</p>
                 </div>
             </div>
         </div>
@@ -526,7 +523,14 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
         function trackShipment() {
             var inputVal = document.getElementById('trk-input-lr').value.trim();
             if (inputVal) {
-                document.getElementById('trk-display-id').innerText = inputVal.toUpperCase();
+                var cleanLr = inputVal.toUpperCase();
+                document.getElementById('trk-display-id').innerText = cleanLr;
+                var inlineEl = document.getElementById('trk-display-id-inline');
+                if (inlineEl) inlineEl.innerText = cleanLr;
+                var waBtn = document.getElementById('trk-wa-btn');
+                if (waBtn) {
+                    waBtn.href = 'https://wa.me/919835565233?text=' + encodeURIComponent('Hello Shree Ashirwad Control Desk, please share live GPS tracking status & ETA for Consignment / LR Number: ' + cleanLr);
+                }
                 document.getElementById('trk-result').style.display = 'block';
             }
         }
@@ -574,7 +578,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
         <!-- Section 3: Tracking Helpline & Operational Support -->
         <div class="trk-highlight-box">
             <h4>Prefer Direct Human Assistance Over Digital Tracking?</h4>
-            <p>Our dedicated customer support managers are available 24/7 to give you verbal status updates. Call our helpline at <a href="tel:+918409531615"><strong>+91 8409531615</strong></a> or email us with your LR number. You can also calculate standard transit charges on our live <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">Cost Calculator</a> or consult the <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Charges Per KM Guide</a>.</p>
+            <p>Our dedicated customer support managers are available 24/7 to give you verbal status updates. Call our helpline at <a href="tel:+919835565233"><strong>+91 9835565233</strong></a> or email us with your LR number. You can also calculate standard transit charges on our live <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">Cost Calculator</a> or consult the <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Charges Per KM Guide</a>.</p>
         </div>
 
         <!-- Section 4: Operational Hubs and Image Grid -->
@@ -648,7 +652,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
 
             <div class="trk-faq-item">
                 <h4>What should I do if my tracking status shows no updates?</h4>
-                <p>If your vehicle is traversing remote highway sections with temporary cellular blind spots, updates may pause briefly. You can call our 24/7 dedicated control room at +91 8409531615 for direct driver radio coordinates.</p>
+                <p>If your vehicle is traversing remote highway sections with temporary cellular blind spots, updates may pause briefly. You can call our 24/7 dedicated control room at +91 9835565233 for direct driver radio coordinates.</p>
             </div>
 
             <div class="trk-faq-item">
@@ -659,9 +663,9 @@ $canonical_url = "https://www.shreeashirwadpackers.com/track-consignment";
 
         <!-- Section 8: Connected Cluster Modules -->
         <div class="trk-cluster-links">
-            <h4>Explore Related Relocation Tools & Regional Services</h4>
+            <h4>Explore Related Relocation Tools &amp; Regional Services</h4>
             <div class="trk-cluster-grid">
-                <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi">Packers & Movers Ranchi HQ</a>
+                <a href="<?php echo SITE_BASE_URL; ?>/">Packers &amp; Movers Ranchi HQ</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/moving-checklist-pdf-download">Moving Checklist Download</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator">Moving Cost Calculator</a>
                 <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-charges-per-km">Charges Per KM Matrix</a>

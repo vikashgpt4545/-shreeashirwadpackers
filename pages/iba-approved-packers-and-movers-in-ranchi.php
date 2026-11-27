@@ -65,12 +65,6 @@ require_once BASE_PATH . '/includes/seo.php';
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Packers and Movers in Ranchi",
-                "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
                 "name": "IBA Approved Ranchi",
                 "item": "<?php echo SITE_BASE_URL; ?>/iba-approved-packers-and-movers-in-ranchi"
             }
@@ -195,8 +189,7 @@ require_once BASE_PATH . '/includes/seo.php';
   <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
     <nav aria-label="breadcrumb">
       <ol class="breadcrumb" style="display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 0.9rem;">
-        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/" style="color: #0284c7; text-decoration: none;"><i class="fa fa-home"></i> Home</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
-        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" style="color: #0284c7; text-decoration: none;">Packers and Movers in Ranchi</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
+        <li class="breadcrumb-item" style="margin-right: 8px;"><a href="<?php echo SITE_BASE_URL; ?>/" style="color: #0284c7; text-decoration: none;">Home</a> <span style="color: #94a3b8; margin-left: 6px;">/</span></li>
         <li class="breadcrumb-item active" aria-current="page" style="color: #64748b; font-weight: 600;">IBA Approved in Ranchi</li>
       </ol>
     </nav>
@@ -255,7 +248,7 @@ require_once BASE_PATH . '/includes/seo.php';
     <!-- Section 3: Bank & Institutional Eligibility -->
     <section class="iba-section">
         <h2>Institutions Served Across Ranchi & Jharkhand</h2>
-        <p>Over the past 14+ years, our Ranchi team has successfully managed relocations for officers and executives representing all major regional and national public sector establishments:</p>
+        <p>Over the past 15+ years, our Ranchi team has successfully managed relocations for officers and executives representing all major regional and national public sector establishments:</p>
 
         <div class="iba-table-wrap">
             <table class="iba-table">
@@ -347,7 +340,7 @@ require_once BASE_PATH . '/includes/seo.php';
         <h3>Connected Government & Corporate Relocation Hubs</h3>
         <p style="margin: 0 0 16px; font-size: 0.94rem; color: #475569;">Explore specialized PSU shifting pages, pricing tools, and regional relocation authority hubs:</p>
         <div class="iba-cluster-links">
-            <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi">Packers & Movers Ranchi HQ</a>
+            <a href="<?php echo SITE_BASE_URL; ?>/">Packers &amp; Movers Ranchi HQ</a>
             <a href="<?php echo SITE_BASE_URL; ?>/psu-and-government-employee-relocation-ranchi">PSU & Govt Employee Moving</a>
             <a href="<?php echo SITE_BASE_URL; ?>/bank-employee-transfer-packers-and-movers">Bank Employee Transfer Silo</a>
             <a href="<?php echo SITE_BASE_URL; ?>/defence-and-army-cantt-relocation-ranchi">Defence & Cantt Shifting</a>

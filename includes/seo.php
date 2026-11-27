@@ -122,6 +122,38 @@ function get_page_seo($page_identifier = 'home') {
             'og_type' => 'website',
             'og_image' => $canonical_base . '/assets/images/logo.png',
         ],
+        'privacy-policy' => [
+            'title' => 'Privacy Policy | Shree Ashirwad Packers and Movers Ranchi',
+            'description' => 'Read the official Privacy Policy of Shree Ashirwad Packers and Movers regarding customer quote inquiries, contact details, data security, and communication preferences.',
+            'canonical' => $canonical_base . '/privacy-policy',
+            'keywords' => 'privacy policy shree ashirwad packers, customer data policy packers and movers ranchi',
+            'og_type' => 'website',
+            'og_image' => $canonical_base . '/assets/images/logo.png',
+        ],
+        'terms-and-conditions' => [
+            'title' => 'Terms and Conditions | Shree Ashirwad Packers and Movers Ranchi',
+            'description' => 'Official Terms and Conditions for household shifting, office relocation, vehicle transport, prohibited goods, transit insurance, and billing at Shree Ashirwad Packers and Movers.',
+            'canonical' => $canonical_base . '/terms-and-conditions',
+            'keywords' => 'terms and conditions shree ashirwad packers, moving contract terms ranchi',
+            'og_type' => 'website',
+            'og_image' => $canonical_base . '/assets/images/logo.png',
+        ],
+        'refund-and-cancellation-policy' => [
+            'title' => 'Refund and Cancellation Policy | Shree Ashirwad Packers and Movers',
+            'description' => 'Transparent booking cancellation, rescheduling, advance deposit refund timelines, and transit claim policies for Shree Ashirwad Packers and Movers.',
+            'canonical' => $canonical_base . '/refund-and-cancellation-policy',
+            'keywords' => 'refund policy shree ashirwad packers, cancellation policy packers and movers ranchi',
+            'og_type' => 'website',
+            'og_image' => $canonical_base . '/assets/images/logo.png',
+        ],
+        'jharkhand-service-areas' => [
+            'title' => 'Jharkhand Service Areas & Network | Shree Ashirwad Packers and Movers',
+            'description' => 'Complete directory of all 24 Jharkhand districts, Ranchi localities, Bokaro sectors, and regional towns served by Shree Ashirwad Packers and Movers. Call 9835565233.',
+            'canonical' => $canonical_base . '/jharkhand-service-areas',
+            'keywords' => 'packers and movers in jharkhand, jharkhand service areas shree ashirwad packers, ranchi bokaro dhanbad jamshedpur movers',
+            'og_type' => 'website',
+            'og_image' => $canonical_base . '/assets/images/logo.png',
+        ],
     ];
 
     $seo = isset($seo_defaults[$page_identifier]) ? $seo_defaults[$page_identifier] : $seo_defaults['home'];
@@ -285,37 +317,6 @@ function render_seo_tags($page_identifier = 'home') {
         "<?php echo SOCIAL_YOUTUBE; ?>",
         "<?php echo SOCIAL_PINTEREST; ?>"
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "703",
-        "reviewCount": "703"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Amit Verma" },
-          "datePublished": "2026-09-05",
-          "reviewBody": "Shifted 2 BHK household items and Activa from Harmu to Bokaro. 4-layer packing was exceptional with zero scratches.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Sunita Sharma" },
-          "datePublished": "2026-08-22",
-          "reviewBody": "As a Central Govt officer transferring to Bangalore, getting proper IBA approved bills was critical. My claim was cleared in 4 days.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rajeshwar Prasad Singh" },
-          "datePublished": "2026-08-28",
-          "reviewBody": "Elderly couple moving 3 BHK duplex in Morabadi. Boys were polite and reassembled teakwood beds before evening.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-        }
-      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Relocation and Shifting Services",
@@ -324,7 +325,7 @@ function render_seo_tags($page_identifier = 'home') {
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Office Relocation" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Car Transportation Carrier Service" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bike Motorcycle Parcel Transport" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional 4-Layer Packing and Unpacking" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional 5-Layer Packing and Unpacking" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Heavy Goods Loading and Unloading" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Warehousing and Household Storage" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Domestic Intercity Shifting Pan-India" } },
@@ -347,7 +348,7 @@ function render_seo_tags($page_identifier = 'home') {
           "availableLanguage": ["English", "Hindi"]
         }
       ],
-      "foundingDate": "2010",
+      "foundingDate": "2009",
       "award": "IBA Approved Relocation Service Provider (Indian Banks' Association)",
       "hasCredential": [
         {
@@ -371,7 +372,7 @@ function render_seo_tags($page_identifier = 'home') {
         "Motorcycle & Scooter Wooden Crate Packing",
         "IBA Approved Relocation Billing for Government Employees",
         "Industrial Machinery Moving",
-        "4-Layer Protective Packing Methodology",
+        "5-Layer Protective Packing Methodology",
         "Secure Warehousing and Household Storage Facilities"
       ]
     }

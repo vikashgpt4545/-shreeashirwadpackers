@@ -84,12 +84,6 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Packers and Movers in Ranchi",
-            "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "Pay Online",
             "item": "https://www.shreeashirwadpackers.com/pay-online"
           }
@@ -119,7 +113,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
             "name": "How do I receive payment confirmation after transferring funds?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Once you make the transfer, please share the transaction UTR number or screenshot on WhatsApp at 8409531615. Our accounts desk will issue an official payment receipt and update your GST invoice immediately."
+              "text": "Once you make the transfer, please share the transaction UTR number or screenshot on WhatsApp at 9835565233. Our accounts desk will issue an official payment receipt and update your GST invoice immediately."
             }
           },
           {
@@ -159,8 +153,6 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
       <nav aria-label="Breadcrumb" style="margin-bottom: 20px;">
         <ul style="list-style: none; display: flex; justify-content: center; gap: 10px; margin: 0; padding: 0; font-size: 0.9rem; color: #94a3b8;">
           <li><a href="<?php echo SITE_BASE_URL; ?>/" style="color: #cbd5e1; text-decoration: none;"><i class="fa fa-home"></i> Home</a></li>
-          <li><span>/</span></li>
-          <li><a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" style="color: #cbd5e1; text-decoration: none;">Packers and Movers in Ranchi</a></li>
           <li><span>/</span></li>
           <li style="color: #ffc107; font-weight: 600;">Pay Online</li>
         </ul>
@@ -521,11 +513,11 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
           </div>
 
           <div style="text-align: center; margin-top: 30px;">
-            <button type="submit" style="background: #0284c7; color: #ffffff; padding: 16px 36px; border: none; border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; transition: all 0.2s ease;">
-              <i class="fa-solid fa-paper-plane"></i> Submit Payment Confirmation
+            <button type="submit" style="background: #25d366; color: #ffffff; padding: 16px 36px; border: none; border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; transition: all 0.2s ease;">
+              <i class="fa-brands fa-whatsapp"></i> Send Payment Confirmation on WhatsApp
             </button>
             <p style="font-size: 0.85rem; color: #64748b; margin-top: 12px;">
-              <i class="fa-solid fa-lock" style="color: #10b981;"></i> Your payment confirmation is encrypted and verified securely.
+              Clicking submit opens WhatsApp with your pre-filled UTR details to our official Accounts Desk (+91 9835565233). View our <a href="<?php echo SITE_BASE_URL; ?>/refund-and-cancellation-policy" style="color: #0284c7; font-weight: 600;">Refund &amp; Cancellation Policy</a>.
             </p>
           </div>
 
@@ -533,12 +525,12 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
 
         <div id="formSuccessMessage" style="display: none; background: #ecfdf5; border: 1px solid #10b981; padding: 25px; border-radius: 10px; text-align: center; margin-top: 25px;">
           <i class="fa-solid fa-circle-check" style="font-size: 2.5rem; color: #10b981; margin-bottom: 10px;"></i>
-          <h4 style="color: #065f46; font-size: 1.3rem; margin-bottom: 8px;">Payment Notification Received!</h4>
+          <h3 style="color: #065f46; font-size: 1.3rem; margin-bottom: 8px;">Ready to Send via Official WhatsApp Desk</h3>
           <p style="color: #047857; margin-bottom: 15px; font-size: 0.95rem;">
-            Thank you. Our accounts team is verifying your transaction. We will dispatch your official payment receipt on WhatsApp shortly.
+            Please send the pre-filled message in WhatsApp (or email your UTR screenshot to <?php echo OFFICIAL_EMAIL; ?>) so our accounts team can verify and issue your official receipt.
           </p>
           <a id="whatsappConfirmLink" href="#" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; background: #25d366; color: #ffffff; padding: 10px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.9rem;">
-            <i class="fa-brands fa-whatsapp"></i> Also Send on WhatsApp for Faster Clearance
+            <i class="fa-brands fa-whatsapp"></i> Open WhatsApp to Send UTR Details
           </a>
         </div>
       </div>
@@ -561,27 +553,27 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
         
         <div style="background: #f8fafc; border-left: 4px solid #0284c7; padding: 25px; border-radius: 0 10px 10px 0;">
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-shield-halved" style="color: #0284c7; margin-right: 8px;"></i> Remit Only to Corporate Account
-          </h4>
+          </h3>
           <p style="font-size: 0.92rem; color: #64748b; line-height: 1.6; margin: 0;">
             Always ensure that transfers are addressed exclusively to <strong>Shree Ashirwad Packers & Movers</strong>. Never send money to personal bank accounts of individual drivers or daily laborers.
           </p>
         </div>
 
         <div style="background: #f8fafc; border-left: 4px solid #10b981; padding: 25px; border-radius: 0 10px 10px 0;">
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-file-invoice" style="color: #10b981; margin-right: 8px;"></i> 100% IBA & GST Invoicing
-          </h4>
+          </h3>
           <p style="font-size: 0.92rem; color: #64748b; line-height: 1.6; margin: 0;">
             Every rupee transferred to our Axis Bank account is documented with a valid GST-compliant invoice and IBA-approved consignment note for your official corporate or government transfer reimbursement.
           </p>
         </div>
 
         <div style="background: #f8fafc; border-left: 4px solid #f59e0b; padding: 25px; border-radius: 0 10px 10px 0;">
-          <h4 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-ban" style="color: #f59e0b; margin-right: 8px;"></i> Zero Hidden Surcharges
-          </h4>
+          </h3>
           <p style="font-size: 0.92rem; color: #64748b; line-height: 1.6; margin: 0;">
             The amount agreed upon in your official quotation covers packing supplies, labor, vehicle freight, and tolls. We do not demand unexpected hidden surcharges on delivery day.
           </p>
@@ -607,9 +599,9 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
       <div style="display: flex; flex-direction: column; gap: 16px;">
         
         <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px;">
-          <h4 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-circle-question" style="color: #0284c7; margin-right: 8px;"></i> What are the official Axis Bank details for Shree Ashirwad Packers?
-          </h4>
+          </h3>
           <p style="font-size: 0.95rem; color: #64748b; line-height: 1.7; margin: 0;">
             Bank Name: <strong>Axis Bank, Upper Bazaar, Ranchi</strong><br>
             Account Holder: <strong>Shree Ashirwad Packers & Movers</strong><br>
@@ -620,27 +612,27 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
         </div>
 
         <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px;">
-          <h4 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-circle-question" style="color: #0284c7; margin-right: 8px;"></i> Can I pay via UPI (Google Pay, PhonePe, Paytm)?
-          </h4>
+          </h3>
           <p style="font-size: 0.95rem; color: #64748b; line-height: 1.7; margin: 0;">
-            Yes, UPI payments can be transferred directly to our Axis Bank account using the virtual payment address or our registered official number. Contact our accounts desk at 8409531615 for current UPI QR codes.
+            Yes, UPI payments can be transferred directly to our Axis Bank account using the virtual payment address or our registered official number. Contact our accounts desk at 9835565233 for current UPI QR codes.
           </p>
         </div>
 
         <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px;">
-          <h4 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-circle-question" style="color: #0284c7; margin-right: 8px;"></i> How soon will I receive an acknowledgment after bank transfer?
-          </h4>
+          </h3>
           <p style="font-size: 0.95rem; color: #64748b; line-height: 1.7; margin: 0;">
             For IMPS and UPI, bank clearance is immediate. Once you share the UTR reference number, our accounts department sends a digitally signed payment acknowledgment on WhatsApp or email within 15 minutes.
           </p>
         </div>
 
         <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px;">
-          <h4 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
+          <h3 style="font-size: 1.1rem; font-weight: 700; color: #0f172a; margin-bottom: 8px;">
             <i class="fa-solid fa-circle-question" style="color: #0284c7; margin-right: 8px;"></i> Will I receive an IBA-approved bill for reimbursement?
-          </h4>
+          </h3>
           <p style="font-size: 0.95rem; color: #64748b; line-height: 1.7; margin: 0;">
             Yes, absolutely. We issue complete documentation including GST invoices, lorry receipts (bilty), money receipts, and insurance vouchers fully compliant with government, PSU, and defense transfer policies.
           </p>
@@ -691,7 +683,7 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
       </div>
 
       <p style="font-size: 0.95rem; color: #64748b; line-height: 1.7; margin: 0;">
-        For any discrepancies, payment verification updates, or queries regarding RTGS/NEFT clearing cutoff timings, please reach out to our dedicated central accounts billing department at <strong>+91 8409531615</strong> or write to <strong>enquiry@shreeashirwadpackers.com</strong>.
+        For any discrepancies, payment verification updates, or queries regarding RTGS/NEFT clearing cutoff timings, please reach out to our dedicated central accounts billing department at <strong>+91 9835565233</strong> or write to <strong>enquiry@shreeashirwadpackers.com</strong>.
       </p>
     </div>
   </section>
@@ -784,11 +776,12 @@ $canonical_url = "https://www.shreeashirwadpackers.com/pay-online";
                   (remarks ? "*Remarks:* " + encodeURIComponent(remarks) + "%0A" : "") +
                   "%0APlease verify and send my official receipt.";
 
-      var waLink = "https://wa.me/918409531615?text=" + waMsg;
+      var waLink = "https://wa.me/919835565233?text=" + waMsg;
       document.getElementById('whatsappConfirmLink').href = waLink;
       document.getElementById('formSuccessMessage').style.display = 'block';
       document.getElementById('paymentNotifyForm').reset();
       document.getElementById('formSuccessMessage').scrollIntoView({ behavior: 'smooth' });
+      window.open(waLink, '_blank', 'noopener,noreferrer');
     }
   </script>
 

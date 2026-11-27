@@ -77,19 +77,19 @@ $meta_keywords = "car transport in ranchi, car carrier services in ranchi, car s
     gtag('config', '<?php echo GOOGLE_GTAG_ID; ?>');
   </script>
 
-  <!-- Structured Data: MovingCompany / AutoTransport Schema -->
+  <!-- Structured Data: MovingCompany Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AutoTransport",
-    "@id": "<?php echo $canonical_url; ?>/#autotransport",
+    "@type": "MovingCompany",
+    "@id": "<?php echo $canonical_url; ?>/#movingcompany",
     "name": "Shree Ashirwad Packers and Movers - Car Transport Ranchi",
     "alternateName": "Shree Ashirwad Car Carrier Services Ranchi",
     "url": "<?php echo $canonical_url; ?>",
     "logo": "<?php echo SITE_BASE_URL; ?>/assets/images/logo.png",
     "image": "<?php echo SITE_BASE_URL; ?>/images/car-transport-carrier-loading-jharkhand.jpg",
     "description": "<?php echo $page_description; ?>",
-    "telephone": "+918409531615",
+    "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
     "email": "enquiry@shreeashirwadpackers.com",
     "priceRange": "₹₹",
     "keywords": "car transport in ranchi, car carrier services in ranchi, car shifting in ranchi, car relocation ranchi, car transportation charges in ranchi",
@@ -137,7 +137,7 @@ $meta_keywords = "car transport in ranchi, car carrier services in ranchi, car s
       "@type": "MovingCompany",
       "@id": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/#movingcompany",
       "name": "<?php echo BUSINESS_NAME; ?>",
-      "telephone": "+918409531615",
+      "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
       "url": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/",
       "image": "<?php echo PRODUCTION_CANONICAL_DOMAIN; ?>/assets/images/logo.png",
       "address": {
@@ -183,8 +183,8 @@ $meta_keywords = "car transport in ranchi, car carrier services in ranchi, car s
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Packers and Movers in Ranchi",
-        "item": "<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi"
+        "name": "Vehicle Shifting",
+        "item": "<?php echo SITE_BASE_URL; ?>/vehicle-shifting/"
       },
       {
         "@type": "ListItem",

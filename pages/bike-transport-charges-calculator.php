@@ -19,7 +19,30 @@ require_once BASE_PATH . '/includes/config.php';
     <meta name="description" content="Calculate two-wheeler and bike transport charges online. Estimate shipping costs for scooters, motorcycles, Royal Enfield & superbikes across India with 3-layer protective packing. Call 8409531615.">
     <meta name="keywords" content="bike transport charges calculator, two wheeler courier cost calculator, bike shifting charges calculator, motorcycle parcel cost, bike transport cost per km, scooter transport charges, royal enfield parcel service">
     <link rel="canonical" href="<?php echo SITE_BASE_URL; ?>/bike-transport-charges-calculator">
+    <link rel="icon" type="image/png" href="<?php echo SITE_BASE_URL; ?>/assets/images/favicon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bike Transport Charges Calculator | Two-Wheeler Moving Quote - Shree Ashirwad">
+    <meta property="og:description" content="Calculate two-wheeler and bike transport charges online. Estimate shipping costs for scooters, motorcycles, Royal Enfield &amp; superbikes across India.">
+    <meta property="og:url" content="<?php echo SITE_BASE_URL; ?>/bike-transport-charges-calculator">
+    <meta property="og:image" content="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg">
     <link rel="stylesheet" href="<?php echo SITE_BASE_URL; ?>/assets/css/style.css">
+
+    <!-- Schema 0: WebApplication Calculator -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Bike Transport Charges Calculator India",
+        "url": "<?php echo SITE_BASE_URL; ?>/bike-transport-charges-calculator",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "All",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+        }
+    }
+    </script>
 
     <!-- Schema 1: MovingCompany -->
     <script type="application/ld+json">
@@ -29,7 +52,7 @@ require_once BASE_PATH . '/includes/config.php';
         "name": "Shree Ashirwad Packers and Movers - Bike Transport Division",
         "image": "<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg",
         "url": "<?php echo SITE_BASE_URL; ?>/bike-transport-charges-calculator",
-        "telephone": "+91-8409531615",
+        "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>",
         "priceRange": "INR 1,200 - 14,000",
         "address": {
             "@type": "PostalAddress",
@@ -85,7 +108,7 @@ require_once BASE_PATH . '/includes/config.php';
         "provider": {
             "@type": "MovingCompany",
             "name": "Shree Ashirwad Packers and Movers",
-            "telephone": "+91-8409531615"
+            "telephone": "<?php echo PRIMARY_PHONE_RAW; ?>"
         },
         "areaServed": {
             "@type": "Country",
@@ -295,11 +318,54 @@ require_once BASE_PATH . '/includes/config.php';
                     <strong id="btcDeliveryCost">₹600</strong>
                 </div>
             </div>
-            <p style="margin: 16px 0 0; font-size: 0.88rem; color: #047857; text-align: center;">
-                *Estimate includes ramp loading, mirror removal/wrapping, wheel securing, and fuel draining assistance. Transit insurance (optional at 1.5% of IDV) and state entry taxes are billed as per actuals.
+            <p style="margin: 16px 0 12px; font-size: 0.88rem; color: #047857; text-align: center;">
+                *Estimate includes ramp loading, mirror removal/wrapping, wheel securing, and fuel draining assistance. Optional All-Risk Transit Insurance (1.5%–3% of IDV) and state entry taxes are billed as per actuals.
             </p>
+            <div style="text-align:center;">
+                <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btc-btn-wa" style="margin-right:10px;">Lock This Quote on WhatsApp</a>
+                <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btc-btn-call" style="border:1px solid #ea580c;">Call: <?php echo PRIMARY_PHONE; ?></a>
+            </div>
         </div>
     </div>
+
+    <!-- Section 0: Road Carrier vs. Indian Railways Bike Parcel Comparison -->
+    <section class="btc-section">
+        <h2>Road Bike Carrier vs. Indian Railways Bike Parcel Charges Calculator Comparison</h2>
+        <p>Many two-wheeler owners compare <strong>railway bike parcel charges</strong> with door-to-door enclosed road carriers before booking. While Indian Railways parcel booking offers a lower base freight ticket, hidden costs like station packing agents, self-drop/pickup travel, and open platform handling often narrow the gap:</p>
+        <div class="btc-table-wrap">
+            <table class="btc-table">
+                <thead>
+                    <tr>
+                        <th>Comparison Factor</th>
+                        <th>Shree Ashirwad Enclosed Road Carrier</th>
+                        <th>Indian Railways Bike Parcel / Luggage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Indicative Cost (500–1,500 km)</strong></td>
+                        <td>₹3,800 – ₹9,200 (All-inclusive doorstep)</td>
+                        <td>₹1,800 – ₹4,200 + ₹600–₹1,200 station packing &amp; agent fees</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pickup &amp; Delivery Mode</strong></td>
+                        <td>100% Doorstep Pickup &amp; Doorstep Delivery</td>
+                        <td>Station-to-Station only (self-drop &amp; self-pickup required)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Scratch &amp; Mirror Safety</strong></td>
+                        <td>3-to-5 Layer Foam + Bubble + Corrugated + Wheel Straps</td>
+                        <td>Gunny sack/basic cardboard; higher handling scratch risk</td>
+                    </tr>
+                    <tr>
+                        <td><strong>IBA / PSU Transfer Claim Bills</strong></td>
+                        <td>100% GST Tax Invoice + Official LR Bilty provided</td>
+                        <td>Railway Parcel Receipt only (no GST composite packing bill)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 
     <!-- Section 1: Detailed Two-Wheeler Rate Card -->
     <section class="btc-section">
@@ -309,7 +375,7 @@ require_once BASE_PATH . '/includes/config.php';
         <p>Whether you need to ship a commuter bike locally within Jharkhand or transport a premium Royal Enfield or KTM to metropolitan hubs like Delhi, Bengaluru, Mumbai, Pune, or Hyderabad, our official price schedule provides complete clarity. You can also calculate complete household moves using our <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-cost-calculator" style="color: #ff6a28; font-weight: 700;">Packers and Movers Cost Calculator</a>.</p>
 
         <div class="btc-image-container">
-            <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg" alt="Bike Packing - Shree Ashirwad Packers and Movers Jharkhand" width="580" height="387" loading="lazy">
+            <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/bike-packing-shree-ashirwad-packers-jharkhand.jpg" alt="Bike Packing - Shree Ashirwad Packers and Movers Jharkhand" width="580" height="387" loading="lazy">
         </div>
 
         <div class="btc-table-wrap">

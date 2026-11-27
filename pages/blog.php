@@ -914,7 +914,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-delhi-shifting-guide" title="Ranchi to Delhi Shifting Guide (NH-19 Transit & Logistics)">Ranchi to Delhi Shifting Guide (NH-19 Transit & Logistics)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">1,250 km NH-19 expressway guide from Ranchi to Delhi NCR: 3–5 day container transit schedules, toll checkpoints, and 1–3 BHK rate slabs.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #33</span>
@@ -929,7 +929,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-kolkata-movers-guide" title="Ranchi to Kolkata Movers Guide (NH-16 Express Corridor)">Ranchi to Kolkata Movers Guide (NH-16 Express Corridor)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Overnight 415 km shifting blueprint from Ranchi to Kolkata via NH-18/NH-16 covering Salt Lake, New Town, and South Kolkata entry rules.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #34</span>
@@ -944,7 +944,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-mumbai-relocation-guide" title="Ranchi to Mumbai Relocation Guide (48-Hr Container Transit)">Ranchi to Mumbai Relocation Guide (48-Hr Container Transit)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Long-haul 1,700 km household &amp; vehicle shifting guide to Mumbai, Thane, and Navi Mumbai including society gate passes and monsoon wrapping.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #35</span>
@@ -959,7 +959,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-noida-relocation-guide" title="Ranchi to Noida Relocation Guide (Gated Society Handover)">Ranchi to Noida Relocation Guide (Gated Society Handover)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">High-rise apartment relocation checklist from Ranchi to Noida &amp; Greater Noida covering RWA move-in permissions, lift booking, and transit costs.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #36</span>
@@ -974,7 +974,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-gurugram-relocation-guide" title="Ranchi to Gurugram Relocation Guide (Corporate & Cyber City)">Ranchi to Gurugram Relocation Guide (Corporate & Cyber City)</a>
             </h3>
-            <p class="blghub-card-desc">Strategic project roadmap for IT server dismounting, modular workstation handling, confidential file security, and zero downtime.</p>
+            <p class="blghub-card-desc">Interstate home &amp; corporate professional moving guide from Ranchi to Gurugram DLF Phases, Sohna Road, and Cyber City with IBA/GST invoices.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #37</span>
@@ -989,7 +989,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-siliguri-relocation-guide" title="Ranchi to Siliguri Relocation Guide (North East Gateway)">Ranchi to Siliguri Relocation Guide (North East Gateway)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Direct Eastern Command &amp; family shifting guide from Ranchi to Siliguri, Sukna, and Bengdubi with hill-corridor load securing standards.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #38</span>
@@ -1004,7 +1004,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-visakhapatnam-relocation-guide" title="Ranchi to Visakhapatnam Relocation Guide (Port & Naval Corridor)">Ranchi to Visakhapatnam Relocation Guide (Port & Naval Corridor)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Coastal Andhra &amp; Eastern Naval Command transfer guide from Ranchi to Visakhapatnam covering humidity-sealed packaging and vehicle carriers.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #39</span>
@@ -1019,7 +1019,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-varanasi-relocation-guide" title="Ranchi to Varanasi Relocation Guide (NH-19 Quick Transit)">Ranchi to Varanasi Relocation Guide (NH-19 Quick Transit)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Fast 430 km NH-19 shifting guide from Ranchi to Varanasi with next-day doorstep delivery, narrow-lane shuttle planning, and rate charts.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #40</span>
@@ -1034,7 +1034,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-kanpur-relocation-guide" title="Ranchi to Kanpur Relocation Guide (Defense & Industrial Moves)">Ranchi to Kanpur Relocation Guide (Defense & Industrial Moves)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Complete UP corridor relocation manual from Ranchi to Kanpur for IIT, Ordnance Factory, and defence transfers with PCDA-compliant billing.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #41</span>
@@ -1049,7 +1049,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-guwahati-relocation-guide" title="Ranchi to Guwahati Relocation Guide (Assam & North East Route)">Ranchi to Guwahati Relocation Guide (Assam & North East Route)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Northeast shifting handbook from Ranchi to Guwahati covering waterproof container sealing, Assam border e-Way permits, and 4–5 day schedules.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #42</span>
@@ -1064,7 +1064,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-bhubaneswar-relocation-guide" title="Ranchi to Bhubaneswar Relocation Guide (Odisha Capital Corridor)">Ranchi to Bhubaneswar Relocation Guide (Odisha Capital Corridor)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">450 km Odisha corridor guide from Ranchi to Bhubaneswar &amp; Cuttack covering next-day delivery, IT/bank transfer bills, and vehicle shifting.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #43</span>
@@ -1079,7 +1079,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-raipur-relocation-guide" title="Ranchi to Raipur Relocation Guide (Steel & Mining Belt Corridor)">Ranchi to Raipur Relocation Guide (Steel & Mining Belt Corridor)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Direct steel &amp; mining belt relocation guide from Ranchi to Raipur &amp; Bhilai via NH-43/NH-53 for SAIL, SECL, and corporate executives.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #44</span>
@@ -1094,7 +1094,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-nagpur-relocation-guide" title="Ranchi to Nagpur Relocation Guide (Zero Mile Logistics Transit)">Ranchi to Nagpur Relocation Guide (Zero Mile Logistics Transit)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Central India transit guide from Ranchi to Nagpur for WCL, banking, and MIHAN IT relocations with enclosed containers and transit insurance.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #45</span>
@@ -1109,7 +1109,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-indore-relocation-guide" title="Ranchi to Indore Relocation Guide (Madhya Pradesh Commercial Hub)">Ranchi to Indore Relocation Guide (Madhya Pradesh Commercial Hub)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">1,200 km cross-country home &amp; office moving guide from Ranchi to Indore covering dedicated vs. shared container options and delivery timelines.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #46</span>
@@ -1124,7 +1124,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-bhopal-relocation-guide" title="Ranchi to Bhopal Relocation Guide (Railway & Public Sector Shifting)">Ranchi to Bhopal Relocation Guide (Railway & Public Sector Shifting)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">Dedicated BHEL, Railway, and Central Government transfer blueprint from Ranchi to Bhopal with 7th CPC weighment slips and IBA billing.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #47</span>
@@ -1139,7 +1139,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-jaipur-relocation-guide" title="Ranchi to Jaipur Relocation Guide (Rajasthan Highway Corridor)">Ranchi to Jaipur Relocation Guide (Rajasthan Highway Corridor)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">1,300 km Rajasthan relocation guide from Ranchi to Jaipur covering heat-shielded packing, car carrier rates, and 4–6 day GPS transit.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #48</span>
@@ -1154,7 +1154,7 @@ $site_url = SITE_BASE_URL;
             <h3 class="blghub-card-title">
               <a href="<?php echo $site_url; ?>/ranchi-to-ahmedabad-relocation-guide" title="Ranchi to Ahmedabad Relocation Guide (Gujarat Industrial Transit)">Ranchi to Ahmedabad Relocation Guide (Gujarat Industrial Transit)</a>
             </h3>
-            <p class="blghub-card-desc">Comprehensive highway logistics, NH corridor route, transit duration, toll checkpoints, and pricing breakdown for relocation.</p>
+            <p class="blghub-card-desc">1,650 km Gujarat corridor moving guide from Ranchi to Ahmedabad &amp; Gandhinagar with full-truckload pricing, bike crating, and insurance.</p>
           </div>
           <div class="blghub-card-footer">
             <span style="font-size: 0.8rem; color: #94a3b8;">Guide #49</span>
@@ -1171,13 +1171,12 @@ $site_url = SITE_BASE_URL;
       <h2>Planning Your Move in Ranchi or Interstate?</h2>
       <p>Get a fast, transparent quote with zero hidden charges. Our IBA-approved moving crew guarantees damage-free packing, on-time delivery, and 24/7 shipment tracking.</p>
       <div class="blghub-cta-btns">
-        <a href="tel:+918409531615" class="blghub-btn-call">Call: 8409531615</a>
+        <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="blghub-btn-call">Call: 9835565233</a>
         <a href="<?php echo $site_url; ?>/packers-and-movers-charges-in-ranchi" class="blghub-btn-calc">Calculate Moving Cost</a>
       </div>
     </section>
   </main>
 
   <?php include __DIR__ . '/../includes/footer.php'; ?>
-  <script src="<?php echo $site_url; ?>/assets/js/main.js" defer></script>
 </body>
 </html>

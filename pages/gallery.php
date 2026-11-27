@@ -189,8 +189,6 @@ require_once BASE_PATH . '/includes/seo.php';
         <nav class="breadcrumb-trail" aria-label="Breadcrumb">
           <a href="<?php echo SITE_BASE_URL; ?>/" title="Return to Shree Ashirwad Packers Homepage">Home</a>
           <span class="breadcrumb-sep">&gt;</span>
-          <a href="<?php echo SITE_BASE_URL; ?>/packers-and-movers-in-ranchi" title="Packers and Movers in Ranchi">Packers and Movers in Ranchi</a>
-          <span class="breadcrumb-sep">&gt;</span>
           <span aria-current="page">Work Proof & Gallery</span>
         </nav>
         <h1 class="page-hero-title">
@@ -200,9 +198,9 @@ require_once BASE_PATH . '/includes/seo.php';
           In an industry crowded with fly-by-night brokers who rely on downloaded internet stock photos, Shree Ashirwad Packers and Movers believes in total operational transparency. Explore real, unedited photographs of our dedicated closed container fleet, permanent uniform-clad packing specialists, 5-layer shockproof materials, certified warehouse facility, and official IBA & ISO accreditations across Ranchi and Jharkhand.
         </p>
         <div class="about-cta-row" style="justify-content: center; margin-top: 24px;">
-          <a href="tel:+918409531615" class="btn-primary-custom" title="Call Shree Ashirwad Proof & Operations Desk: 8409531615">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-            Operations Desk: 8409531615
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Shree Ashirwad Proof & Operations Desk: 9835565233">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+            Operations Desk: 9835565233
           </a>
           <a href="<?php echo WHATSAPP_LINK; ?>" target="_blank" rel="noopener noreferrer" class="btn-outline-custom" title="Chat with Move Supervisor on WhatsApp">
             WhatsApp Live Estimate &rarr;
@@ -255,7 +253,7 @@ require_once BASE_PATH . '/includes/seo.php';
             </div>
             <div class="credential-info">
               <span class="credential-number">4.9 ★ Rating</span>
-              <span class="credential-title">664+ Google Reviews</span>
+              <span class="credential-title">703+ Google Reviews</span>
               <span class="credential-sub">Real Customer Testimonials</span>
             </div>
           </div>
@@ -271,14 +269,14 @@ require_once BASE_PATH . '/includes/seo.php';
           
           <div class="about-images-wrapper">
             <div class="about-image-main">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/shree-ashirwad-verified-moving-truck-jharkhand.jpg" alt="Shree Ashirwad Verified Moving Truck in Jharkhand" title="Dedicated Closed Container Moving Fleet" width="560" height="380" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/shree-ashirwad-verified-moving-truck-jharkhand.jpg" alt="Shree Ashirwad Verified Moving Truck in Jharkhand" title="Dedicated Closed Container Moving Fleet" width="560" height="380" loading="lazy">
               <div class="about-badge-floating">
                 <span class="badge-num">100% Real</span>
                 <span class="badge-txt">Fleet Proof</span>
               </div>
             </div>
             <div class="about-image-sub">
-              <img loading="lazy" decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading Crew in Ranchi - Shree Ashirwad Packers" title="Trained Permanent Moving Crew in Ranchi" width="280" height="190" loading="lazy">
+              <img decoding="async" src="<?php echo SITE_BASE_URL; ?>/images/professional-loading-crew-ranchi.jpg" alt="Professional Loading Crew in Ranchi - Shree Ashirwad Packers" title="Trained Permanent Moving Crew in Ranchi" width="280" height="190" loading="lazy">
             </div>
           </div>
 
@@ -301,9 +299,9 @@ require_once BASE_PATH . '/includes/seo.php';
             </p>
 
             <div class="about-cta-row">
-              <a href="tel:+918409531615" class="btn-primary-custom" title="Schedule Pre-Move Physical Survey at 8409531615">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-                Book Survey: 8409531615
+              <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Schedule Pre-Move Physical Survey at 9835565233">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
+                Book Survey: 9835565233
               </a>
               <a href="<?php echo SITE_BASE_URL; ?>/contact" class="btn-outline-custom" title="Visit Shree Ashirwad Packers Ranchi Office">Visit Our Office &rarr;</a>
             </div>

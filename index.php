@@ -87,10 +87,7 @@ require_once __DIR__ . '/includes/seo.php';
     <?php include __DIR__ . '/includes/sections/cta-banner.php'; ?>
   </main>
 
-  <!-- 3. Footer (Offices, Contacts, 23 Jharkhand Cities Grid & Mobile Actions) -->
+  <!-- 3. Footer (Offices, Contacts, 24 Jharkhand Cities Grid & Mobile Actions) -->
   <?php include __DIR__ . '/includes/footer.php'; ?>
-
-  <!-- Core Scripts -->
-  <script src="<?php echo SITE_BASE_URL; ?>/assets/js/main.js" defer></script>
 </body>
 </html>
