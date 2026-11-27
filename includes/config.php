@@ -184,6 +184,61 @@ function inject_universal_google_tag(string $buffer): string {
 }
 
 /**
+ * Universal Official GMB Phone Synchronizer
+ * Ensures every page rendered across the entire website displays the single official
+ * Google Business Profile phone number (9835565233) across all buttons, tel: links,
+ * WhatsApp links, body copy, and JSON-LD schema, while strictly preserving existing
+ * <title> and <meta name="description"> tags untouched.
+ */
+function unify_official_gmb_phone(string $buffer): string {
+    if (empty($buffer)) {
+        return $buffer;
+    }
+
+    // Preserve existing <title> and <meta name="description"> tags verbatim
+    $preserved = [];
+    $buffer = preg_replace_callback(
+        '/<title\b[^>]*>.*?<\/title>|<meta\b[^>]*\bname\s*=\s*["\']description["\'][^>]*>/is',
+        function($m) use (&$preserved) {
+            $token = '__KEEP_META_TAG_' . count($preserved) . '__';
+            $preserved[$token] = $m[0];
+            return $token;
+        },
+        $buffer
+    );
+
+    // Replace all legacy phone formats with official GMB number 9835565233
+    $replacements = [
+        '8409531615'  => '9835565233',
+        '84095 31615' => '98355 65233',
+        '84095-31615' => '98355-65233',
+        '8252931062'  => '9835565233',
+        '82529 31062' => '98355 65233',
+        '82529-31062' => '98355-65233',
+    ];
+    $buffer = str_replace(array_keys($replacements), array_values($replacements), $buffer);
+
+    // Clean up any duplicate phone phrases created where both numbers were previously listed together
+    $buffer = preg_replace(
+        '/(\+91[\s-]*)?98355[\s-]*65233\s*<\/strong>\s*(?:or|\/|\|)\s*<strong>\s*(?:\+91[\s-]*)?98355[\s-]*65233/i',
+        '$19835565233',
+        $buffer
+    );
+    $buffer = preg_replace(
+        '/(\+91[\s-]*)?98355[\s-]*65233\s*(?:or|\/|\|)\s*(?:\+91[\s-]*)?98355[\s-]*65233/i',
+        '$19835565233',
+        $buffer
+    );
+
+    // Restore original <title> and <meta name="description"> tags untouched
+    if (!empty($preserved)) {
+        $buffer = str_replace(array_keys($preserved), array_values($preserved), $buffer);
+    }
+
+    return $buffer;
+}
+
+/**
  * Universal SEO Title Attribute Auto-Enricher
  * Guarantees 100% of <a> links and <img> tags across all pages
  * have descriptive, valid title attributes for search engines and SEO audit tools.
@@ -195,6 +250,9 @@ function seo_auto_enrich_titles(string $buffer): string {
 
     // 0. Universally inject/sync Google tag (gtag.js) for GA4 and Google Ads across all pages
     $buffer = inject_universal_google_tag($buffer);
+
+    // 0b. Universally unify phone number across body, buttons, tel:, WhatsApp & JSON-LD to GMB number 9835565233
+    $buffer = unify_official_gmb_phone($buffer);
 
     // 1. Ensure all <img> tags have a title attribute (mirrors alt text or official brand name)
     $buffer = preg_replace_callback('/<img\b([^>]*?)>/i', function($matches) {

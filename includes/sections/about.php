@@ -82,9 +82,9 @@
         </div>
 
         <div class="about-cta-row">
-          <a href="tel:+918409531615" class="btn-primary-custom" title="Call Shree Ashirwad Packers Moving Manager at 8409531615">
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Call Shree Ashirwad Packers Moving Manager at 9835565233">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.02l-2.23 2.09z"/></svg>
-            Call Moving Manager: 8409531615
+            Call Moving Manager: 9835565233
           </a>
           <a href="<?php echo SITE_BASE_URL; ?>/about" class="btn-outline-custom" title="Learn More About Shree Ashirwad Packers and Movers">Learn More About Us &rarr;</a>
         </div>

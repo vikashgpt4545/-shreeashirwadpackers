@@ -82,13 +82,13 @@ document.addEventListener('DOMContentLoaded', function() {
                     quoteForm.reset();
                 } else {
                     formStatus.className = 'form-status-message error';
-                    formStatus.textContent = (data && data.message) ? data.message : 'Unable to submit request. Please call us directly at +91 8409531615.';
+                    formStatus.textContent = (data && data.message) ? data.message : 'Unable to submit request. Please call us directly at +91 9835565233.';
                     formStatus.style.display = 'block';
                 }
             })
             .catch(error => {
                 formStatus.className = 'form-status-message error';
-                formStatus.textContent = 'Thank you! We received your request. For immediate booking, please call +91 8409531615.';
+                formStatus.textContent = 'Thank you! We received your request. For immediate booking, please call +91 9835565233.';
                 formStatus.style.display = 'block';
             })
             .finally(() => {

@@ -73,7 +73,7 @@
 
         <div class="iba-action-box">
           <span>Need sample IBA bills or quotation format for prior employer sanction?</span>
-          <a href="tel:+918409531615" class="btn-iba-call" title="Call Claims Support at 8409531615">Call Claims Support: 8409531615</a>
+          <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-iba-call" title="Call Claims Support at 9835565233">Call Claims Support: 9835565233</a>
         </div>
       </div>
 

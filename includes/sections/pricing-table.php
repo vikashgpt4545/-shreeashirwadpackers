@@ -125,7 +125,7 @@
 
     <div class="pricing-cta text-center">
       <p>Want a personalized, zero-obligation price quote tailored to your exact inventory?</p>
-      <a href="tel:+918409531615" class="btn-primary-custom" title="Get Instant Accurate Quote: Call 8409531615">Get Instant Accurate Quote: 8409531615</a>
+      <a href="tel:<?php echo PRIMARY_PHONE_RAW; ?>" class="btn-primary-custom" title="Get Instant Accurate Quote: Call 9835565233">Get Instant Accurate Quote: 9835565233</a>
     </div>
 
   </div>

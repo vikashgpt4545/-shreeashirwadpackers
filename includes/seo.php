@@ -487,7 +487,7 @@ function render_seo_tags($page_identifier = 'home') {
           "name": "How can I book or contact Shree Ashirwad Packers for a home survey?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can call our direct customer helpline at 8409531615, or contact us via WhatsApp for a quick estimate and a free in-home physical or virtual survey."
+            "text": "You can call our direct customer helpline at 9835565233, or contact us via WhatsApp for a quick estimate and a free in-home physical or virtual survey."
           }
         }
       ]
@@ -1898,7 +1898,7 @@ function render_seo_tags($page_identifier = 'home') {
           "name": "How can I verify Shree Ashirwad Packers IBA approval and ISO 9001:2015 certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our IBA approval code and ISO 9001:2015 certificate numbers are printed on our official consignment notes (LR Bilty) and GST invoices. Clients can verify our credentials at our Ranchi headquarters at Anandpuri Chowk, Vidyanagar Road, Harmu, Ranchi - 834002 or request digital verification copies via WhatsApp at 8409531615."
+            "text": "Our IBA approval code and ISO 9001:2015 certificate numbers are printed on our official consignment notes (LR Bilty) and GST invoices. Clients can verify our credentials at our Ranchi headquarters at Anandpuri Chowk, Vidyanagar Road, Harmu, Ranchi - 834002 or request digital verification copies via WhatsApp at 9835565233."
           }
         },
         {
@@ -2028,7 +2028,7 @@ function render_seo_tags($page_identifier = 'home') {
           "name": "What is the primary customer helpline and contact number for Shree Ashirwad Packers in Ranchi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our primary 24/7 helpline number is 8409531615. You can call or message us on WhatsApp at any time for instant moving quotes, pre-move home surveys, and active consignment tracking."
+            "text": "Our primary 24/7 helpline number is 9835565233. You can call or message us on WhatsApp at any time for instant moving quotes, pre-move home surveys, and active consignment tracking."
           }
         },
         {
@@ -2044,7 +2044,7 @@ function render_seo_tags($page_identifier = 'home') {
           "name": "How quickly can I get a written moving estimate from your team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can get an instant preliminary estimate in under 5 minutes by calling 8409531615 or sharing your household inventory list and video on WhatsApp. For comprehensive moves, our surveyor conducts a free in-home physical survey within 2 to 4 hours."
+            "text": "You can get an instant preliminary estimate in under 5 minutes by calling 9835565233 or sharing your household inventory list and video on WhatsApp. For comprehensive moves, our surveyor conducts a free in-home physical survey within 2 to 4 hours."
           }
         },
         {
@@ -2076,7 +2076,7 @@ function render_seo_tags($page_identifier = 'home') {
           "name": "Can I reschedule or cancel my moving date if my plans change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We offer flexible rescheduling with zero cancellation or penalty fees if notified at least 24 hours prior to the scheduled packing time. Simply call our customer support desk at 8409531615 to update your preferred moving date."
+            "text": "Yes. We offer flexible rescheduling with zero cancellation or penalty fees if notified at least 24 hours prior to the scheduled packing time. Simply call our customer support desk at 9835565233 to update your preferred moving date."
           }
         },
         {
