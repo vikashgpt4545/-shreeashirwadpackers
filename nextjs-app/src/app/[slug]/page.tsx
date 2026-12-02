@@ -1,0 +1,173 @@
+import React from "react";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import {
+  getPageBySlug,
+  getPriorityStaticSlugs,
+} from "@/lib/content-loader";
+import { SITE_CONFIG } from "@/data/site-config";
+import { buildPageGraph } from "@/lib/schema";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { DistrictCluster } from "@/components/layout/DistrictCluster";
+import { BikeCalculator } from "@/components/calculators/BikeCalculator";
+import { MovingCostCalculator } from "@/components/calculators/MovingCostCalculator";
+import { CarCalculator } from "@/components/calculators/CarCalculator";
+
+// Hybrid SSG + ISR: pre-render top priority pages at build, cache long-tail pages on-demand for 24h
+export const dynamicParams = true;
+export const revalidate = 86400;
+
+export async function generateStaticParams() {
+  return getPriorityStaticSlugs().map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const page = getPageBySlug(slug);
+  if (!page) {
+    return {
+      title: "Page Not Found | Shree Ashirwad Packers",
+      robots: { index: false, follow: true },
+    };
+  }
+
+  const canonicalUrl = `${SITE_CONFIG.domain}/${page.slug}`;
+
+  return {
+    title: page.title,
+    description: page.description,
+    ...(page.keywords ? { keywords: page.keywords } : {}),
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        "en-IN": canonicalUrl,
+        "x-default": canonicalUrl,
+      },
+    },
+    robots: page.indexable
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        }
+      : {
+          index: false,
+          follow: true,
+        },
+    openGraph: {
+      title: page.title,
+      description: page.description,
+      url: canonicalUrl,
+      type: "website",
+      images: [
+        {
+          url: page.ogImage || "/images/shree-ashirwad-verified-moving-truck-jharkhand.webp",
+          width: 1200,
+          height: 630,
+          alt: page.h1 || page.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: page.title,
+      description: page.description,
+      images: [
+        page.ogImage || "/images/shree-ashirwad-verified-moving-truck-jharkhand.webp",
+      ],
+    },
+  };
+}
+
+export default async function DynamicSlugPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const page = getPageBySlug(slug);
+
+  if (!page) {
+    notFound();
+  }
+
+  const canonicalUrl = `${SITE_CONFIG.domain}/${page.slug}`;
+  const isBikeCalc = slug === "bike-transport-charges-calculator";
+  const isMovingCalc = slug === "packers-and-movers-cost-calculator";
+  const isCarCalc = slug === "car-transportation-cost-calculator";
+  const isCalculator = isBikeCalc || isMovingCalc || isCarCalc;
+
+  const schemaGraph = buildPageGraph({
+    url: canonicalUrl,
+    title: page.title,
+    description: page.description,
+    breadcrumbs: [
+      { name: "Home", url: SITE_CONFIG.domain },
+      { name: page.h1 || page.title, url: canonicalUrl },
+    ],
+    faqs: page.faqs,
+    areaServed:
+      page.category === "location" || page.category === "route"
+        ? page.h1
+        : "Ranchi, Jharkhand & India",
+    isCalculator,
+    calculatorName: isCalculator ? page.h1 || page.title : undefined,
+  });
+
+  // For calculator pages, strip the old static form wrapper so our live React calculator sits cleanly at the top
+  let renderedHtml = page.bodyHtml;
+  if (isBikeCalc) {
+    renderedHtml = renderedHtml.replace(
+      /<div class="btc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
+      ""
+    );
+  } else if (isMovingCalc) {
+    renderedHtml = renderedHtml.replace(
+      /<div class="pmc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
+      ""
+    );
+  } else if (isCarCalc) {
+    renderedHtml = renderedHtml.replace(
+      /<div class="ctc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
+      ""
+    );
+  }
+
+  return (
+    <>
+      <link rel="stylesheet" href="/assets/css/legacy-style.css" />
+      <JsonLd data={schemaGraph} />
+      {page.styles && (
+        <style dangerouslySetInnerHTML={{ __html: page.styles }} />
+      )}
+
+      {/* Interactive React Calculators for the 3 high-converting calculator URLs */}
+      {isCalculator && (
+        <section className="max-w-5xl mx-auto px-4 pt-8">
+          {isBikeCalc && <BikeCalculator />}
+          {isMovingCalc && <MovingCostCalculator />}
+          {isCarCalc && <CarCalculator />}
+        </section>
+      )}
+
+      {/* Preserved SSR HTML Content (100% legacy phone & trailing-slash cleaned) */}
+      <div
+        className="legacy-content"
+        dangerouslySetInnerHTML={{ __html: renderedHtml }}
+      />
+
+      {/* Contextual Jharkhand District Hub-and-Spoke Interlinking */}
+      <DistrictCluster currentSlug={page.slug} />
+    </>
+  );
+}
