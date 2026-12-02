@@ -1,0 +1,826 @@
+{
+  "ranchi": {
+    "name": "Ranchi",
+    "url": "/",
+    "children": [
+      {
+        "slug": "angada",
+        "name": "Angada",
+        "url": "/packers-and-movers-in-angada"
+      },
+      {
+        "slug": "bero",
+        "name": "Bero",
+        "url": "/packers-and-movers-in-bero"
+      },
+      {
+        "slug": "bundu",
+        "name": "Bundu",
+        "url": "/packers-and-movers-in-bundu"
+      },
+      {
+        "slug": "chanho",
+        "name": "Chanho",
+        "url": "/packers-and-movers-in-chanho"
+      },
+      {
+        "slug": "kanke",
+        "name": "Kanke",
+        "url": "/packers-and-movers-in-kanke"
+      },
+      {
+        "slug": "lapung",
+        "name": "Lapung",
+        "url": "/packers-and-movers-in-lapung"
+      },
+      {
+        "slug": "mandar",
+        "name": "Mandar",
+        "url": "/packers-and-movers-in-mandar"
+      },
+      {
+        "slug": "namkum",
+        "name": "Namkum",
+        "url": "/packers-and-movers-in-namkum"
+      },
+      {
+        "slug": "ormanjhi",
+        "name": "Ormanjhi",
+        "url": "/packers-and-movers-in-ormanjhi"
+      },
+      {
+        "slug": "ratu",
+        "name": "Ratu",
+        "url": "/packers-and-movers-in-ratu"
+      },
+      {
+        "slug": "silli",
+        "name": "Silli",
+        "url": "/packers-and-movers-in-silli"
+      },
+      {
+        "slug": "sonahatu",
+        "name": "Sonahatu",
+        "url": "/packers-and-movers-in-sonahatu"
+      },
+      {
+        "slug": "tamar",
+        "name": "Tamar",
+        "url": "/packers-and-movers-in-tamar"
+      }
+    ]
+  },
+  "dhanbad": {
+    "name": "Dhanbad",
+    "url": "/packers-and-movers-in-dhanbad",
+    "children": [
+      {
+        "slug": "baghmara",
+        "name": "Baghmara",
+        "url": "/packers-and-movers-in-baghmara"
+      },
+      {
+        "slug": "govindpur",
+        "name": "Govindpur",
+        "url": "/packers-and-movers-in-govindpur"
+      },
+      {
+        "slug": "jharia",
+        "name": "Jharia",
+        "url": "/packers-and-movers-in-jharia"
+      },
+      {
+        "slug": "katras",
+        "name": "Katras",
+        "url": "/packers-and-movers-in-katras"
+      },
+      {
+        "slug": "nirsa",
+        "name": "Nirsa",
+        "url": "/packers-and-movers-in-nirsa"
+      },
+      {
+        "slug": "sindri",
+        "name": "Sindri",
+        "url": "/packers-and-movers-in-sindri"
+      },
+      {
+        "slug": "topchanchi",
+        "name": "Topchanchi",
+        "url": "/packers-and-movers-in-topchanchi"
+      },
+      {
+        "slug": "tundi",
+        "name": "Tundi",
+        "url": "/packers-and-movers-in-tundi"
+      }
+    ]
+  },
+  "bokaro": {
+    "name": "Bokaro",
+    "url": "/packers-and-movers-in-bokaro",
+    "children": [
+      {
+        "slug": "bermo",
+        "name": "Bermo",
+        "url": "/packers-and-movers-in-bermo"
+      },
+      {
+        "slug": "chandankiyari",
+        "name": "Chandankiyari",
+        "url": "/packers-and-movers-in-chandankiyari"
+      },
+      {
+        "slug": "chandrapura",
+        "name": "Chandrapura",
+        "url": "/packers-and-movers-in-chandrapura"
+      },
+      {
+        "slug": "chas",
+        "name": "Chas",
+        "url": "/packers-and-movers-in-chas"
+      },
+      {
+        "slug": "gomia",
+        "name": "Gomia",
+        "url": "/packers-and-movers-in-gomia"
+      },
+      {
+        "slug": "jaridih",
+        "name": "Jaridih",
+        "url": "/packers-and-movers-in-jaridih"
+      },
+      {
+        "slug": "kasmar",
+        "name": "Kasmar",
+        "url": "/packers-and-movers-in-kasmar"
+      },
+      {
+        "slug": "petarwar",
+        "name": "Petarwar",
+        "url": "/packers-and-movers-in-petarwar"
+      },
+      {
+        "slug": "phusro",
+        "name": "Phusro",
+        "url": "/packers-and-movers-in-phusro"
+      },
+      {
+        "slug": "sector-4-bokaro",
+        "name": "Sector 4 Bokaro",
+        "url": "/packers-and-movers-in-sector-4-bokaro"
+      },
+      {
+        "slug": "sector-12-bokaro",
+        "name": "Sector 12 Bokaro",
+        "url": "/packers-and-movers-in-sector-12-bokaro"
+      }
+    ]
+  },
+  "jamshedpur": {
+    "name": "East Singhbhum (Jamshedpur)",
+    "url": "/packers-and-movers-in-jamshedpur",
+    "children": [
+      {
+        "slug": "baharagora",
+        "name": "Baharagora",
+        "url": "/packers-and-movers-in-baharagora"
+      },
+      {
+        "slug": "chakulia",
+        "name": "Chakulia",
+        "url": "/packers-and-movers-in-chakulia"
+      },
+      {
+        "slug": "east-singhbhum",
+        "name": "East Singhbhum",
+        "url": "/packers-and-movers-in-east-singhbhum"
+      },
+      {
+        "slug": "ghatshila",
+        "name": "Ghatshila",
+        "url": "/packers-and-movers-in-ghatshila"
+      },
+      {
+        "slug": "musabani",
+        "name": "Musabani",
+        "url": "/packers-and-movers-in-musabani"
+      },
+      {
+        "slug": "potka",
+        "name": "Potka",
+        "url": "/packers-and-movers-in-potka"
+      }
+    ]
+  },
+  "chaibasa": {
+    "name": "West Singhbhum (Chaibasa)",
+    "url": "/packers-and-movers-in-chaibasa",
+    "children": [
+      {
+        "slug": "anandpur",
+        "name": "Anandpur",
+        "url": "/packers-and-movers-in-anandpur"
+      },
+      {
+        "slug": "chakradharpur",
+        "name": "Chakradharpur",
+        "url": "/packers-and-movers-in-chakradharpur"
+      },
+      {
+        "slug": "goilkera",
+        "name": "Goilkera",
+        "url": "/packers-and-movers-in-goilkera"
+      },
+      {
+        "slug": "gua",
+        "name": "Gua",
+        "url": "/packers-and-movers-in-gua"
+      },
+      {
+        "slug": "jagannathpur",
+        "name": "Jagannathpur",
+        "url": "/packers-and-movers-in-jagannathpur"
+      },
+      {
+        "slug": "jhinkpani",
+        "name": "Jhinkpani",
+        "url": "/packers-and-movers-in-jhinkpani"
+      },
+      {
+        "slug": "majhgaon",
+        "name": "Majhgaon",
+        "url": "/packers-and-movers-in-majhgaon"
+      },
+      {
+        "slug": "manoharpur",
+        "name": "Manoharpur",
+        "url": "/packers-and-movers-in-manoharpur"
+      },
+      {
+        "slug": "noamundi",
+        "name": "Noamundi",
+        "url": "/packers-and-movers-in-noamundi"
+      },
+      {
+        "slug": "sonua",
+        "name": "Sonua",
+        "url": "/packers-and-movers-in-sonua"
+      },
+      {
+        "slug": "tantnagar",
+        "name": "Tantnagar",
+        "url": "/packers-and-movers-in-tantnagar"
+      },
+      {
+        "slug": "west-singhbhum",
+        "name": "West Singhbhum",
+        "url": "/packers-and-movers-in-west-singhbhum"
+      }
+    ]
+  },
+  "saraikela-kharsawan": {
+    "name": "Saraikela-Kharsawan",
+    "url": "/packers-and-movers-in-saraikela-kharsawan",
+    "children": [
+      {
+        "slug": "adityapur",
+        "name": "Adityapur",
+        "url": "/packers-and-movers-in-adityapur"
+      },
+      {
+        "slug": "chandil",
+        "name": "Chandil",
+        "url": "/packers-and-movers-in-chandil"
+      },
+      {
+        "slug": "gamharia",
+        "name": "Gamharia",
+        "url": "/packers-and-movers-in-gamharia"
+      },
+      {
+        "slug": "ichagarh",
+        "name": "Ichagarh",
+        "url": "/packers-and-movers-in-ichagarh"
+      },
+      {
+        "slug": "kharsawan",
+        "name": "Kharsawan",
+        "url": "/packers-and-movers-in-kharsawan"
+      },
+      {
+        "slug": "kukru",
+        "name": "Kukru",
+        "url": "/packers-and-movers-in-kukru"
+      },
+      {
+        "slug": "rajnagar",
+        "name": "Rajnagar",
+        "url": "/packers-and-movers-in-rajnagar"
+      }
+    ]
+  },
+  "hazaribagh": {
+    "name": "Hazaribagh",
+    "url": "/packers-and-movers-in-hazaribagh",
+    "children": [
+      {
+        "slug": "barhi",
+        "name": "Barhi",
+        "url": "/packers-and-movers-in-barhi"
+      },
+      {
+        "slug": "barkagaon",
+        "name": "Barkagaon",
+        "url": "/packers-and-movers-in-barkagaon"
+      },
+      {
+        "slug": "barkatha",
+        "name": "Barkatha",
+        "url": "/packers-and-movers-in-barkatha"
+      },
+      {
+        "slug": "bishnugarh",
+        "name": "Bishnugarh",
+        "url": "/packers-and-movers-in-bishnugarh"
+      },
+      {
+        "slug": "chouparan",
+        "name": "Chouparan",
+        "url": "/packers-and-movers-in-chouparan"
+      },
+      {
+        "slug": "ichak",
+        "name": "Ichak",
+        "url": "/packers-and-movers-in-ichak"
+      },
+      {
+        "slug": "katkamsandi",
+        "name": "Katkamsandi",
+        "url": "/packers-and-movers-in-katkamsandi"
+      },
+      {
+        "slug": "padma",
+        "name": "Padma",
+        "url": "/packers-and-movers-in-padma"
+      }
+    ]
+  },
+  "ramgarh": {
+    "name": "Ramgarh",
+    "url": "/packers-and-movers-in-ramgarh",
+    "children": [
+      {
+        "slug": "chitarpur",
+        "name": "Chitarpur",
+        "url": "/packers-and-movers-in-chitarpur"
+      },
+      {
+        "slug": "gola",
+        "name": "Gola",
+        "url": "/packers-and-movers-in-gola"
+      },
+      {
+        "slug": "mandu",
+        "name": "Mandu",
+        "url": "/packers-and-movers-in-mandu"
+      },
+      {
+        "slug": "patratu",
+        "name": "Patratu",
+        "url": "/packers-and-movers-in-patratu"
+      }
+    ]
+  },
+  "giridih": {
+    "name": "Giridih",
+    "url": "/packers-and-movers-in-giridih",
+    "children": [
+      {
+        "slug": "bagodar",
+        "name": "Bagodar",
+        "url": "/packers-and-movers-in-bagodar"
+      },
+      {
+        "slug": "bengabad",
+        "name": "Bengabad",
+        "url": "/packers-and-movers-in-bengabad"
+      },
+      {
+        "slug": "birni",
+        "name": "Birni",
+        "url": "/packers-and-movers-in-birni"
+      },
+      {
+        "slug": "dhanwar",
+        "name": "Dhanwar",
+        "url": "/packers-and-movers-in-dhanwar"
+      },
+      {
+        "slug": "dumri",
+        "name": "Dumri",
+        "url": "/packers-and-movers-in-dumri"
+      },
+      {
+        "slug": "jamua",
+        "name": "Jamua",
+        "url": "/packers-and-movers-in-jamua"
+      },
+      {
+        "slug": "khorimahua",
+        "name": "Khorimahua",
+        "url": "/packers-and-movers-in-khorimahua"
+      },
+      {
+        "slug": "pirtand",
+        "name": "Pirtand",
+        "url": "/packers-and-movers-in-pirtand"
+      },
+      {
+        "slug": "saria",
+        "name": "Saria",
+        "url": "/packers-and-movers-in-saria"
+      },
+      {
+        "slug": "suriya",
+        "name": "Suriya",
+        "url": "/packers-and-movers-in-suriya"
+      },
+      {
+        "slug": "tisri",
+        "name": "Tisri",
+        "url": "/packers-and-movers-in-tisri"
+      }
+    ]
+  },
+  "deoghar": {
+    "name": "Deoghar",
+    "url": "/packers-and-movers-in-deoghar",
+    "children": [
+      {
+        "slug": "jasidih",
+        "name": "Jasidih",
+        "url": "/packers-and-movers-in-jasidih"
+      },
+      {
+        "slug": "madhupur",
+        "name": "Madhupur",
+        "url": "/packers-and-movers-in-madhupur"
+      },
+      {
+        "slug": "mohanpur",
+        "name": "Mohanpur",
+        "url": "/packers-and-movers-in-mohanpur"
+      },
+      {
+        "slug": "sarath",
+        "name": "Sarath",
+        "url": "/packers-and-movers-in-sarath"
+      },
+      {
+        "slug": "sarwan",
+        "name": "Sarwan",
+        "url": "/packers-and-movers-in-sarwan"
+      }
+    ]
+  },
+  "dumka": {
+    "name": "Dumka",
+    "url": "/packers-and-movers-in-dumka",
+    "children": [
+      {
+        "slug": "jama",
+        "name": "Jama",
+        "url": "/packers-and-movers-in-jama"
+      },
+      {
+        "slug": "kathikund",
+        "name": "Kathikund",
+        "url": "/packers-and-movers-in-kathikund"
+      },
+      {
+        "slug": "masalia",
+        "name": "Masalia",
+        "url": "/packers-and-movers-in-masalia"
+      },
+      {
+        "slug": "shikaripara",
+        "name": "Shikaripara",
+        "url": "/packers-and-movers-in-shikaripara"
+      }
+    ]
+  },
+  "godda": {
+    "name": "Godda",
+    "url": "/packers-and-movers-in-godda",
+    "children": [
+      {
+        "slug": "mahagama",
+        "name": "Mahagama",
+        "url": "/packers-and-movers-in-mahagama"
+      }
+    ]
+  },
+  "sahibganj": {
+    "name": "Sahibganj",
+    "url": "/packers-and-movers-in-sahibganj",
+    "children": [
+      {
+        "slug": "barharwa",
+        "name": "Barharwa",
+        "url": "/packers-and-movers-in-barharwa"
+      },
+      {
+        "slug": "borio",
+        "name": "Borio",
+        "url": "/packers-and-movers-in-borio"
+      },
+      {
+        "slug": "mandro",
+        "name": "Mandro",
+        "url": "/packers-and-movers-in-mandro"
+      },
+      {
+        "slug": "rajmahal",
+        "name": "Rajmahal",
+        "url": "/packers-and-movers-in-rajmahal"
+      }
+    ]
+  },
+  "pakur": {
+    "name": "Pakur",
+    "url": "/packers-and-movers-in-pakur",
+    "children": [
+      {
+        "slug": "littipara",
+        "name": "Littipara",
+        "url": "/packers-and-movers-in-littipara"
+      },
+      {
+        "slug": "pakuria",
+        "name": "Pakuria",
+        "url": "/packers-and-movers-in-pakuria"
+      }
+    ]
+  },
+  "jamtara": {
+    "name": "Jamtara",
+    "url": "/packers-and-movers-in-jamtara",
+    "children": [
+      {
+        "slug": "kundahit",
+        "name": "Kundahit",
+        "url": "/packers-and-movers-in-kundahit"
+      },
+      {
+        "slug": "nala",
+        "name": "Nala",
+        "url": "/packers-and-movers-in-nala"
+      }
+    ]
+  },
+  "palamu": {
+    "name": "Palamu",
+    "url": "/packers-and-movers-in-palamu",
+    "children": [
+      {
+        "slug": "bishrampur",
+        "name": "Bishrampur",
+        "url": "/packers-and-movers-in-bishrampur"
+      },
+      {
+        "slug": "chainpur-palamu",
+        "name": "Chainpur (Palamu)",
+        "url": "/packers-and-movers-in-chainpur-palamu"
+      },
+      {
+        "slug": "chhatarpur",
+        "name": "Chhatarpur",
+        "url": "/packers-and-movers-in-chhatarpur"
+      },
+      {
+        "slug": "daltonganj",
+        "name": "Daltonganj",
+        "url": "/packers-and-movers-in-daltonganj"
+      },
+      {
+        "slug": "hariharganj",
+        "name": "Hariharganj",
+        "url": "/packers-and-movers-in-hariharganj"
+      },
+      {
+        "slug": "hussainabad",
+        "name": "Hussainabad",
+        "url": "/packers-and-movers-in-hussainabad"
+      },
+      {
+        "slug": "lesliganj",
+        "name": "Lesliganj",
+        "url": "/packers-and-movers-in-lesliganj"
+      },
+      {
+        "slug": "panki",
+        "name": "Panki",
+        "url": "/packers-and-movers-in-panki"
+      },
+      {
+        "slug": "rehla",
+        "name": "Rehla",
+        "url": "/packers-and-movers-in-rehla"
+      },
+      {
+        "slug": "satbarwa",
+        "name": "Satbarwa",
+        "url": "/packers-and-movers-in-satbarwa"
+      }
+    ]
+  },
+  "gharwha": {
+    "name": "Garhwa",
+    "url": "/packers-and-movers-in-gharwha",
+    "children": [
+      {
+        "slug": "nagar-untari",
+        "name": "Nagar Untari",
+        "url": "/packers-and-movers-in-nagar-untari"
+      },
+      {
+        "slug": "ranka",
+        "name": "Ranka",
+        "url": "/packers-and-movers-in-ranka"
+      }
+    ]
+  },
+  "latehar": {
+    "name": "Latehar",
+    "url": "/packers-and-movers-in-latehar",
+    "children": [
+      {
+        "slug": "garu",
+        "name": "Garu",
+        "url": "/packers-and-movers-in-garu"
+      },
+      {
+        "slug": "mahuadanr",
+        "name": "Mahuadanr",
+        "url": "/packers-and-movers-in-mahuadanr"
+      }
+    ]
+  },
+  "chatra": {
+    "name": "Chatra",
+    "url": "/packers-and-movers-in-chatra",
+    "children": [
+      {
+        "slug": "simaria",
+        "name": "Simaria",
+        "url": "/packers-and-movers-in-simaria"
+      }
+    ]
+  },
+  "koderma": {
+    "name": "Koderma",
+    "url": "/packers-and-movers-in-koderma",
+    "children": [
+      {
+        "slug": "domchanch",
+        "name": "Domchanch",
+        "url": "/packers-and-movers-in-domchanch"
+      },
+      {
+        "slug": "jainagar",
+        "name": "Jainagar",
+        "url": "/packers-and-movers-in-jainagar"
+      },
+      {
+        "slug": "markacho",
+        "name": "Markacho",
+        "url": "/packers-and-movers-in-markacho"
+      }
+    ]
+  },
+  "lohardaga": {
+    "name": "Lohardaga",
+    "url": "/packers-and-movers-in-lohardaga",
+    "children": [
+      {
+        "slug": "bhandra",
+        "name": "Bhandra",
+        "url": "/packers-and-movers-in-bhandra"
+      },
+      {
+        "slug": "kisko",
+        "name": "Kisko",
+        "url": "/packers-and-movers-in-kisko"
+      },
+      {
+        "slug": "kuru",
+        "name": "Kuru",
+        "url": "/packers-and-movers-in-kuru"
+      },
+      {
+        "slug": "senha",
+        "name": "Senha",
+        "url": "/packers-and-movers-in-senha"
+      }
+    ]
+  },
+  "gumla": {
+    "name": "Gumla",
+    "url": "/packers-and-movers-in-gumla",
+    "children": [
+      {
+        "slug": "basia",
+        "name": "Basia",
+        "url": "/packers-and-movers-in-basia"
+      },
+      {
+        "slug": "bishunpur",
+        "name": "Bishunpur",
+        "url": "/packers-and-movers-in-bishunpur"
+      },
+      {
+        "slug": "chainpur",
+        "name": "Chainpur",
+        "url": "/packers-and-movers-in-chainpur"
+      },
+      {
+        "slug": "ghaghra",
+        "name": "Ghaghra",
+        "url": "/packers-and-movers-in-ghaghra"
+      },
+      {
+        "slug": "palkot",
+        "name": "Palkot",
+        "url": "/packers-and-movers-in-palkot"
+      },
+      {
+        "slug": "raidih",
+        "name": "Raidih",
+        "url": "/packers-and-movers-in-raidih"
+      },
+      {
+        "slug": "sisai",
+        "name": "Sisai",
+        "url": "/packers-and-movers-in-sisai"
+      }
+    ]
+  },
+  "simdega": {
+    "name": "Simdega",
+    "url": "/packers-and-movers-in-simdega",
+    "children": [
+      {
+        "slug": "bolba",
+        "name": "Bolba",
+        "url": "/packers-and-movers-in-bolba"
+      },
+      {
+        "slug": "jaldega",
+        "name": "Jaldega",
+        "url": "/packers-and-movers-in-jaldega"
+      },
+      {
+        "slug": "kolebira",
+        "name": "Kolebira",
+        "url": "/packers-and-movers-in-kolebira"
+      },
+      {
+        "slug": "kurdeg",
+        "name": "Kurdeg",
+        "url": "/packers-and-movers-in-kurdeg"
+      },
+      {
+        "slug": "thethaitangar",
+        "name": "Thethaitangar",
+        "url": "/packers-and-movers-in-thethaitangar"
+      }
+    ]
+  },
+  "khunti": {
+    "name": "Khunti",
+    "url": "/packers-and-movers-in-khunti",
+    "children": [
+      {
+        "slug": "karra",
+        "name": "Karra",
+        "url": "/packers-and-movers-in-karra"
+      },
+      {
+        "slug": "murhu",
+        "name": "Murhu",
+        "url": "/packers-and-movers-in-murhu"
+      },
+      {
+        "slug": "rania",
+        "name": "Rania",
+        "url": "/packers-and-movers-in-rania"
+      },
+      {
+        "slug": "torpa",
+        "name": "Torpa",
+        "url": "/packers-and-movers-in-torpa"
+      }
+    ]
+  }
+}
