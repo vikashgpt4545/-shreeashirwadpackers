@@ -40,7 +40,6 @@ export async function generateMetadata({
   return {
     title: page.title,
     description: page.description,
-    ...(page.keywords ? { keywords: page.keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
       languages: {
@@ -107,6 +106,22 @@ export default async function DynamicSlugPage({
   const isCarCalc = slug === "car-transportation-cost-calculator";
   const isCalculator = isBikeCalc || isMovingCalc || isCarCalc;
 
+  const isBokaroBranch = slug === "packers-and-movers-in-bokaro";
+  const cleanAreaServed = isBokaroBranch
+    ? "Bokaro Steel City, Chas, Phusro, Bermo & Jharkhand"
+    : page.category === "location"
+    ? page.slug
+        .replace(/^packers-and-movers-in-/, "")
+        .replace(/-/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase()) + ", Jharkhand"
+    : page.category === "route"
+    ? page.slug
+        .replace(/-packers-and-movers$/, "")
+        .replace(/-to-/g, " to ")
+        .replace(/-/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase())
+    : "Ranchi, Bokaro, Jharkhand & India";
+
   const schemaGraph = buildPageGraph({
     url: canonicalUrl,
     title: page.title,
@@ -116,10 +131,8 @@ export default async function DynamicSlugPage({
       { name: page.h1 || page.title, url: canonicalUrl },
     ],
     faqs: page.faqs,
-    areaServed:
-      page.category === "location" || page.category === "route"
-        ? page.h1
-        : "Ranchi, Jharkhand & India",
+    areaServed: cleanAreaServed,
+    isBokaroBranch,
     isCalculator,
     calculatorName: isCalculator ? page.h1 || page.title : undefined,
   });

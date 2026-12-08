@@ -27,11 +27,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildPageGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
+  title: "Packers and Movers in Ranchi | From ₹3,500 • IBA Approved",
   description:
-    "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting with IBA-approved bills, 4.9★ rating & 100% safety. Call 9835565233.",
-  keywords:
-    "Packers and Movers Ranchi, packers and movers in ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
+    "Best packers and movers in Ranchi (4.9★, 703+ reviews). 1BHK–3BHK shifting from ₹3,500, car & bike carriers & IBA claim bills. Call 9835565233.",
   alternates: {
     canonical: SITE_CONFIG.domain,
     languages: {
@@ -331,9 +329,9 @@ const REVIEWS = [
 export default function HomePage() {
   const schemaGraph = buildPageGraph({
     url: SITE_CONFIG.domain,
-    title: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
+    title: "Packers and Movers in Ranchi | From ₹3,500 • IBA Approved",
     description:
-      "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting with IBA-approved bills, 4.9★ rating & 100% safety. Call 9835565233.",
+      "Best packers and movers in Ranchi (4.9★, 703+ reviews). 1BHK–3BHK shifting from ₹3,500, car & bike carriers & IBA claim bills. Call 9835565233.",
     breadcrumbs: [{ name: "Home", url: SITE_CONFIG.domain }],
     faqs: HOME_FAQS,
     areaServed: "Ranchi, Bokaro, Dhanbad, Jamshedpur, Jharkhand & India",

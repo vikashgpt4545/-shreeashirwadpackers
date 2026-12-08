@@ -92,9 +92,11 @@ async function saveLeadToMySQL(lead: {
 
 function saveLeadToJsonFallback(entry: Record<string, string>) {
   try {
-    const dir = path.join(process.cwd(), "data");
-    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-    const filePath = path.join(dir, "leads_backup.json");
+    const baseDir = process.env.VERCEL
+      ? "/tmp"
+      : path.join(process.cwd(), "data");
+    if (!fs.existsSync(baseDir)) fs.mkdirSync(baseDir, { recursive: true });
+    const filePath = path.join(baseDir, "leads_backup.json");
     let existing: Record<string, string>[] = [];
     if (fs.existsSync(filePath)) {
       const raw = fs.readFileSync(filePath, "utf-8");
@@ -102,8 +104,27 @@ function saveLeadToJsonFallback(entry: Record<string, string>) {
     }
     existing.push(entry);
     fs.writeFileSync(filePath, JSON.stringify(existing, null, 2), "utf-8");
+    return true;
   } catch (err) {
     console.error("JSON lead backup error:", err);
+    return false;
+  }
+}
+
+async function sendLeadToWebhook(entry: Record<string, string>) {
+  const webhookUrl = process.env.LEAD_WEBHOOK_URL;
+  if (!webhookUrl) return false;
+  try {
+    const res = await fetch(webhookUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(entry),
+      signal: AbortSignal.timeout(4000),
+    });
+    return res.ok;
+  } catch (err) {
+    console.error("Lead webhook error:", err);
+    return false;
   }
 }
 
@@ -149,19 +170,7 @@ export async function POST(request: NextRequest) {
       .slice(0, 45);
     const user_agent = (request.headers.get("user-agent") || "").slice(0, 250);
 
-    await saveLeadToMySQL({
-      name: data.name,
-      phone: data.phone,
-      moving_from: data.moving_from,
-      moving_to: data.moving_to,
-      service_type: data.service_type,
-      message: data.message,
-      source_url,
-      ip_address,
-      user_agent,
-    });
-
-    saveLeadToJsonFallback({
+    const leadEntry = {
       timestamp: new Date().toISOString(),
       name: data.name,
       phone: data.phone,
@@ -171,7 +180,31 @@ export async function POST(request: NextRequest) {
       message: data.message,
       source_url,
       ip: ip_address,
-    });
+    };
+
+    const [savedMysql, sentWebhook] = await Promise.all([
+      saveLeadToMySQL({
+        name: data.name,
+        phone: data.phone,
+        moving_from: data.moving_from,
+        moving_to: data.moving_to,
+        service_type: data.service_type,
+        message: data.message,
+        source_url,
+        ip_address,
+        user_agent,
+      }),
+      sendLeadToWebhook(leadEntry),
+    ]);
+
+    saveLeadToJsonFallback(leadEntry);
+
+    if (!savedMysql && !sentWebhook) {
+      console.info(
+        "[LEAD_CAPTURE_NO_PERSISTENT_DB]",
+        JSON.stringify(leadEntry)
+      );
+    }
 
     return NextResponse.json({
       success: true,

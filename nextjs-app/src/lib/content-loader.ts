@@ -51,27 +51,9 @@ export function getIndexableManifest(): PageManifestItem[] {
 }
 
 /**
- * Top priority slugs pre-rendered statically at build time (SSG);
- * remaining long-tail pages render cleanly on-demand with ISR caching.
+ * Pre-render all indexable pages statically at build time (SSG) for instant CDN edge delivery;
+ * non-indexed long-tail pages still resolve cleanly on-demand via ISR.
  */
 export function getPriorityStaticSlugs(): string[] {
-  return PAGE_MANIFEST.filter(
-    (p) =>
-      p.indexable &&
-      (p.category === "service" ||
-        p.category === "core" ||
-        p.category === "guide" ||
-        p.category === "specialty" ||
-        p.slug === "packers-and-movers-in-bokaro" ||
-        p.slug === "packers-and-movers-in-dhanbad" ||
-        p.slug === "packers-and-movers-in-jamshedpur" ||
-        p.slug === "packers-and-movers-in-hazaribagh" ||
-        p.slug === "packers-and-movers-in-deoghar" ||
-        p.slug === "packers-and-movers-in-giridih" ||
-        p.slug === "packers-and-movers-in-ramgarh" ||
-        p.slug === "packers-and-movers-in-dumka" ||
-        p.slug === "packers-and-movers-in-chaibasa" ||
-        p.slug === "packers-and-movers-in-daltonganj" ||
-        p.slug === "hazaribagh-to-kolkata-packers-and-movers")
-  ).map((p) => p.slug);
+  return PAGE_MANIFEST.filter((p) => p.indexable).map((p) => p.slug);
 }

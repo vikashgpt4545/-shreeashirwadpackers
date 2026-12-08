@@ -162,7 +162,7 @@ export const JHARKHAND_CITIES = [
   { name: "Dumka", href: "/packers-and-movers-in-dumka" },
   { name: "Gumla", href: "/packers-and-movers-in-gumla" },
   { name: "Jamtara", href: "/packers-and-movers-in-jamtara" },
-  { name: "Gharwha", href: "/packers-and-movers-in-gharwha" },
+  { name: "Garhwa", href: "/packers-and-movers-in-gharwha" },
   { name: "Daltonganj", href: "/packers-and-movers-in-daltonganj" },
   { name: "Lohardaga", href: "/packers-and-movers-in-lohardaga" },
 ] as const;

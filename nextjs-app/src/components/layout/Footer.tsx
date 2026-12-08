@@ -44,7 +44,7 @@ export function Footer() {
                 household shifting, office relocation, and enclosed car &amp;
                 bike transport.
               </p>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 mb-4">
                 <a
                   href={SITE_CONFIG.ranchiHQ.gbpUrl}
                   target="_blank"
@@ -54,6 +54,26 @@ export function Footer() {
                 >
                   ★ 4.9 Google Rating (703+ Reviews)
                 </a>
+              </div>
+              <div className="flex flex-wrap gap-2 text-xs font-semibold">
+                {[
+                  { label: "Facebook", href: SITE_CONFIG.social.facebook },
+                  { label: "Instagram", href: SITE_CONFIG.social.instagram },
+                  { label: "YouTube", href: SITE_CONFIG.social.youtube },
+                  { label: "X / Twitter", href: SITE_CONFIG.social.twitter },
+                  { label: "Pinterest", href: SITE_CONFIG.social.pinterest },
+                ].map((soc) => (
+                  <a
+                    key={soc.label}
+                    href={soc.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Follow Shree Ashirwad Packers on ${soc.label}`}
+                    className="px-2.5 py-1 rounded-md bg-white/5 hover:bg-[#ff6a28] text-slate-300 hover:text-white border border-white/10 transition-colors"
+                  >
+                    {soc.label}
+                  </a>
+                ))}
               </div>
             </div>
 
@@ -258,27 +278,13 @@ export function Footer() {
               >
                 Refund Policy
               </Link>
-              <a
-                href="/sitemap.xml"
-                title="XML Sitemap - Shree Ashirwad Packers"
+              <Link
+                href="/contact"
+                title="Contact Shree Ashirwad Packers Ranchi"
                 className="hover:text-white"
               >
-                XML Sitemap
-              </a>
-              <a
-                href="/llms.txt"
-                title="AI & LLM Knowledge File (llms.txt)"
-                className="hover:text-white"
-              >
-                llms.txt
-              </a>
-              <a
-                href="/llms-full.txt"
-                title="Complete AI Knowledge Reference (llms-full.txt)"
-                className="hover:text-white"
-              >
-                llms-full.txt
-              </a>
+                Contact Us
+              </Link>
             </div>
           </div>
         </div>

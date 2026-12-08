@@ -4,6 +4,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import Script from "next/script";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ConversionTracker } from "@/components/seo/ConversionTracker";
 import { SITE_CONFIG } from "@/data/site-config";
 import "./globals.css";
 
@@ -24,13 +25,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
+    default: "Packers and Movers in Ranchi | From ₹3,500 • IBA Approved",
     template: "%s",
   },
   description:
-    "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting with IBA-approved bills, 4.9★ rating & 100% safety. Call 9835565233.",
-  keywords:
-    "Packers and Movers Ranchi, packers and movers in ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
+    "Best packers and movers in Ranchi (4.9★, 703+ reviews). 1BHK–3BHK shifting from ₹3,500, car & bike carriers & IBA claim bills. Call 9835565233.",
   verification: {
     google: SITE_CONFIG.analytics.gscVerification,
   },
@@ -80,6 +79,7 @@ export default function RootLayout({
         <Header />
         <div className="flex-1">{children}</div>
         <Footer />
+        <ConversionTracker />
 
         {/* GA4 (G-MH5VFVB7R6) */}
         <GoogleAnalytics gaId={SITE_CONFIG.analytics.ga4Id} />

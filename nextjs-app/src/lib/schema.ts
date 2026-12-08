@@ -142,6 +142,42 @@ export function buildMovingCompanyNode() {
   };
 }
 
+export function buildBokaroBranchNode() {
+  return {
+    "@type": "MovingCompany",
+    "@id": `${SITE_CONFIG.domain}/#bokaro-branch`,
+    name: SITE_CONFIG.bokaroBranch.name,
+    url: `${SITE_CONFIG.domain}/packers-and-movers-in-bokaro`,
+    image: `${SITE_CONFIG.domain}/images/wooden-furniture-wrapping-bokaro.webp`,
+    telephone: SITE_CONFIG.phoneRaw,
+    email: SITE_CONFIG.email,
+    priceRange: "₹₹",
+    parentOrganization: { "@id": `${SITE_CONFIG.domain}/#movingcompany` },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: SITE_CONFIG.bokaroBranch.street,
+      addressLocality: SITE_CONFIG.bokaroBranch.city,
+      addressRegion: SITE_CONFIG.bokaroBranch.state,
+      postalCode: SITE_CONFIG.bokaroBranch.pincode,
+      addressCountry: "IN",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: SITE_CONFIG.bokaroBranch.lat,
+      longitude: SITE_CONFIG.bokaroBranch.lng,
+    },
+    hasMap: SITE_CONFIG.bokaroBranch.directionsUrl,
+    areaServed: [
+      { "@type": "City", name: "Bokaro Steel City" },
+      { "@type": "Place", name: "Chas" },
+      { "@type": "Place", name: "Sector 4, Bokaro" },
+      { "@type": "Place", name: "Sector 12/A, Bokaro" },
+      { "@type": "Place", name: "Phusro" },
+      { "@type": "Place", name: "Bermo" },
+    ],
+  };
+}
+
 export function buildPageGraph(opts: {
   url: string;
   title: string;
@@ -150,11 +186,17 @@ export function buildPageGraph(opts: {
   faqs?: FaqItem[];
   areaServed?: string;
   isHome?: boolean;
+  isBokaroBranch?: boolean;
   isCalculator?: boolean;
   calculatorName?: string;
 }) {
+  const primaryEntityId = opts.isBokaroBranch
+    ? `${SITE_CONFIG.domain}/#bokaro-branch`
+    : `${SITE_CONFIG.domain}/#movingcompany`;
+
   const graph: Record<string, unknown>[] = [
     buildMovingCompanyNode(),
+    ...(opts.isBokaroBranch ? [buildBokaroBranchNode()] : []),
     {
       "@type": "WebSite",
       "@id": `${SITE_CONFIG.domain}/#website`,
@@ -170,7 +212,7 @@ export function buildPageGraph(opts: {
       description: opts.description,
       inLanguage: "en-IN",
       isPartOf: { "@id": `${SITE_CONFIG.domain}/#website` },
-      about: { "@id": `${SITE_CONFIG.domain}/#movingcompany` },
+      about: { "@id": primaryEntityId },
       speakable: {
         "@type": "SpeakableSpecification",
         cssSelector: ["h1", "#quick-answer", "#faq"],
@@ -252,7 +294,7 @@ export function buildPageGraph(opts: {
     graph.push({
       "@type": "Service",
       name: opts.title,
-      provider: { "@id": `${SITE_CONFIG.domain}/#movingcompany` },
+      provider: { "@id": primaryEntityId },
       areaServed: {
         "@type": "Place",
         name: opts.areaServed,
