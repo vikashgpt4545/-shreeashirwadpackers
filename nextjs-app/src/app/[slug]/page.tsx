@@ -159,7 +159,7 @@ export default async function DynamicSlugPage({
 
   return (
     <>
-      <link rel="stylesheet" href="/assets/css/legacy-style.css" />
+      <link rel="stylesheet" href="/assets/css/legacy-style.css" precedence="default" />
       <JsonLd data={schemaGraph} />
       {page.styles && (
         <style dangerouslySetInnerHTML={{ __html: page.styles }} />

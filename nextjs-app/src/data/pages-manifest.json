@@ -140,13 +140,13 @@
   {
     "slug": "ahmedabad-to-mumbai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Ahmedabad to Mumbai Packers and Movers | Safe Interstate Shifting"
   },
   {
     "slug": "ahmedabad-to-pune-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Ahmedabad to Pune | Safe Shifting Services"
   },
   {
@@ -446,7 +446,7 @@
   {
     "slug": "bangalore-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bangalore to Chennai Packers and Movers | Express Same-Day Relocation"
   },
   {
@@ -458,7 +458,7 @@
   {
     "slug": "bangalore-to-delhi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bangalore to Delhi Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -500,13 +500,13 @@
   {
     "slug": "bangalore-to-hubli-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bangalore to Hubli Packers and Movers | Safe Intra-State Relocation"
   },
   {
     "slug": "bangalore-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bangalore to Hyderabad Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -608,7 +608,7 @@
   {
     "slug": "bangalore-to-vijayawada-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bangalore to Vijayawada Packers and Movers | Secure Relocation"
   },
   {
@@ -674,7 +674,7 @@
   {
     "slug": "bhavnagar-to-ranchi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Bhavnagar to Ranchi Packers and Movers | Safe 1,780 km Relocation"
   },
   {
@@ -716,7 +716,7 @@
   {
     "slug": "bhopal-to-indore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Bhopal to Indore | Same Day Express Moving"
   },
   {
@@ -1220,7 +1220,7 @@
   {
     "slug": "chaibasa-to-ranchi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Chaibasa to Ranchi Packers and Movers - 9835565233 | Shree Ashirwad Packers"
   },
   {
@@ -1436,7 +1436,7 @@
   {
     "slug": "chennai-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Chennai to Hyderabad Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -1454,7 +1454,7 @@
   {
     "slug": "chennai-to-madurai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Chennai to Madurai Packers and Movers | Reliable Relocation Services"
   },
   {
@@ -1496,7 +1496,7 @@
   {
     "slug": "chennai-to-tirunelveli-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Chennai to Tirunelveli Packers and Movers | Safe Goods Relocation"
   },
   {
@@ -1514,7 +1514,7 @@
   {
     "slug": "coimbatore-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Coimbatore to Bangalore Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -1526,7 +1526,7 @@
   {
     "slug": "coimbatore-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Coimbatore to Chennai Packers and Movers | Premier Relocation"
   },
   {
@@ -1982,7 +1982,7 @@
   {
     "slug": "deoghar-to-kathikund-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Deoghar to Kathikund | Best Moving Company - 9835565233"
   },
   {
@@ -2480,7 +2480,7 @@
   {
     "slug": "dumka-to-kolkata-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Dumka to Kolkata Packers and Movers | Shifting Service - Shree Ashirwad"
   },
   {
@@ -2534,7 +2534,7 @@
   {
     "slug": "durg-to-ranchi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Durg to Ranchi Packers and Movers | Professional Home Relocation"
   },
   {
@@ -2840,7 +2840,7 @@
   {
     "slug": "goa-to-mumbai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Goa to Mumbai Packers and Movers | Secure Transit"
   },
   {
@@ -2924,7 +2924,7 @@
   {
     "slug": "guntur-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Guntur to Hyderabad Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -2936,7 +2936,7 @@
   {
     "slug": "gurgaon-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Gurgaon to Bangalore Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -3266,7 +3266,7 @@
   {
     "slug": "hyderabad-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Bangalore Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -3278,7 +3278,7 @@
   {
     "slug": "hyderabad-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Chennai Packers and Movers | Professional Shifting"
   },
   {
@@ -3296,7 +3296,7 @@
   {
     "slug": "hyderabad-to-guntur-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Guntur Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -3314,7 +3314,7 @@
   {
     "slug": "hyderabad-to-kakinada-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Kakinada Packers and Movers | Safe Interstate Shifting"
   },
   {
@@ -3326,7 +3326,7 @@
   {
     "slug": "hyderabad-to-kurnool-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Kurnool Packers and Movers | Safe Express Shifting"
   },
   {
@@ -3344,13 +3344,13 @@
   {
     "slug": "hyderabad-to-pune-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Pune Packers and Movers | Secure Interstate Relocation"
   },
   {
     "slug": "hyderabad-to-rajahmundry-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Rajahmundry Packers and Movers | Safe Interstate Shifting"
   },
   {
@@ -3362,7 +3362,7 @@
   {
     "slug": "hyderabad-to-vijayawada-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Hyderabad to Vijayawada Packers and Movers | Same-Day Shifting"
   },
   {
@@ -3416,7 +3416,7 @@
   {
     "slug": "indore-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Indore to Hyderabad Packers and Movers | Secure Interstate Relocation"
   },
   {
@@ -3428,7 +3428,7 @@
   {
     "slug": "indore-to-mumbai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Indore to Mumbai Packers and Movers | Reliable Intercity Moving"
   },
   {
@@ -3452,7 +3452,7 @@
   {
     "slug": "industrial-machinery-shifting-ranchi",
     "category": "specialty",
-    "indexable": false,
+    "indexable": true,
     "title": "Industrial Machinery Shifting in Ranchi | Heavy Plant & Factory Relocation"
   },
   {
@@ -3494,7 +3494,7 @@
   {
     "slug": "jaipur-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Jaipur to Bangalore | Verified Shifting Services"
   },
   {
@@ -3998,7 +3998,7 @@
   {
     "slug": "kakinada-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kakinada to Hyderabad Packers and Movers | Secure Transit"
   },
   {
@@ -4046,7 +4046,7 @@
   {
     "slug": "kathikund-to-deoghar-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Kathikund to Deoghar | Santhal Regional Shifting"
   },
   {
@@ -4286,13 +4286,13 @@
   {
     "slug": "kolkata-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kolkata to Chennai Packers and Movers | Secure Interstate Relocation"
   },
   {
     "slug": "kolkata-to-delhi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kolkata to Delhi Packers and Movers | Express Interstate Moving"
   },
   {
@@ -4322,7 +4322,7 @@
   {
     "slug": "kolkata-to-gurgaon-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kolkata to Gurgaon Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -4358,7 +4358,7 @@
   {
     "slug": "kolkata-to-koderma-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kolkata to Koderma Packers and Movers | Safe Express Transit"
   },
   {
@@ -4412,7 +4412,7 @@
   {
     "slug": "kolkata-to-pune-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kolkata to Pune Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -4574,7 +4574,7 @@
   {
     "slug": "kurnool-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Kurnool to Hyderabad Packers and Movers | Express Same-Day Shifting"
   },
   {
@@ -4688,7 +4688,7 @@
   {
     "slug": "lucknow-to-delhi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Lucknow to Delhi Packers and Movers | Express Expressway Moving"
   },
   {
@@ -4814,7 +4814,7 @@
   {
     "slug": "mangalore-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Mangalore to Bangalore Packers and Movers | Secure Transit"
   },
   {
@@ -4934,7 +4934,7 @@
   {
     "slug": "mumbai-to-bangalore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Mumbai to Bangalore Packers and Movers | Safe Interstate Relocation"
   },
   {
@@ -5006,7 +5006,7 @@
   {
     "slug": "mumbai-to-indore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Mumbai to Indore Packers and Movers | Reliable Intercity Moving"
   },
   {
@@ -5060,7 +5060,7 @@
   {
     "slug": "nagercoil-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Nagercoil to Chennai Packers and Movers | Reliable Relocation Services"
   },
   {
@@ -5090,7 +5090,7 @@
   {
     "slug": "nagpur-to-mumbai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Nagpur to Mumbai | Samruddhi Expressway Express"
   },
   {
@@ -5276,7 +5276,7 @@
   {
     "slug": "packers-and-movers-in-adajan-surat",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Adajan Surat | LP Savani Road Shifting"
   },
   {
@@ -5306,7 +5306,7 @@
   {
     "slug": "packers-and-movers-in-agartala",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Agartala Tripura | Capital City Shifting"
   },
   {
@@ -5318,7 +5318,7 @@
   {
     "slug": "packers-and-movers-in-ahmedabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ahmedabad | Verified Relocation Services"
   },
   {
@@ -5330,7 +5330,7 @@
   {
     "slug": "packers-and-movers-in-airoli-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Airoli Navi Mumbai | Shifting Services"
   },
   {
@@ -5354,7 +5354,7 @@
   {
     "slug": "packers-and-movers-in-akola",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Akola | Trusted Shifting Services"
   },
   {
@@ -5366,7 +5366,7 @@
   {
     "slug": "packers-and-movers-in-alappuzha",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Alappuzha | Certified Moving Company"
   },
   {
@@ -5378,13 +5378,13 @@
   {
     "slug": "packers-and-movers-in-alipore-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Alipore Kolkata | Ultra-Luxury Moving Services"
   },
   {
     "slug": "packers-and-movers-in-alipurduar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Alipurduar | Reliable Moving Services"
   },
   {
@@ -5432,13 +5432,13 @@
   {
     "slug": "packers-and-movers-in-ambikapur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ambikapur | Shree Ashirwad Packers Surguja"
   },
   {
     "slug": "packers-and-movers-in-ameerpet-hyderabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ameerpet Hyderabad | Trusted Shifting Services"
   },
   {
@@ -5486,13 +5486,13 @@
   {
     "slug": "packers-and-movers-in-andheri-east-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Andheri East Mumbai | Safe Relocation & MIDC Logistics"
   },
   {
     "slug": "packers-and-movers-in-andheri-west-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Andheri West Mumbai | Lokhandwala Relocation"
   },
   {
@@ -5522,7 +5522,7 @@
   {
     "slug": "packers-and-movers-in-anna-nagar-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Anna Nagar Chennai | Safe Shifting Services"
   },
   {
@@ -5606,7 +5606,7 @@
   {
     "slug": "packers-and-movers-in-auto-nagar-vijayawada",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Auto Nagar Vijayawada | Certified Shifting Services"
   },
   {
@@ -5618,7 +5618,7 @@
   {
     "slug": "packers-and-movers-in-badambadi-cuttack",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Badambadi Cuttack | Relocation Services"
   },
   {
@@ -5672,7 +5672,7 @@
   {
     "slug": "packers-and-movers-in-balco-nagar-korba",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in BALCO Nagar Korba | Certified Shifting Services"
   },
   {
@@ -5720,7 +5720,7 @@
   {
     "slug": "packers-and-movers-in-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bangalore | Trusted Shifting Services"
   },
   {
@@ -5738,7 +5738,7 @@
   {
     "slug": "packers-and-movers-in-bannerghatta-road-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bannerghatta Road Bangalore | Safe Shifting"
   },
   {
@@ -5756,13 +5756,13 @@
   {
     "slug": "packers-and-movers-in-bardhaman",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bardhaman | Professional Relocation Services"
   },
   {
     "slug": "packers-and-movers-in-bareilly",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bareilly | Reliable Shifting Services"
   },
   {
@@ -5834,7 +5834,7 @@
   {
     "slug": "packers-and-movers-in-batala",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Batala | Safe Shifting & Logistics"
   },
   {
@@ -5858,7 +5858,7 @@
   {
     "slug": "packers-and-movers-in-beawar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Beawar | Safe & Reliable Relocation"
   },
   {
@@ -5906,13 +5906,13 @@
   {
     "slug": "packers-and-movers-in-beltola-guwahati",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Beltola Guwahati | Safe Home Shifting"
   },
   {
     "slug": "packers-and-movers-in-benachity-durgapur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Benachity Durgapur | Shree Ashirwad Packers"
   },
   {
@@ -5930,7 +5930,7 @@
   {
     "slug": "packers-and-movers-in-berhampore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Berhampore | Safe Moving Services"
   },
   {
@@ -5972,7 +5972,7 @@
   {
     "slug": "packers-and-movers-in-bhagalpur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhagalpur | Top Rated House Shifting Services"
   },
   {
@@ -5996,7 +5996,7 @@
   {
     "slug": "packers-and-movers-in-bhavanipuram-vijayawada",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhavanipuram Vijayawada | Professional Movers"
   },
   {
@@ -6026,7 +6026,7 @@
   {
     "slug": "packers-and-movers-in-bhilwara",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhilwara | Reliable Shifting Services"
   },
   {
@@ -6038,7 +6038,7 @@
   {
     "slug": "packers-and-movers-in-bhiwandi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhiwandi | Trusted Shifting Services"
   },
   {
@@ -6062,19 +6062,19 @@
   {
     "slug": "packers-and-movers-in-bhubaneswar-smart-city",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhubaneswar Smart City | Certified Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-bhuj",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bhuj | Kutch Capital & Madhapar Relocation"
   },
   {
     "slug": "packers-and-movers-in-bidar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bidar | Certified Shifting Services"
   },
   {
@@ -6086,7 +6086,7 @@
   {
     "slug": "packers-and-movers-in-bijapur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bijapur Vijayapura | Trusted Shifting Services"
   },
   {
@@ -6128,7 +6128,7 @@
   {
     "slug": "packers-and-movers-in-bodakdev-ahmedabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bodakdev Ahmedabad | Luxury Villa Shifting"
   },
   {
@@ -6158,7 +6158,7 @@
   {
     "slug": "packers-and-movers-in-bongaigaon",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Bongaigaon Assam | Refinery & Railway Moving"
   },
   {
@@ -6206,7 +6206,7 @@
   {
     "slug": "packers-and-movers-in-btm-layout-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in BTM Layout Bangalore | Safe Shifting Services"
   },
   {
@@ -6242,7 +6242,7 @@
   {
     "slug": "packers-and-movers-in-c-scheme-jaipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in C-Scheme Jaipur | Premium Home & Corporate Moving"
   },
   {
@@ -6344,7 +6344,7 @@
   {
     "slug": "packers-and-movers-in-chandrasekharpur-bhubaneswar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Chandrasekharpur Bhubaneswar | Home & Office Shifting"
   },
   {
@@ -6464,7 +6464,7 @@
   {
     "slug": "packers-and-movers-in-chumukedima",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Chumukedima Nagaland | Police & Institutional Shifting"
   },
   {
@@ -6590,7 +6590,7 @@
   {
     "slug": "packers-and-movers-in-dadar-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Dadar Mumbai | Shivaji Park Shifting"
   },
   {
@@ -6674,7 +6674,7 @@
   {
     "slug": "packers-and-movers-in-dewas",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Dewas | BNP & Industrial Shifting"
   },
   {
@@ -6710,7 +6710,7 @@
   {
     "slug": "packers-and-movers-in-dharamshala",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Dharamshala Himachal Pradesh | Safe Shifting"
   },
   {
@@ -6752,7 +6752,7 @@
   {
     "slug": "packers-and-movers-in-dimapur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Dimapur Nagaland | Safe Household Shifting"
   },
   {
@@ -6806,7 +6806,7 @@
   {
     "slug": "packers-and-movers-in-dum-dum-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Dum Dum Kolkata | Airport & Local Shifting"
   },
   {
@@ -6848,7 +6848,7 @@
   {
     "slug": "packers-and-movers-in-east-singhbhum",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in East Singhbhum | Best Shifting Jamshedpur & Ghatshila - Shree Ashirwad"
   },
   {
@@ -6926,13 +6926,13 @@
   {
     "slug": "packers-and-movers-in-gachibowli-hyderabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Gachibowli Hyderabad | Reliable Moving Services"
   },
   {
     "slug": "packers-and-movers-in-gajuwaka-visakhapatnam",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Gajuwaka Visakhapatnam | Professional Movers"
   },
   {
@@ -6980,19 +6980,19 @@
   {
     "slug": "packers-and-movers-in-gangtok",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Gangtok Sikkim | Himalayan Mountain Shifting"
   },
   {
     "slug": "packers-and-movers-in-garia-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Garia Kolkata | Trusted Local Shifting"
   },
   {
     "slug": "packers-and-movers-in-garu",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Garu | Best Shifting Services Palamu Tiger Reserve - Shree Ashirwad"
   },
   {
@@ -7100,7 +7100,7 @@
   {
     "slug": "packers-and-movers-in-golf-course-road-gurgaon",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Golf Course Road Gurgaon | White-Glove Luxury Moving"
   },
   {
@@ -7202,7 +7202,7 @@
   {
     "slug": "packers-and-movers-in-guindy-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Guindy Chennai | Safe Shifting"
   },
   {
@@ -7220,7 +7220,7 @@
   {
     "slug": "packers-and-movers-in-guna",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Guna | GAIL Vijaipur & Home Shifting"
   },
   {
@@ -7244,7 +7244,7 @@
   {
     "slug": "packers-and-movers-in-guwahati",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Guwahati Assam | Top Shifting Services"
   },
   {
@@ -7256,7 +7256,7 @@
   {
     "slug": "packers-and-movers-in-habra",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Habra | Reliable Moving Services"
   },
   {
@@ -7268,7 +7268,7 @@
   {
     "slug": "packers-and-movers-in-hajipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hajipur | Verified House Shifting & Relocation"
   },
   {
@@ -7292,7 +7292,7 @@
   {
     "slug": "packers-and-movers-in-hanumangarh",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hanumangarh | Safe Shifting Services"
   },
   {
@@ -7304,7 +7304,7 @@
   {
     "slug": "packers-and-movers-in-hardoi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hardoi | Safe Household & Industrial Shifting"
   },
   {
@@ -7364,13 +7364,13 @@
   {
     "slug": "packers-and-movers-in-hebbal-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hebbal Bangalore | Safe Relocation Services"
   },
   {
     "slug": "packers-and-movers-in-hinjewadi-pune",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hinjewadi Pune | IT Park & Safe Shifting"
   },
   {
@@ -7394,7 +7394,7 @@
   {
     "slug": "packers-and-movers-in-hitec-city-hyderabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hitec City Hyderabad | Trusted Moving Services"
   },
   {
@@ -7412,7 +7412,7 @@
   {
     "slug": "packers-and-movers-in-hospet",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Hospet Hosapete | Safe Shifting Services"
   },
   {
@@ -7532,7 +7532,7 @@
   {
     "slug": "packers-and-movers-in-jadavpur-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jadavpur Kolkata | Trusted Home Shifting"
   },
   {
@@ -7544,13 +7544,13 @@
   {
     "slug": "packers-and-movers-in-jagatpur-cuttack",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jagatpur Cuttack | Industrial & Home Relocation"
   },
   {
     "slug": "packers-and-movers-in-jagatpura-jaipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jagatpura Jaipur | High-Rise & Home Shifting"
   },
   {
@@ -7628,7 +7628,7 @@
   {
     "slug": "packers-and-movers-in-jamnagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jamnagar | Refinery & Home Shifting Services"
   },
   {
@@ -7700,7 +7700,7 @@
   {
     "slug": "packers-and-movers-in-jhansi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jhansi | Safe Household & Defense Relocation"
   },
   {
@@ -7736,7 +7736,7 @@
   {
     "slug": "packers-and-movers-in-jind",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jind | Shree Ashirwad Packers"
   },
   {
@@ -7754,7 +7754,7 @@
   {
     "slug": "packers-and-movers-in-jp-nagar-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in JP Nagar Bangalore | Reliable Shifting Services"
   },
   {
@@ -7772,13 +7772,13 @@
   {
     "slug": "packers-and-movers-in-jwalapur-haridwar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Jwalapur Haridwar | Trusted House Shifting"
   },
   {
     "slug": "packers-and-movers-in-kadapa",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kadapa | Certified Shifting Services"
   },
   {
@@ -7808,13 +7808,13 @@
   {
     "slug": "packers-and-movers-in-kakkanad-kochi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kakkanad Kochi | Infopark Movers"
   },
   {
     "slug": "packers-and-movers-in-kaladhungi-road-haldwani",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kaladhungi Road Haldwani | Safe Shifting"
   },
   {
@@ -7838,7 +7838,7 @@
   {
     "slug": "packers-and-movers-in-kalyan-dombivli",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kalyan Dombivli | Safe Household & Office Shifting"
   },
   {
@@ -7868,7 +7868,7 @@
   {
     "slug": "packers-and-movers-in-kankarbagh-patna",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kankarbagh Patna | Safe Home Shifting Services"
   },
   {
@@ -7892,7 +7892,7 @@
   {
     "slug": "packers-and-movers-in-karamana-thiruvananthapuram",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Karamana | Heritage & Home Shifting"
   },
   {
@@ -7904,7 +7904,7 @@
   {
     "slug": "packers-and-movers-in-karimnagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Karimnagar | Professional Shifting Services"
   },
   {
@@ -7934,7 +7934,7 @@
   {
     "slug": "packers-and-movers-in-kasba-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kasba Kolkata | Trusted Shifting Services"
   },
   {
@@ -7988,7 +7988,7 @@
   {
     "slug": "packers-and-movers-in-katni",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Katni | Marble City & Railway Shifting"
   },
   {
@@ -8060,7 +8060,7 @@
   {
     "slug": "packers-and-movers-in-khanna",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Khanna | Asia\\"
   },
   {
@@ -8150,7 +8150,7 @@
   {
     "slug": "packers-and-movers-in-kochi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kochi | Reliable Shifting Services"
   },
   {
@@ -8180,7 +8180,7 @@
   {
     "slug": "packers-and-movers-in-kolar-road-bhopal",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kolar Road Bhopal | Affordable Shifting"
   },
   {
@@ -8204,7 +8204,7 @@
   {
     "slug": "packers-and-movers-in-kollam",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kollam | Certified Moving Company"
   },
   {
@@ -8216,13 +8216,13 @@
   {
     "slug": "packers-and-movers-in-kondapur-hyderabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kondapur Hyderabad | Certified Moving Services"
   },
   {
     "slug": "packers-and-movers-in-kopar-khairane-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Kopar Khairane Navi Mumbai | Shifting Services"
   },
   {
@@ -8246,7 +8246,7 @@
   {
     "slug": "packers-and-movers-in-kothrud-pune",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kothrud Pune | Reliable Household Shifting"
   },
   {
@@ -8264,19 +8264,19 @@
   {
     "slug": "packers-and-movers-in-kozhikode",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kozhikode | Certified Calicut Movers"
   },
   {
     "slug": "packers-and-movers-in-kr-puram-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in KR Puram Bangalore | Safe Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-krishnanagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Krishnanagar | Reliable Moving Services"
   },
   {
@@ -8300,7 +8300,7 @@
   {
     "slug": "packers-and-movers-in-kumbakonam",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kumbakonam | Trusted Moving Company"
   },
   {
@@ -8312,7 +8312,7 @@
   {
     "slug": "packers-and-movers-in-kundli-sonipat",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Kundli Sonipat | Shree Ashirwad Packers"
   },
   {
@@ -8354,7 +8354,7 @@
   {
     "slug": "packers-and-movers-in-laheriasarai-darbhanga",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Laheriasarai Darbhanga | Top Shifting Services"
   },
   {
@@ -8426,7 +8426,7 @@
   {
     "slug": "packers-and-movers-in-laxmi-nagar-delhi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Laxmi Nagar Delhi | Vikas Marg & East Delhi Shifting"
   },
   {
@@ -8444,13 +8444,13 @@
   {
     "slug": "packers-and-movers-in-liluah-howrah",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Liluah Howrah | Shree Ashirwad Packers"
   },
   {
     "slug": "packers-and-movers-in-link-road-cuttack",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Link Road Cuttack | Relocation & Transport"
   },
   {
@@ -8480,7 +8480,7 @@
   {
     "slug": "packers-and-movers-in-ludhiana",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ludhiana | Top Relocation Services Punjab"
   },
   {
@@ -8510,7 +8510,7 @@
   {
     "slug": "packers-and-movers-in-madhurawada-visakhapatnam",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Madhurawada Visakhapatnam | Verified Movers"
   },
   {
@@ -8576,7 +8576,7 @@
   {
     "slug": "packers-and-movers-in-malappuram",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Malappuram | Certified Moving Company"
   },
   {
@@ -8672,7 +8672,7 @@
   {
     "slug": "packers-and-movers-in-manipal-udupi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Manipal Udupi | Campus & Home Shifting"
   },
   {
@@ -8708,7 +8708,7 @@
   {
     "slug": "packers-and-movers-in-mapusa",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Mapusa | North Goa Shifting Services"
   },
   {
@@ -8720,7 +8720,7 @@
   {
     "slug": "packers-and-movers-in-margao",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Margao | South Goa Shifting Services"
   },
   {
@@ -8768,7 +8768,7 @@
   {
     "slug": "packers-and-movers-in-mdc-panchkula",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in MDC Panchkula | Shree Ashirwad Packers"
   },
   {
@@ -8798,7 +8798,7 @@
   {
     "slug": "packers-and-movers-in-midnapore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Midnapore | Reliable Moving Services"
   },
   {
@@ -8858,13 +8858,13 @@
   {
     "slug": "packers-and-movers-in-model-town-ludhiana",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Model Town Ludhiana | Trusted Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-model-town-panipat",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Model Town Panipat | Shree Ashirwad Packers"
   },
   {
@@ -8930,19 +8930,19 @@
   {
     "slug": "packers-and-movers-in-morbi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Morbi | Ceramic City & Household Shifting"
   },
   {
     "slug": "packers-and-movers-in-morena",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Morena | Banmore & Chambal Shifting"
   },
   {
     "slug": "packers-and-movers-in-motihari",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Motihari | Trusted House Shifting & Relocation"
   },
   {
@@ -9044,7 +9044,7 @@
   {
     "slug": "packers-and-movers-in-naharlagun",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Naharlagun Arunachal Pradesh | Railway & Hospital Moving"
   },
   {
@@ -9086,7 +9086,7 @@
   {
     "slug": "packers-and-movers-in-nanded",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Nanded | Trusted Shifting Services"
   },
   {
@@ -9104,7 +9104,7 @@
   {
     "slug": "packers-and-movers-in-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Navi Mumbai | Reliable Shifting Services"
   },
   {
@@ -9128,7 +9128,7 @@
   {
     "slug": "packers-and-movers-in-naya-raipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Naya Raipur (Atal Nagar) | Shree Ashirwad Packers"
   },
   {
@@ -9152,7 +9152,7 @@
   {
     "slug": "packers-and-movers-in-nerul-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Nerul Navi Mumbai | Reliable Shifting Services"
   },
   {
@@ -9212,7 +9212,7 @@
   {
     "slug": "packers-and-movers-in-omr-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in OMR Chennai | IT Expressway Relocation"
   },
   {
@@ -9278,7 +9278,7 @@
   {
     "slug": "packers-and-movers-in-palakkad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Palakkad | Certified Moving Company"
   },
   {
@@ -9314,7 +9314,7 @@
   {
     "slug": "packers-and-movers-in-pali",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Pali | Safe & Reliable Relocation"
   },
   {
@@ -9326,7 +9326,7 @@
   {
     "slug": "packers-and-movers-in-palwal",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Palwal | Shree Ashirwad Packers"
   },
   {
@@ -9338,7 +9338,7 @@
   {
     "slug": "packers-and-movers-in-panaji",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Panaji | Reliable Shifting Services Goa"
   },
   {
@@ -9374,19 +9374,19 @@
   {
     "slug": "packers-and-movers-in-panposh-rourkela",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Panposh Rourkela | NH-143 Highway Relocation"
   },
   {
     "slug": "packers-and-movers-in-panvel-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Panvel Navi Mumbai | Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-paradip",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Paradip | Port & Refinery Relocation Experts"
   },
   {
@@ -9494,7 +9494,7 @@
   {
     "slug": "packers-and-movers-in-phase-7-mohali",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Phase 7 Mohali | Trusted Shifting Services"
   },
   {
@@ -9512,7 +9512,7 @@
   {
     "slug": "packers-and-movers-in-pimpri-chinchwad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Pimpri Chinchwad | PCMC Safe Moving Services"
   },
   {
@@ -9536,7 +9536,7 @@
   {
     "slug": "packers-and-movers-in-pitampura-delhi",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Pitampura Delhi | NSP & Builder Floor Relocation"
   },
   {
@@ -9548,7 +9548,7 @@
   {
     "slug": "packers-and-movers-in-ponda",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ponda Goa | Safe Relocation Services"
   },
   {
@@ -9608,7 +9608,7 @@
   {
     "slug": "packers-and-movers-in-prayagraj",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Prayagraj | Safe & Certified Shifting Services"
   },
   {
@@ -9668,7 +9668,7 @@
   {
     "slug": "packers-and-movers-in-raidih",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Raidih - 9835565233"
   },
   {
@@ -9686,13 +9686,13 @@
   {
     "slug": "packers-and-movers-in-raipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Raipur | Best Relocation Services"
   },
   {
     "slug": "packers-and-movers-in-raj-nagar-extension-ghaziabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Raj Nagar Extension Ghaziabad | Shifting Services"
   },
   {
@@ -9716,7 +9716,7 @@
   {
     "slug": "packers-and-movers-in-rajajinagar-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Rajajinagar Bangalore | Professional Shifting"
   },
   {
@@ -9740,7 +9740,7 @@
   {
     "slug": "packers-and-movers-in-rajkot",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Rajkot | Saurashtra Shifting Experts"
   },
   {
@@ -9758,7 +9758,7 @@
   {
     "slug": "packers-and-movers-in-rajnandgaon",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Rajnandgaon | Shree Ashirwad Packers"
   },
   {
@@ -9770,7 +9770,7 @@
   {
     "slug": "packers-and-movers-in-ramagundam",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ramagundam | Professional Shifting Services"
   },
   {
@@ -9806,13 +9806,13 @@
   {
     "slug": "packers-and-movers-in-ranipet",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ranipet | Trusted Moving Company"
   },
   {
     "slug": "packers-and-movers-in-ranipur-haridwar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Ranipur Haridwar | BHEL Township Shifting"
   },
   {
@@ -9884,7 +9884,7 @@
   {
     "slug": "packers-and-movers-in-rewari",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Rewari | Certified Household & Industrial Moving"
   },
   {
@@ -9938,7 +9938,7 @@
   {
     "slug": "packers-and-movers-in-sagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sagar | Trusted Shifting Services"
   },
   {
@@ -9950,13 +9950,13 @@
   {
     "slug": "packers-and-movers-in-saharsa",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Saharsa | Safe House Shifting & Relocation"
   },
   {
     "slug": "packers-and-movers-in-sahastradhara-road-dehradun",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sahastradhara Road Dehradun | Safe Shifting"
   },
   {
@@ -10010,7 +10010,7 @@
   {
     "slug": "packers-and-movers-in-salt-lake-kolkata",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Salt Lake Kolkata | Verified Home & IT Shifting"
   },
   {
@@ -10034,7 +10034,7 @@
   {
     "slug": "packers-and-movers-in-sangli",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sangli | Trusted Shifting Services"
   },
   {
@@ -10046,13 +10046,13 @@
   {
     "slug": "packers-and-movers-in-sanjay-place-agra",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sanjay Place Agra | Corporate & Home Moving"
   },
   {
     "slug": "packers-and-movers-in-sarabha-nagar-ludhiana",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sarabha Nagar Ludhiana | Luxury Shifting Services"
   },
   {
@@ -10070,7 +10070,7 @@
   {
     "slug": "packers-and-movers-in-saravanampatti-coimbatore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Saravanampatti Coimbatore | Safe Shifting"
   },
   {
@@ -10124,7 +10124,7 @@
   {
     "slug": "packers-and-movers-in-satna",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Satna | Cement Belt & Home Shifting"
   },
   {
@@ -10184,7 +10184,7 @@
   {
     "slug": "packers-and-movers-in-sector-17-chandigarh",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sector 17 Chandigarh | Commercial & Home Moving"
   },
   {
@@ -10340,13 +10340,13 @@
   {
     "slug": "packers-and-movers-in-shillong",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Shillong Meghalaya | Hill Station Moving"
   },
   {
     "slug": "packers-and-movers-in-shimla",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Shimla Himachal Pradesh | Reliable Moving"
   },
   {
@@ -10406,13 +10406,13 @@
   {
     "slug": "packers-and-movers-in-silchar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Silchar Assam | Barak Valley Shifting"
   },
   {
     "slug": "packers-and-movers-in-siliguri",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Siliguri | Reliable Relocation Services"
   },
   {
@@ -10448,7 +10448,7 @@
   {
     "slug": "packers-and-movers-in-sirsa",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Sirsa | Shree Ashirwad Packers"
   },
   {
@@ -10472,7 +10472,7 @@
   {
     "slug": "packers-and-movers-in-six-mile-guwahati",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Six Mile Guwahati | Safe Shifting Services"
   },
   {
@@ -10532,13 +10532,13 @@
   {
     "slug": "packers-and-movers-in-srinagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Srinagar | Reliable Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-ss-colony-madurai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in SS Colony Madurai | Safe Moving"
   },
   {
@@ -10574,13 +10574,13 @@
   {
     "slug": "packers-and-movers-in-surathkal-mangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Surathkal Mangalore | Safe Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-surendranagar",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Surendranagar | Wadhwan & Zalawad Relocation"
   },
   {
@@ -10592,7 +10592,7 @@
   {
     "slug": "packers-and-movers-in-suryapet",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Suryapet | Professional Shifting Services"
   },
   {
@@ -10604,7 +10604,7 @@
   {
     "slug": "packers-and-movers-in-t-nagar-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in T Nagar Chennai | Fast & Safe Moving"
   },
   {
@@ -10622,13 +10622,13 @@
   {
     "slug": "packers-and-movers-in-tambaram-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Tambaram Chennai | Safe Shifting"
   },
   {
     "slug": "packers-and-movers-in-tandwa",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Tandwa | NTPC & CCL Shifting Services"
   },
   {
@@ -10670,7 +10670,7 @@
   {
     "slug": "packers-and-movers-in-tezpur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Tezpur Assam | Defense & University Shifting"
   },
   {
@@ -10700,7 +10700,7 @@
   {
     "slug": "packers-and-movers-in-thanjavur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Thanjavur | Trusted Moving Company"
   },
   {
@@ -10730,7 +10730,7 @@
   {
     "slug": "packers-and-movers-in-thoraipakkam-chennai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Thoraipakkam Chennai | Safe Shifting"
   },
   {
@@ -10754,7 +10754,7 @@
   {
     "slug": "packers-and-movers-in-tinsukia",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Tinsukia Assam | Commercial & Home Shifting"
   },
   {
@@ -10766,7 +10766,7 @@
   {
     "slug": "packers-and-movers-in-tirunelveli",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Tirunelveli | Safe Shifting Services"
   },
   {
@@ -10844,7 +10844,7 @@
   {
     "slug": "packers-and-movers-in-udhampur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Udhampur | Defense & Home Shifting"
   },
   {
@@ -10910,7 +10910,7 @@
   {
     "slug": "packers-and-movers-in-vadodara",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Vadodara | Industrial & Household Shifting"
   },
   {
@@ -10982,7 +10982,7 @@
   {
     "slug": "packers-and-movers-in-vashi-navi-mumbai",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Vashi Navi Mumbai | Reliable Shifting Services"
   },
   {
@@ -11012,19 +11012,19 @@
   {
     "slug": "packers-and-movers-in-vellore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Vellore | Top Moving Company"
   },
   {
     "slug": "packers-and-movers-in-veraval",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Veraval | Somnath & Harbor Shifting Services"
   },
   {
     "slug": "packers-and-movers-in-verna",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Verna Goa | Industrial & Household Shifting"
   },
   {
@@ -11036,13 +11036,13 @@
   {
     "slug": "packers-and-movers-in-vidhyadhar-nagar-jaipur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Vidhyadhar Nagar Jaipur | Reliable Shifting"
   },
   {
     "slug": "packers-and-movers-in-vidisha",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Vidisha | Safe Shifting & Bhopal Corridor"
   },
   {
@@ -11084,7 +11084,7 @@
   {
     "slug": "packers-and-movers-in-viman-nagar-pune",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Viman Nagar Pune | Safe Airport Corridor Shifting"
   },
   {
@@ -11114,13 +11114,13 @@
   {
     "slug": "packers-and-movers-in-wakad-pune",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Wakad Pune | Reliable IT Residential Shifting"
   },
   {
     "slug": "packers-and-movers-in-waluj-aurangabad",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Waluj Aurangabad | Shifting Services"
   },
   {
@@ -11150,7 +11150,7 @@
   {
     "slug": "packers-and-movers-in-whitefield-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Whitefield Bangalore | Safe Home & IT Relocation"
   },
   {
@@ -11180,7 +11180,7 @@
   {
     "slug": "packers-and-movers-in-yelahanka-bangalore",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Yelahanka Bangalore | Safe Shifting Services"
   },
   {
@@ -11192,7 +11192,7 @@
   {
     "slug": "packers-and-movers-in-zero-mile-muzaffarpur",
     "category": "location",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers in Zero Mile Muzaffarpur | Highway Shifting Hub"
   },
   {
@@ -11576,7 +11576,7 @@
   {
     "slug": "pune-to-ahmedabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Pune to Ahmedabad | Express Relocation"
   },
   {
@@ -11630,13 +11630,13 @@
   {
     "slug": "pune-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Pune to Hyderabad Packers and Movers | Express Interstate Moving"
   },
   {
     "slug": "pune-to-indore-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Pune to Indore Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -11654,13 +11654,13 @@
   {
     "slug": "pune-to-mumbai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Pune to Mumbai Packers and Movers | Express Same-Day Household Shifting"
   },
   {
     "slug": "pune-to-nagpur-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Pune to Nagpur Packers and Movers | Reliable Maharashtra Express Shifting"
   },
   {
@@ -11732,7 +11732,7 @@
   {
     "slug": "rajahmundry-to-hyderabad-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Rajahmundry to Hyderabad Packers and Movers | Secure Transit"
   },
   {
@@ -11828,7 +11828,7 @@
   {
     "slug": "ramgarh-to-ormanjhi-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Ramgarh to Ormanjhi | Fast Local Shifting"
   },
   {
@@ -12014,7 +12014,7 @@
   {
     "slug": "ranchi-to-bhavnagar-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Ranchi to Bhavnagar Packers and Movers | Safe 1,780 km Relocation"
   },
   {
@@ -12344,7 +12344,7 @@
   {
     "slug": "ranchi-to-hubli-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Ranchi to Hubli Packers and Movers | Secure 1,780 km Intercity Relocation"
   },
   {
@@ -12758,7 +12758,7 @@
   {
     "slug": "ranchi-to-prayagraj-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Ranchi to Prayagraj Packers & Movers | Shree Ashirwad"
   },
   {
@@ -13352,7 +13352,7 @@
   {
     "slug": "thanjavur-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Thanjavur to Chennai Packers and Movers | Reliable Shifting Services"
   },
   {
@@ -13364,7 +13364,7 @@
   {
     "slug": "tiruchirappalli-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Packers and Movers Tiruchirappalli to Chennai | Fast Express Moving"
   },
   {
@@ -13376,13 +13376,13 @@
   {
     "slug": "tirunelveli-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Tirunelveli to Chennai Packers and Movers | Secure Transit"
   },
   {
     "slug": "tirupur-to-chennai-packers-and-movers",
     "category": "route",
-    "indexable": false,
+    "indexable": true,
     "title": "Tirupur to Chennai Packers and Movers | Reliable Relocation Services"
   },
   {

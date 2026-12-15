@@ -178,6 +178,14 @@ export function Footer() {
                     label: "Tempo Service in Ranchi",
                     href: "/tempo-service-in-ranchi",
                   },
+                  {
+                    label: "Defence & Army Relocation",
+                    href: "/defence-and-army-cantt-relocation-ranchi",
+                  },
+                  {
+                    label: "How to Calculate Charges",
+                    href: "/how-to-calculate-packers-and-movers-charges",
+                  },
                   { label: "Gallery", href: "/gallery" },
                   { label: "Pay Online", href: "/pay-online" },
                   { label: "Contact Us", href: "/contact" },

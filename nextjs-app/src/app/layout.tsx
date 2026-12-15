@@ -25,11 +25,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: "Packers and Movers in Ranchi | From ₹3,500 • IBA Approved",
+    default: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
     template: "%s",
   },
   description:
-    "Best packers and movers in Ranchi (4.9★, 703+ reviews). 1BHK–3BHK shifting from ₹3,500, car & bike carriers & IBA claim bills. Call 9835565233.",
+    "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting from ₹3,500 with IBA-approved bills & 4.9★ rating. Call 9835565233.",
   keywords:
     "Packers and Movers Ranchi, packers and movers in ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
   icons: {

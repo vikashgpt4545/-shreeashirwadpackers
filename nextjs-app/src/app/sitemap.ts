@@ -3,7 +3,7 @@ import { SITE_CONFIG } from "@/data/site-config";
 import { getIndexableManifest } from "@/lib/content-loader";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-02T00:00:00+05:30");
+  const lastModified = new Date("2026-12-15T00:00:00+05:30");
   const indexablePages = getIndexableManifest();
 
   const entries: MetadataRoute.Sitemap = [
