@@ -21,9 +21,10 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(`${CANONICAL_ORIGIN}${pathname}${search}`, 301);
   }
 
-  // 3. Strip legacy .php / .html extensions with 301 (except /api/*)
+  // 3. Strip legacy .php / .html extensions with 301 (except /api/* and Google verification files)
   if (
     !pathname.startsWith("/api/") &&
+    !/^\/google[a-z0-9]+\.html$/i.test(pathname) &&
     /\.(php|html)$/i.test(pathname)
   ) {
     const cleanPath = pathname.replace(/\.(php|html)$/i, "") || "/";
