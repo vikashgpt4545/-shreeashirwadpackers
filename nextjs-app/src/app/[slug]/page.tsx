@@ -40,6 +40,7 @@ export async function generateMetadata({
   return {
     title: page.title,
     description: page.description,
+    ...(page.keywords ? { keywords: page.keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
       languages: {
