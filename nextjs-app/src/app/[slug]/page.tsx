@@ -40,7 +40,6 @@ export async function generateMetadata({
   return {
     title: page.title,
     description: page.description,
-    ...(page.keywords ? { keywords: page.keywords } : {}),
     alternates: {
       canonical: canonicalUrl,
       languages: {
@@ -128,14 +127,17 @@ export default async function DynamicSlugPage({
     title: page.title,
     description: page.description,
     breadcrumbs: [
-      { name: "Home", url: SITE_CONFIG.domain },
+      { name: "Home", url: `${SITE_CONFIG.domain}/` },
+      ...(page.parent ? [{ name: page.parent.name, url: `${SITE_CONFIG.domain}${page.parent.url}` }] : []),
       { name: page.h1 || page.title, url: canonicalUrl },
     ],
-    faqs: page.faqs,
     areaServed: cleanAreaServed,
     isBokaroBranch,
     isCalculator,
     calculatorName: isCalculator ? page.h1 || page.title : undefined,
+    isService: ["service", "specialty", "location", "route"].includes(page.category),
+    pageType: ["guide", "route_guide"].includes(page.category) ? "Article" : "WebPage",
+    lastModified: page.lastModified,
   });
 
   // For calculator pages, strip the old static form wrapper so our live React calculator sits cleanly at the top
@@ -159,7 +161,6 @@ export default async function DynamicSlugPage({
 
   return (
     <>
-      <link rel="stylesheet" href="/assets/css/legacy-style.css" precedence="default" />
       <JsonLd data={schemaGraph} />
       {page.styles && (
         <style dangerouslySetInnerHTML={{ __html: page.styles }} />
@@ -182,6 +183,16 @@ export default async function DynamicSlugPage({
 
       {/* Contextual Jharkhand District Hub-and-Spoke Interlinking */}
       <DistrictCluster currentSlug={page.slug} />
+      {page.related && page.related.length > 0 && (
+        <nav aria-label="Related moving information" className="mx-auto max-w-6xl px-4 py-8">
+          <h2 className="mb-3 text-xl font-bold">Related moving information</h2>
+          <ul className="flex flex-wrap gap-3">
+            {page.related.map((item) => (
+              <li key={item.url}><a className="text-blue-700 underline" href={item.url}>{item.name}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
     </>
   );
 }

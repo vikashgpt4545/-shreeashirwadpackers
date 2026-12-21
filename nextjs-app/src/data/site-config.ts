@@ -75,64 +75,55 @@ export const CORE_SERVICES = [
   {
     slug: "residential-shifting",
     name: "Residential Shifting",
-    shortDesc:
-      "Complete 1BHK–4BHK home shifting with 4-layer protective packing, dismantling & room-by-room reassembly.",
+    shortDesc: "Household packing, loading and relocation, with an itemized scope agreed before moving day.",
     image: "/images/residential-relocation-cartons-ranchi.webp",
   },
   {
     slug: "business-shifting",
     name: "Business Shifting",
-    shortDesc:
-      "Zero-downtime corporate office relocation, IT server rack moving, and modular workstation handling.",
+    shortDesc: "Plan office furniture, equipment and archive moves around your handover and working hours.",
     image: "/images/heavy-machinery-office-shifting-jharkhand.webp",
   },
   {
     slug: "vehicle-shifting",
     name: "Vehicle Shifting",
-    shortDesc:
-      "Enclosed hydraulic car carriers and wooden-crated two-wheeler bike transport pan-India.",
+    shortDesc: "Car and two-wheeler transport with condition records and pickup arrangements agreed in advance.",
     image: "/images/car-transport-carrier-loading-jharkhand.webp",
   },
   {
     slug: "packing-and-unpacking",
     name: "Packing & Unpacking",
-    shortDesc:
-      "5-layer virgin bubble wrap, corrugated sheets, foam edge guards, and moisture-proof stretch film.",
+    shortDesc: "Choose packing and unpacking support for furniture, appliances, glassware and everyday belongings.",
     image: "/images/bubble-wrap-household-cartons-jharkhand.webp",
   },
   {
     slug: "loading-and-unloading-services",
     name: "Loading & Unloading",
-    shortDesc:
-      "Trained in-house heavy lifters, hydraulic ramps, moving dollies, and cargo ratchet straps.",
+    shortDesc: "Arrange loading and unloading after checking stairs, lift access, item size and vehicle access.",
     image: "/images/professional-loading-crew-ranchi.webp",
   },
   {
     slug: "warehouse-service",
     name: "Warehouse Service",
-    shortDesc:
-      "24/7 CCTV-monitored, pest-controlled, moisture-free household & commercial storage in Ranchi & Bokaro.",
+    shortDesc: "Discuss storage duration, inventory, access and collection arrangements before booking space.",
     image: "/images/commercial-goods-storage-warehouse-ranchi.webp",
   },
   {
     slug: "domestics-service",
     name: "Domestic Service",
-    shortDesc:
-      "Daily GPS-tracked closed container trucks connecting Jharkhand to Delhi, Kolkata, Patna, Bengaluru & Mumbai.",
+    shortDesc: "Intercity moving from Jharkhand with a written pickup, transit and delivery plan.",
     image: "/images/intercity-shifting-truck-loading-jharkhand.webp",
   },
   {
     slug: "international-service",
     name: "International Service",
-    shortDesc:
-      "Worldwide air and sea freight moving with customs documentation and ISPM-15 wooden crating.",
+    shortDesc: "Discuss destination requirements, packing and the scope of an international relocation.",
     image: "/images/waterproof-container-loading-jharkhand.webp",
   },
   {
     slug: "insurance-service",
     name: "Insurance Service",
-    shortDesc:
-      "Comprehensive all-risk transit insurance with transparent documentation and 7-day claim assistance.",
+    shortDesc: "Understand available transit cover, declared value, exclusions and claim documentation.",
     image: "/images/safe-transit-container-truck-ranchi.webp",
   },
 ] as const;
@@ -163,6 +154,6 @@ export const JHARKHAND_CITIES = [
   { name: "Gumla", href: "/packers-and-movers-in-gumla" },
   { name: "Jamtara", href: "/packers-and-movers-in-jamtara" },
   { name: "Garhwa", href: "/packers-and-movers-in-gharwha" },
-  { name: "Daltonganj", href: "/packers-and-movers-in-daltonganj" },
+  { name: "Sahibganj", href: "/packers-and-movers-in-sahibganj" },
   { name: "Lohardaga", href: "/packers-and-movers-in-lohardaga" },
 ] as const;

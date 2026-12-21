@@ -197,18 +197,16 @@ export async function POST(request: NextRequest) {
       sendLeadToWebhook(leadEntry),
     ]);
 
-    saveLeadToJsonFallback(leadEntry);
+    const savedJson = process.env.VERCEL ? false : saveLeadToJsonFallback(leadEntry);
 
-    if (!savedMysql && !sentWebhook) {
-      console.info(
-        "[LEAD_CAPTURE_NO_PERSISTENT_DB]",
-        JSON.stringify(leadEntry)
-      );
+    if (!savedMysql && !sentWebhook && !savedJson) {
+      console.error("Lead was not saved or delivered");
+      return NextResponse.json({ success: false, message: "Unable to save your request. Please call +91 9835565233." }, { status: 503 });
     }
 
     return NextResponse.json({
       success: true,
-      message: `Thank you ${data.name}! Your quote request has been received. Our moving manager will call you within 15 minutes.`,
+      message: `Thank you ${data.name}! Your quote request has been received. Our moving manager will contact you.`,
     });
   } catch (error) {
     console.error("Lead API error:", error);

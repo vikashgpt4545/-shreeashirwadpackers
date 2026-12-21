@@ -30,8 +30,6 @@ export const metadata: Metadata = {
   title: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
   description:
     "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting from ₹3,500 with IBA-approved bills & 4.9★ rating. Call 9835565233.",
-  keywords:
-    "Packers and Movers Ranchi, packers and movers in ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
   alternates: {
     canonical: SITE_CONFIG.domain,
     languages: {
@@ -268,18 +266,18 @@ const HOME_FAQS = [
   },
 ];
 
-const RANCHI_LOCALITIES = [
-  { name: "Harmu Housing Colony", href: "/packers-and-movers-in-harmu-ranchi" },
-  { name: "Morabadi", href: "/packers-and-movers-in-morabadi-ranchi" },
-  { name: "Bariatu", href: "/packers-and-movers-in-bariatu-ranchi" },
+const RANCHI_LOCALITIES: ReadonlyArray<{ name: string; href?: string }> = [
+  { name: "Harmu Housing Colony" },
+  { name: "Morabadi" },
+  { name: "Bariatu" },
   { name: "Kanke Road", href: "/packers-and-movers-in-kanke" },
-  { name: "Lalpur", href: "/packers-and-movers-in-lalpur-ranchi" },
-  { name: "Doranda", href: "/packers-and-movers-in-doranda-ranchi" },
-  { name: "Hatia", href: "/packers-and-movers-in-hatia-ranchi" },
-  { name: "Ashok Nagar", href: "/packers-and-movers-in-ashok-nagar-ranchi" },
-  { name: "Ratu Road", href: "/packers-and-movers-in-ratu-road-ranchi" },
-  { name: "Booty More", href: "/packers-and-movers-in-booty-more-ranchi" },
-  { name: "Kokar", href: "/packers-and-movers-in-kokar-ranchi" },
+  { name: "Lalpur" },
+  { name: "Doranda" },
+  { name: "Hatia" },
+  { name: "Ashok Nagar" },
+  { name: "Ratu Road" },
+  { name: "Booty More" },
+  { name: "Kokar" },
   { name: "Namkum", href: "/packers-and-movers-in-namkum" },
 ];
 
@@ -373,7 +371,7 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-semibold">
               {[
-                "100% Damage-Free 4-Layer Packing",
+                "Careful 4-Layer Packing",
                 "IBA-Approved Bank & PSU Claim Bills",
                 "Zero Hidden Shifting Charges",
                 "Own Closed Container Fleet (24 Districts)",
@@ -573,7 +571,7 @@ export default function HomePage() {
                   desc: "Compliant Bilty, itemized packing list, GST invoice, and money receipt accepted by Banks, PSUs, Defence & Government departments.",
                 },
                 {
-                  title: "Zero Hidden Charges Policy",
+                  title: "Itemized written quote Policy",
                   desc: "Clear written quotation upfront covering packing materials, trained labor, loading, highway transit, and doorstep placement.",
                 },
                 {
@@ -689,7 +687,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-wider text-[#ff6a28]">
-              Zero Damage Guarantee
+              Protective handling
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f223d] mt-1">
               Our Scientific 4-Layer Protective Packaging System
@@ -766,7 +764,7 @@ export default function HomePage() {
           <div className="lg:col-span-7">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/20 text-amber-300 text-xs font-bold mb-3">
               <FileCheck2 className="w-4 h-4" />
-              <span>100% Claim Reimbursement Compliance</span>
+              <span>Documentation for employer review Compliance</span>
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mb-3">
               IBA-Approved Bills &amp; GST Invoices for Bank, PSU &amp; Govt
@@ -1064,16 +1062,25 @@ export default function HomePage() {
               Major Ranchi Localities
             </h3>
             <div className="flex flex-wrap gap-2.5">
-              {RANCHI_LOCALITIES.map((loc) => (
-                <Link
-                  key={loc.href}
-                  href={loc.href}
-                  title={`Packers and Movers in ${loc.name}, Ranchi`}
-                  className="px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#0f223d] hover:border-[#ff6a28] hover:text-[#ff6a28] transition-colors"
-                >
-                  {loc.name}
-                </Link>
-              ))}
+              {RANCHI_LOCALITIES.map((loc) =>
+                loc.href ? (
+                  <Link
+                    key={loc.name}
+                    href={loc.href}
+                    title={`Packers and Movers in ${loc.name}, Ranchi`}
+                    className="px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#0f223d] hover:border-[#ff6a28] hover:text-[#ff6a28] transition-colors"
+                  >
+                    {loc.name}
+                  </Link>
+                ) : (
+                  <span
+                    key={loc.name}
+                    className="px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#0f223d]"
+                  >
+                    {loc.name}
+                  </span>
+                )
+              )}
               <Link
                 href="/tempo-service-in-ranchi"
                 title="Tempo & Chota Hathi Service in Ranchi"

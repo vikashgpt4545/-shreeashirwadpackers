@@ -75,7 +75,7 @@ export function QuoteForm() {
           Get a Free Moving Quote
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-          Transparent pricing in 60 seconds &bull; Zero obligation
+          Share your move details &bull; Zero obligation
         </p>
       </div>
 
@@ -219,7 +219,7 @@ export function QuoteForm() {
           disabled={submitting}
           className="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#ff6a28] to-[#ea580c] hover:from-[#ea580c] hover:to-[#c2410c] disabled:opacity-60 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition-all cursor-pointer"
         >
-          <span>{submitting ? "Sending Enquiry..." : "Calculate Moving Cost"}</span>
+          <span>{submitting ? "Sending Enquiry..." : "Request a Written Quote"}</span>
           <ArrowRight className="w-4 h-4" />
         </button>
 
@@ -230,7 +230,7 @@ export function QuoteForm() {
           </span>
           <span className="inline-flex items-center gap-1">
             <Clock className="w-3.5 h-3.5 text-[#ff6a28]" />
-            Callback in 15 Mins
+            We will contact you
           </span>
         </div>
       </form>

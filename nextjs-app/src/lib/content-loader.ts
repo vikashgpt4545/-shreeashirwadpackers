@@ -7,6 +7,7 @@ export interface PageManifestItem {
   category: string;
   indexable: boolean;
   title: string;
+  lastModified?: string;
 }
 
 export interface ExtractedPage {
@@ -21,6 +22,9 @@ export interface ExtractedPage {
   faqs: { q: string; a: string }[];
   styles: string;
   bodyHtml: string;
+  lastModified?: string;
+  parent?: { name: string; url: string };
+  related?: { name: string; url: string }[];
 }
 
 const PAGES_DIR = path.join(process.cwd(), "src", "content", "pages");
@@ -35,7 +39,7 @@ export function hasPage(slug: string): boolean {
 }
 
 export function getPageBySlug(slug: string): ExtractedPage | null {
-  if (!slug || slug.includes("..") || slug.includes("/") || slug.includes("\\")) {
+  if (!hasPage(slug) || slug.includes("..") || slug.includes("/") || slug.includes("\\")) {
     return null;
   }
   const filePath = path.join(PAGES_DIR, `${slug}.json`);
