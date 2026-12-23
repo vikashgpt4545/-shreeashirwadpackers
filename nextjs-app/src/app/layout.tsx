@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   description:
     "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting from ₹3,500 with IBA-approved bills & 4.9★ rating. Call 9835565233.",
   keywords:
-    "Packers and Movers Ranchi, packers and movers in ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
+    "packers and movers in ranchi, Packers and Movers Ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
   icons: {
     icon: [
       { url: "/favicon.ico" },
