@@ -225,7 +225,7 @@ const PROCESS_STEPS = [
     step: "5",
     icon: Home,
     title: "Unloading & Room Setup",
-    desc: "At destination, our team unloads, unpacks, reassembles beds and wardrobes in your chosen rooms, and clears away empty packing cartons for a stress-free move-in.",
+    desc: "At destination, our team unloads, unpacks, reassembles beds and wardrobes in your chosen rooms, and clears away empty packing cartons so you settle in comfortably.",
   },
 ];
 
@@ -243,8 +243,8 @@ const HOME_FAQS = [
     a: "Our official 24/7 helpline and WhatsApp number is +91 9835565233. For local shifting within Ranchi, booking 24 to 48 hours in advance is ideal. For intercity domestic relocations or month-end peak dates, booking 3 to 5 days ahead guarantees your preferred container truck. Same-day express shifting is also available subject to vehicle availability.",
   },
   {
-    q: "What items are covered under comprehensive transit insurance?",
-    a: "Our comprehensive transit insurance covers loss or accidental physical damage to household goods caused by highway accidents, collision, overturning, fire, explosion, or natural calamities during transit. We offer Full Value Protection based on declared replacement value, with dedicated claim documentation support.",
+    q: "What items are covered under all-risk transit insurance?",
+    a: "Our all-risk transit insurance covers loss or accidental physical damage to household goods caused by highway accidents, collision, overturning, fire, explosion, or natural calamities during transit. We offer Full Value Protection based on declared replacement value, with dedicated claim documentation support.",
   },
   {
     q: "What packing materials do you use for delicate glassware, electronics, and LED TVs?",
@@ -627,7 +627,7 @@ export default function HomePage() {
             </h2>
             <p className="text-slate-600 mt-2 text-sm sm:text-base">
               In-house background-verified packing crews, own GPS-tracked closed
-              container trucks, and comprehensive transit protection.
+              container trucks, and all-risk transit protection.
             </p>
           </div>
 
@@ -1176,7 +1176,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-wider text-[#ff6a28]">
-              Seamless Moving Experience
+              Step-by-Step Moving Experience
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f223d] mt-1">
               How Our 5-Step Relocation Process Works
