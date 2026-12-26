@@ -138,6 +138,7 @@ export default async function DynamicSlugPage({
     calculatorName: isCalculator ? page.h1 || page.title : undefined,
     isService: ["service", "specialty", "location", "route"].includes(page.category),
     pageType: ["guide", "route_guide"].includes(page.category) ? "Article" : "WebPage",
+    faqs: page.faqs,
     lastModified: page.lastModified,
   });
 

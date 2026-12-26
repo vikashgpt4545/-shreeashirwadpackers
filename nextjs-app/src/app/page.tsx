@@ -266,13 +266,17 @@ const HOME_FAQS = [
     q: "Why choose Shree Ashirwad Packers and Movers over unverified local brokers?",
     a: "Unlike commission brokers who outsource your goods to random transporters, Shree Ashirwad Packers owns and operates its own GPS-enabled closed container fleet with permanent background-verified staff, verified offices in Ranchi (Harmu) and Bokaro (Sector 12/A), transparent written quotes, and 100% IBA-compliant billing.",
   },
+  {
+    q: "Which Ranchi localities do you cover for free doorstep moving surveys?",
+    a: "Our mobile survey and packing crews cover every Ranchi sector with zero visit fees, including Harmu Housing Colony, Morabadi, Bariatu, Kanke Road, Lalpur, Doranda, Ashok Nagar, Argora, Hinoo, Dhurwa, Namkum, Hatia, Booty More, Kokar, Chutia, and Tupudana.",
+  },
 ];
 
 const RANCHI_LOCALITIES: ReadonlyArray<{ name: string; href?: string }> = [
   { name: "Harmu Housing Colony" },
   { name: "Morabadi" },
   { name: "Bariatu" },
-  { name: "Kanke Road", href: "/packers-and-movers-in-kanke" },
+  { name: "Kanke Road" },
   { name: "Lalpur" },
   { name: "Doranda" },
   { name: "Hatia" },
@@ -280,7 +284,7 @@ const RANCHI_LOCALITIES: ReadonlyArray<{ name: string; href?: string }> = [
   { name: "Ratu Road" },
   { name: "Booty More" },
   { name: "Kokar" },
-  { name: "Namkum", href: "/packers-and-movers-in-namkum" },
+  { name: "Namkum" },
 ];
 
 const REVIEWS = [
@@ -493,6 +497,9 @@ export default function HomePage() {
                 { label: "Hazaribagh Movers", href: "/packers-and-movers-in-hazaribagh" },
                 { label: "Car Transport Calculator", href: "/car-transportation-cost-calculator" },
                 { label: "Charges Per KM", href: "/packers-and-movers-charges-per-km" },
+                { label: "Warehouse Storage", href: "/warehouse-service" },
+                { label: "Packing Box Guide", href: "/packing-material-box-cost-guide" },
+                { label: "How to Choose Movers", href: "/how-to-choose-packers-and-movers" },
               ].map((hub) => (
                 <Link
                   key={hub.href}
@@ -573,7 +580,7 @@ export default function HomePage() {
                   desc: "Compliant Bilty, itemized packing list, GST invoice, and money receipt accepted by Banks, PSUs, Defence & Government departments.",
                 },
                 {
-                  title: "Itemized written quote Policy",
+                  title: "Fixed Written Quotation Policy",
                   desc: "Clear written quotation upfront covering packing materials, trained labor, loading, highway transit, and doorstep placement.",
                 },
                 {
@@ -689,7 +696,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-wider text-[#ff6a28]">
-              Protective handling
+              Damage-Free Protective Handling
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0f223d] mt-1">
               Our Scientific 4-Layer Protective Packaging System
@@ -766,7 +773,7 @@ export default function HomePage() {
           <div className="lg:col-span-7">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/20 text-amber-300 text-xs font-bold mb-3">
               <FileCheck2 className="w-4 h-4" />
-              <span>Documentation for employer review Compliance</span>
+              <span>IBA &amp; PSU Claim Compliance</span>
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mb-3">
               IBA-Approved Bills &amp; GST Invoices for Bank, PSU &amp; Govt
@@ -1089,6 +1096,13 @@ export default function HomePage() {
                 className="px-4 py-2 rounded-xl bg-orange-50 border border-orange-200 text-sm font-bold text-[#ea580c] hover:bg-orange-100"
               >
                 Tempo / Chota Hathi Service Ranchi
+              </Link>
+              <Link
+                href="/ranchi-neighbourhoods-guide"
+                title="Complete Ranchi Neighbourhoods & Relocation Access Guide"
+                className="px-4 py-2 rounded-xl bg-slate-100 border border-slate-200 text-sm font-bold text-[#0f223d] hover:border-[#ff6a28] hover:text-[#ff6a28] transition-colors"
+              >
+                Ranchi Neighbourhoods Guide &rarr;
               </Link>
             </div>
           </div>

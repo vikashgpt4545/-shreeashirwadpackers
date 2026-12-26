@@ -70,5 +70,13 @@ export function buildPageGraph(opts: {
     applicationCategory: "UtilityApplication", operatingSystem: "Any",
     offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
   });
+  if (opts.faqs && opts.faqs.length > 0) graph.push({
+    "@type": "FAQPage", "@id": `${opts.url}#faq`,
+    mainEntity: opts.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  });
   return { "@context": "https://schema.org", "@graph": graph };
 }

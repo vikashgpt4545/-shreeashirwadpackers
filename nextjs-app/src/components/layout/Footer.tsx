@@ -183,8 +183,8 @@ export function Footer() {
                     href: "/defence-and-army-cantt-relocation-ranchi",
                   },
                   {
-                    label: "Moving Cost Calculator",
-                    href: "/packers-and-movers-cost-calculator",
+                    label: "Transfer Claim Guide",
+                    href: "/transfer-allowance-reimbursement-guide",
                   },
                   { label: "Gallery", href: "/gallery" },
                   { label: "Pay Online", href: "/pay-online" },
