@@ -128,12 +128,35 @@ async function sendLeadToWebhook(entry: Record<string, string>) {
   }
 }
 
+function escapeHtml(str: string): string {
+  return str
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function htmlFormResponse(title: string, message: string, backUrl: string, status: number) {
+  const safeBack = backUrl.startsWith("/") || backUrl.startsWith("https://www.shreeashirwadpackers.com") ? backUrl : "/";
+  const isOk = status >= 200 && status < 300;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${escapeHtml(title)}</title><style>body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f223d;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px}.card{max-width:520px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:32px;box-shadow:0 12px 30px rgba(15,34,61,.08);text-align:center}h1{font-size:1.5rem;margin:0 0 12px;color:${isOk ? "#065f46" : "#991b1b"}}p{color:#475569;line-height:1.6;margin:0 0 22px}.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}a{padding:11px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.92rem}.primary{background:#ff6a28;color:#fff}.secondary{background:#0f223d;color:#fff}</style></head><body><div class="card"><h1>${escapeHtml(title)}</h1><p>${escapeHtml(message)}</p><div class="btns"><a class="primary" href="${escapeHtml(safeBack)}">Back to Page</a><a class="secondary" href="tel:+919835565233">Call +91 9835565233</a></div></div></body></html>`;
+  return new NextResponse(html, {
+    status,
+    headers: { "Content-Type": "text/html; charset=utf-8" },
+  });
+}
+
 export async function POST(request: NextRequest) {
+  let isJsonRequest = true;
+  let refererPath = "/";
   try {
     const contentType = request.headers.get("content-type") || "";
+    isJsonRequest = contentType.includes("application/json");
+    refererPath = request.headers.get("referer") || "/";
     let bodyObj: Record<string, string> = {};
 
-    if (contentType.includes("application/json")) {
+    if (isJsonRequest) {
       bodyObj = await request.json();
     } else {
       const fd = await request.formData();
@@ -142,12 +165,25 @@ export async function POST(request: NextRequest) {
       });
     }
 
+    // Normalize legacy HTML form field aliases across consolidated pages
+    if (!bodyObj.moving_from) {
+      bodyObj.moving_from =
+        bodyObj.pickup_location || bodyObj.pickup || "";
+    }
+    if (!bodyObj.moving_to) {
+      bodyObj.moving_to =
+        bodyObj.drop_location || bodyObj.destination || "";
+    }
+    if (!bodyObj.service_type) {
+      bodyObj.service_type = bodyObj.move_type || "Residential Shifting";
+    }
+
     // Honeypot bot check
     if (bodyObj.website_url_hp && bodyObj.website_url_hp.trim() !== "") {
-      return NextResponse.json({
-        success: true,
-        message: "Thank you! Your quote request has been received.",
-      });
+      const okMsg = "Thank you! Your quote request has been received.";
+      return isJsonRequest
+        ? NextResponse.json({ success: true, message: okMsg })
+        : htmlFormResponse("Quote Request Received", okMsg, refererPath, 200);
     }
 
     const parsed = leadSchema.safeParse(bodyObj);
@@ -155,11 +191,13 @@ export async function POST(request: NextRequest) {
       const msg =
         parsed.error.issues[0]?.message ||
         "Please check your details and try again.";
-      return NextResponse.json({ success: false, message: msg }, { status: 400 });
+      return isJsonRequest
+        ? NextResponse.json({ success: false, message: msg }, { status: 400 })
+        : htmlFormResponse("Please Check Your Details", msg, refererPath, 400);
     }
 
     const data = parsed.data;
-    const source_url = (request.headers.get("referer") || "/").slice(0, 255);
+    const source_url = refererPath.slice(0, 255);
     const ip_address = (
       request.headers.get("x-forwarded-for") ||
       request.headers.get("x-real-ip") ||
@@ -201,22 +239,21 @@ export async function POST(request: NextRequest) {
 
     if (!savedMysql && !sentWebhook && !savedJson) {
       console.error("Lead was not saved or delivered");
-      return NextResponse.json({ success: false, message: "Unable to save your request. Please call +91 9835565233." }, { status: 503 });
+      const errMsg = "Unable to save your request. Please call +91 9835565233.";
+      return isJsonRequest
+        ? NextResponse.json({ success: false, message: errMsg }, { status: 503 })
+        : htmlFormResponse("Call Our Helpline", errMsg, refererPath, 503);
     }
 
-    return NextResponse.json({
-      success: true,
-      message: `Thank you ${data.name}! Your quote request has been received. Our moving manager will contact you.`,
-    });
+    const okMsg = `Thank you ${data.name}! Your quote request has been received. Our moving manager will contact you.`;
+    return isJsonRequest
+      ? NextResponse.json({ success: true, message: okMsg })
+      : htmlFormResponse("Quote Request Received", okMsg, refererPath, 200);
   } catch (error) {
     console.error("Lead API error:", error);
-    return NextResponse.json(
-      {
-        success: false,
-        message:
-          "Unable to process right now. Please call us directly at +91 9835565233.",
-      },
-      { status: 500 }
-    );
+    const errMsg = "Unable to process right now. Please call us directly at +91 9835565233.";
+    return isJsonRequest
+      ? NextResponse.json({ success: false, message: errMsg }, { status: 500 })
+      : htmlFormResponse("Request Error", errMsg, refererPath, 500);
   }
 }

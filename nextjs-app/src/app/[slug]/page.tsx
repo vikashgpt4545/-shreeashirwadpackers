@@ -12,6 +12,7 @@ import { DistrictCluster } from "@/components/layout/DistrictCluster";
 import { BikeCalculator } from "@/components/calculators/BikeCalculator";
 import { MovingCostCalculator } from "@/components/calculators/MovingCostCalculator";
 import { CarCalculator } from "@/components/calculators/CarCalculator";
+import { PerKmCalculator } from "@/components/calculators/PerKmCalculator";
 
 // Hybrid SSG + ISR: pre-render top priority pages at build, cache long-tail pages on-demand for 24h
 export const dynamicParams = true;
@@ -105,7 +106,9 @@ export default async function DynamicSlugPage({
   const isBikeCalc = slug === "bike-transport-charges-calculator";
   const isMovingCalc = slug === "packers-and-movers-cost-calculator";
   const isCarCalc = slug === "car-transportation-cost-calculator";
+  const isPerKmCalc = slug === "packers-and-movers-charges-per-km";
   const isCalculator = isBikeCalc || isMovingCalc || isCarCalc;
+  const hasCalcWidget = isCalculator || isPerKmCalc;
 
   const isBokaroBranch = slug === "packers-and-movers-in-bokaro";
   const cleanAreaServed = isBokaroBranch
@@ -142,23 +145,25 @@ export default async function DynamicSlugPage({
     lastModified: page.lastModified,
   });
 
-  // For calculator pages, strip the old static form wrapper so our live React calculator sits cleanly at the top
+  // Strip legacy static HTML calculator cards cleanly up to the first content section
   let renderedHtml = page.bodyHtml;
-  if (isBikeCalc) {
+  if (hasCalcWidget) {
     renderedHtml = renderedHtml.replace(
-      /<div class="btc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
+      /<div class="(?:btc|pmc|ctc|pkm)-calc-card">[\s\S]*?(?=\s*<!--\s*Section|\s*<section\b)/i,
       ""
     );
-  } else if (isMovingCalc) {
-    renderedHtml = renderedHtml.replace(
-      /<div class="pmc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
-      ""
-    );
-  } else if (isCarCalc) {
-    renderedHtml = renderedHtml.replace(
-      /<div class="ctc-calc-card">[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/i,
-      ""
-    );
+  }
+
+  // Mount React calculator directly after the hero <h1> section so H1 renders first
+  let heroPrefixHtml = "";
+  let bodyRestHtml = renderedHtml;
+  if (hasCalcWidget) {
+    const heroEndIdx = renderedHtml.indexOf("</section>");
+    if (heroEndIdx !== -1) {
+      const splitPoint = heroEndIdx + "</section>".length;
+      heroPrefixHtml = renderedHtml.slice(0, splitPoint);
+      bodyRestHtml = renderedHtml.slice(splitPoint);
+    }
   }
 
   return (
@@ -168,20 +173,31 @@ export default async function DynamicSlugPage({
         <style dangerouslySetInnerHTML={{ __html: page.styles }} />
       )}
 
-      {/* Interactive React Calculators for the 3 high-converting calculator URLs */}
-      {isCalculator && (
-        <section className="max-w-5xl mx-auto px-4 pt-8">
-          {isBikeCalc && <BikeCalculator />}
-          {isMovingCalc && <MovingCostCalculator />}
-          {isCarCalc && <CarCalculator />}
-        </section>
+      {hasCalcWidget ? (
+        <>
+          {heroPrefixHtml && (
+            <div
+              className="legacy-content"
+              dangerouslySetInnerHTML={{ __html: heroPrefixHtml }}
+            />
+          )}
+          <section className="max-w-5xl mx-auto px-4 pt-6">
+            {isBikeCalc && <BikeCalculator />}
+            {isMovingCalc && <MovingCostCalculator />}
+            {isCarCalc && <CarCalculator />}
+            {isPerKmCalc && <PerKmCalculator />}
+          </section>
+          <div
+            className="legacy-content"
+            dangerouslySetInnerHTML={{ __html: bodyRestHtml }}
+          />
+        </>
+      ) : (
+        <div
+          className="legacy-content"
+          dangerouslySetInnerHTML={{ __html: renderedHtml }}
+        />
       )}
-
-      {/* Preserved SSR HTML Content (100% legacy phone & trailing-slash cleaned) */}
-      <div
-        className="legacy-content"
-        dangerouslySetInnerHTML={{ __html: renderedHtml }}
-      />
 
       {/* Contextual Jharkhand District Hub-and-Spoke Interlinking */}
       <DistrictCluster currentSlug={page.slug} />

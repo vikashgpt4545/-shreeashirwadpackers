@@ -53,6 +53,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Packers and Movers in Ranchi | Shree Ashirwad (IBA Approved)",
+    description:
+      "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting from ₹3,500 with IBA-approved bills & 4.9★ rating. Call 9835565233.",
+    images: ["/images/shree-ashirwad-verified-moving-truck-jharkhand.webp"],
+  },
 };
 
 const SERVICE_DETAILS: Record<
@@ -367,12 +374,31 @@ export default function HomePage() {
             </h1>
 
             <p className="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
-              Trusted <strong>packers and movers in Ranchi</strong> since 2009.
-              From Harmu HQ and our Bokaro Sector 12/A branch, Shree Ashirwad
-              delivers damage-free household shifting, corporate office
-              relocation, and enclosed car &amp; bike transport across all 24
-              districts of Jharkhand and pan-India with 100% IBA-approved GST
-              billing.
+              Trusted <strong>packers and movers in Ranchi</strong> and{" "}
+              <strong>movers and packers near you</strong> since 2009. From our
+              Harmu HQ and Bokaro Sector 12/A branch, Shree Ashirwad delivers
+              damage-free{" "}
+              <Link
+                href="/residential-shifting"
+                className="underline decoration-orange-400/70 hover:text-white"
+              >
+                household shifting
+              </Link>
+              ,{" "}
+              <Link
+                href="/business-shifting"
+                className="underline decoration-orange-400/70 hover:text-white"
+              >
+                corporate office relocation
+              </Link>
+              , and enclosed car &amp; bike transport across{" "}
+              <Link
+                href="/jharkhand-service-areas"
+                className="underline decoration-orange-400/70 hover:text-white"
+              >
+                all 24 districts of Jharkhand
+              </Link>{" "}
+              and pan-India with 100% IBA-approved GST billing.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-semibold">
@@ -479,17 +505,56 @@ export default function HomePage() {
                 Quick Summary — Packers and Movers in Ranchi &amp; Jharkhand:
               </strong>{" "}
               Shree Ashirwad Packers and Movers (Harmu HQ, Ranchi &amp; Sector
-              12/A Branch, Bokaro) provides IBA-approved household shifting
-              starting at <strong>₹3,500 (1 BHK)</strong>, enclosed car carriers
-              from <strong>₹2,500</strong>, and two-wheeler bike transport from{" "}
-              <strong>₹1,500</strong> with 4-layer packing, GPS containers, and
-              GST claim bills. Call <strong>9835565233</strong> 24/7.
+              12/A Branch, Bokaro) offers transparent{" "}
+              <Link
+                href="/packers-and-movers-charges-in-ranchi"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                packers and movers in Ranchi price list
+              </Link>{" "}
+              packages starting at <strong>₹3,500 (1 BHK)</strong>, enclosed car
+              carriers from <strong>₹2,500</strong>, and two-wheeler bike
+              transport from <strong>₹1,500</strong> with 4-to-5 layer packing,{" "}
+              <Link
+                href="/warehouse-service"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                CCTV storage warehouses
+              </Link>
+              ,{" "}
+              <Link
+                href="/domestics-service"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                domestic intercity moves
+              </Link>
+              ,{" "}
+              <Link
+                href="/international-service"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                international freight
+              </Link>
+              , and{" "}
+              <Link
+                href="/insurance-service"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                transit insurance
+              </Link>
+              . Call <strong>9835565233</strong> 24/7.
             </p>
             <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-2 text-xs font-bold">
               <span className="text-slate-500 uppercase tracking-wider mr-1">
-                Top Jharkhand Hubs &amp; Rates:
+                Top Jharkhand Hubs &amp; Services:
               </span>
               {[
+                { label: "All 24 Districts", href: "/jharkhand-service-areas" },
+                { label: "Residential Shifting", href: "/residential-shifting" },
+                { label: "Office Relocation", href: "/business-shifting" },
+                { label: "Packing & Unpacking", href: "/packing-and-unpacking" },
+                { label: "Domestic Intercity", href: "/domestics-service" },
+                { label: "Warehouse Storage", href: "/warehouse-service" },
                 { label: "Bokaro Branch", href: "/packers-and-movers-in-bokaro" },
                 { label: "Dhanbad Movers", href: "/packers-and-movers-in-dhanbad" },
                 { label: "Jamshedpur Movers", href: "/packers-and-movers-in-jamshedpur" },
@@ -497,7 +562,6 @@ export default function HomePage() {
                 { label: "Hazaribagh Movers", href: "/packers-and-movers-in-hazaribagh" },
                 { label: "Car Transport Calculator", href: "/car-transportation-cost-calculator" },
                 { label: "Charges Per KM", href: "/packers-and-movers-charges-per-km" },
-                { label: "Warehouse Storage", href: "/warehouse-service" },
                 { label: "Packing Box Guide", href: "/packing-material-box-cost-guide" },
                 { label: "How to Choose Movers", href: "/how-to-choose-packers-and-movers" },
               ].map((hub) => (
@@ -839,7 +903,7 @@ export default function HomePage() {
                 <Shield className="w-7 h-7 text-emerald-400 shrink-0" />
                 <div>
                   <strong className="block text-sm text-white">
-                    100% Audit Cleared Documentation
+                    Audit-Ready Claim Documentation
                   </strong>
                   <span className="text-xs text-slate-300">
                     Accepted by SBI, PNB, BOB, Canara, Railways, SAIL &amp; Coal
@@ -1252,7 +1316,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 11. ALL 9 DETAILED FAQS (Zero-JS Native Accessible Accordion) */}
+      {/* 11. ALL 10 DETAILED FAQS (Zero-JS Native Accessible Accordion) */}
       <section id="faq" className="py-16 bg-slate-50 border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-10">
