@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   description:
     "Top packers and movers in Ranchi by Shree Ashirwad. Safe household & vehicle shifting from ₹3,500 with IBA-approved bills & 4.9★ rating. Call 9835565233.",
   keywords:
-    "packers and movers in ranchi, Packers and Movers Ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list",
+    "packers and movers in ranchi, Packers and Movers Ranchi, movers and packers ranchi, packers movers ranchi, packers movers in ranchi, packers movers near me, movers and packers near me, best packers and movers in ranchi, top packers and movers in ranchi, movers and packers in ranchi, packers and movers in ranchi jharkhand, ranchi packers and movers contact number, iba approved packers and movers in ranchi, packers and movers charges in ranchi, packers and movers ranchi price list, how to book packers and movers ranchi, storage solutions ranchi, cardboard sheets ranchi",
   alternates: {
     canonical: SITE_CONFIG.domain,
     languages: {
@@ -374,8 +374,8 @@ export default function HomePage() {
             </h1>
 
             <p className="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
-              Trusted <strong>packers and movers in Ranchi</strong> and{" "}
-              <strong>movers and packers near you</strong> since 2009. From our
+              Trusted <strong>packers and movers in Ranchi</strong> (
+              <strong>packers movers near me</strong>) since 2009. From our
               Harmu HQ and Bokaro Sector 12/A branch, Shree Ashirwad delivers
               damage-free{" "}
               <Link
@@ -542,7 +542,24 @@ export default function HomePage() {
               >
                 transit insurance
               </Link>
-              . Call <strong>9835565233</strong> 24/7.
+              . Wondering{" "}
+              <Link
+                href="/#how-it-works"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                how to book packers and movers
+              </Link>{" "}
+              or where to buy{" "}
+              <Link
+                href="/packing-material-box-cost-guide"
+                className="text-[#ea580c] underline font-semibold"
+              >
+                cardboard sheets &amp; 5-ply moving boxes
+              </Link>
+              ? Call <strong>9835565233</strong> 24/7.
+            </p>
+            <p className="mt-2 text-xs text-slate-500">
+              Official Notice: Shree Ashirwad Packers and Movers provides licensed household, office, vehicle relocation, and warehouse storage services only — we do not offer part-time or work-from-home packaging jobs.
             </p>
             <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center gap-2 text-xs font-bold">
               <span className="text-slate-500 uppercase tracking-wider mr-1">
